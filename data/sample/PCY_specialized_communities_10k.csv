@@ -1,0 +1,272 @@
+community,skill,prevalence
+0,scheduling,0.0519
+0,food safety,0.0244
+0,cost control,0.0073
+0,auditing,0.0066
+0,safety,0.0345
+0,safety and security,0.0058
+0,quality assurance,0.029
+0,sanitation,0.0154
+0,food service,0.0053
+0,budgeting,0.0335
+0,decision making,0.0453
+0,finance,0.0098
+0,forecasting,0.0105
+0,maintenance,0.014
+0,recruiting,0.007
+0,training,0.0586
+0,training and development,0.0111
+0,reporting,0.0266
+0,recruitment,0.0092
+0,budget management,0.0169
+0,quality control,0.0263
+0,financial analysis,0.0129
+0,regulatory compliance,0.0166
+0,team leadership,0.026
+0,troubleshooting,0.0325
+0,mentoring,0.0234
+0,data visualization,0.0057
+0,financial reporting,0.0103
+0,risk management,0.0245
+0,management,0.0214
+0,report writing,0.009
+0,performance management,0.0166
+0,development,0.0103
+0,coaching,0.0279
+0,stress management,0.0084
+0,accounting,0.0258
+0,supervision,0.0334
+0,data analysis,0.0587
+0,compliance,0.0213
+0,data collection,0.0079
+0,team building,0.0109
+0,food preparation,0.0174
+0,hiring,0.014
+0,financial statements,0.0037
+0,team management,0.0266
+0,cooking,0.0053
+0,cpa,0.0049
+0,inventory management,0.0544
+0,food handling,0.0065
+0,flexible schedule,0.0144
+0,conflict resolution,0.0303
+0,financial management,0.0109
+0,audit,0.0049
+1,collaboration,0.0649
+1,medical records,0.007
+1,discharge planning,0.0079
+1,bsn,0.0056
+1,bachelor's degree in nursing,0.0042
+1,professionalism,0.0178
+1,first aid,0.0098
+1,rn license,0.0112
+1,radiology,0.008
+1,pals,0.0093
+1,patient care,0.0785
+1,assessment,0.0114
+1,patient safety,0.0063
+1,teaching,0.0156
+1,compassion,0.014
+1,medical imaging,0.0035
+1,implementation,0.0071
+1,evaluation,0.0112
+1,registered nurse license,0.0056
+1,critical thinking,0.0422
+1,nursing,0.0756
+1,quality improvement,0.0135
+1,patient assessment,0.01
+1,care planning,0.0056
+1,wound care,0.0052
+1,delegation,0.0092
+1,cpr,0.0342
+1,patient education,0.022
+1,documentation,0.0414
+1,creativity,0.0094
+1,treatment planning,0.0102
+1,medical terminology,0.0132
+1,continuing education,0.0131
+1,evidencebased practice,0.0054
+1,nursing process,0.0058
+1,rn,0.0107
+1,ethics,0.0092
+1,infection control,0.0119
+1,critical care,0.0066
+1,medication administration,0.0165
+1,research,0.0251
+1,registered nurse (rn),0.0089
+1,planning,0.0228
+1,education,0.017
+1,bls,0.0433
+1,care coordination,0.0049
+1,empathy,0.0133
+1,acls,0.0255
+1,nrp,0.0038
+2,business development,0.0197
+2,merchandising,0.0282
+2,travel,0.024
+2,self motivation,0.0117
+2,prospecting,0.0049
+2,sales,0.0678
+2,physical stamina,0.0166
+2,cash register operation,0.0047
+2,networking,0.013
+2,crm,0.0072
+2,valid driver's license,0.0217
+2,driving,0.0098
+2,retail operations,0.0079
+2,driver's license,0.0272
+2,negotiation,0.029
+2,retail experience,0.0189
+2,retail management,0.0102
+2,account management,0.0118
+2,relationship building,0.0155
+2,strategic planning,0.0114
+2,store management,0.0066
+2,marketing,0.0215
+2,loss prevention,0.0072
+2,customer relationship management,0.007
+2,mathematical calculations,0.0079
+2,planogram implementation,0.005
+2,cash handling,0.0281
+2,inventory control,0.0124
+2,product knowledge,0.015
+2,cleaning,0.0148
+2,fastpaced environment,0.0174
+2,stocking,0.0066
+2,supervisory experience,0.0204
+2,retail,0.0172
+3,microsoft word,0.017
+3,verbal communication skills,0.0035
+3,technical skills,0.008
+3,adaptability,0.0444
+3,multitasking,0.0473
+3,word,0.0146
+3,computer skills,0.0247
+3,excel,0.0491
+3,verbal communication,0.0246
+3,organizational skills,0.0591
+3,data entry,0.0194
+3,outlook,0.0135
+3,reliability,0.0085
+3,flexibility,0.0377
+3,physical strength,0.0142
+3,organization,0.0373
+3,motivation,0.0159
+3,analytical skills,0.046
+3,oral communication,0.0098
+3,powerpoint,0.0179
+3,presentation skills,0.023
+3,written communication,0.0322
+3,integrity,0.013
+3,prioritization,0.0213
+3,initiative,0.0165
+3,interpersonal skills,0.0764
+3,sap,0.0104
+4,electrical engineering,0.0118
+4,revit,0.0058
+4,procurement,0.0076
+4,design,0.0071
+4,manufacturing,0.0116
+4,construction management,0.0121
+4,mechanical engineering,0.0105
+4,client relations,0.0075
+4,computer science,0.0072
+4,team collaboration,0.0117
+4,autocad,0.0139
+4,continuous improvement,0.0112
+4,safety management,0.0065
+4,vendor management,0.0063
+4,process improvement,0.0106
+4,engineering,0.0227
+4,project planning,0.0059
+4,architecture,0.0048
+4,contract management,0.0073
+4,risk assessment,0.0086
+4,construction,0.0094
+4,stakeholder management,0.0066
+4,technical writing,0.0102
+4,change management,0.0115
+4,civil engineering,0.0122
+4,innovation,0.0118
+4,project management,0.092
+5,html,0.005
+5,python,0.0187
+5,c++,0.004
+5,java,0.0102
+5,javascript,0.0075
+5,r,0.0037
+5,azure,0.0046
+5,sql,0.015
+5,kubernetes,0.0055
+5,go,0.0035
+5,css,0.0037
+5,aws,0.0099
+5,docker,0.0054
+5,linux,0.0057
+5,software engineering,0.0066
+5,windows,0.0078
+5,machine learning,0.0066
+6,guaranteed hours,0.0037
+6,extra shift bonuses,0.0032
+6,paid compliance cost,0.0025
+6,weekly pay,0.0135
+6,pto program,0.0035
+6,referral bonuses,0.0074
+6,flexible housing options,0.0027
+6,holiday pay,0.0083
+6,travel nursing,0.0102
+6,referral bonus,0.0092
+6,401k retirement plan,0.0066
+6,401(k) plan,0.0082
+6,guaranteed stipend,0.0028
+7,healthcare,0.0259
+7,professional profile,0.0027
+7,credentials,0.0037
+7,cv,0.0048
+7,confidentiality,0.0198
+7,job search,0.0028
+7,physician,0.0061
+7,email alerts,0.003
+8,ability to work in a fastpaced environment,0.0123
+8,ability to work under pressure,0.009
+8,ability to lift heavy objects,0.0062
+8,ability to work independently and as part of a team,0.009
+8,ability to meet deadlines,0.0068
+8,ability to work as part of a team,0.0029
+8,ability to work independently,0.0139
+9,medical,0.0145
+9,dental,0.0132
+9,401(k),0.0109
+9,vision,0.0139
+10,psychology,0.0068
+10,case management,0.0174
+10,social work,0.0092
+10,crisis intervention,0.0079
+11,diversity,0.0149
+11,equity,0.0054
+11,inclusion,0.0107
+12,electrical,0.0053
+12,hvac,0.0067
+12,plumbing,0.0063
+13,barber license,0.0049
+13,cosmetology license,0.0046
+14,pulling,0.0037
+14,pushing,0.0039
+15,dental coverage,0.0027
+15,vision coverage,0.0032
+16,cashier,0.0043
+16,stocker,0.0027
+17,accounts payable,0.0038
+17,accounts receivable,0.0031
+18,12hour shifts,0.0043
+18,36 hours per week,0.0041
+19,ct technologist,0.0043
+19,allied health professional,0.0059
+20,nurse practitioner,0.0054
+20,physician assistant,0.0066
+21,spanish,0.005
+21,english,0.0113
+22,401k,0.0123
+22,pto,0.0087
+23,tuition reimbursement,0.0123
+23,employee assistance program,0.0119
