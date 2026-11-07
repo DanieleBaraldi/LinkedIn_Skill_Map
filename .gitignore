@@ -15,6 +15,7 @@ data/raw/*
 !data/raw/.gitkeep
 
 data/processed/*
+src_big/analysis/processed_analysis/*
 !data/processed/.gitkeep
 
 # Environment variables
