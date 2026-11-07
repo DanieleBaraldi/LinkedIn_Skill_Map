@@ -1,0 +1,1125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-07">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="community" type="string" />
+    </attributes>
+    <nodes>
+      <node id="barber license" label="barber license">
+        <attvalues>
+          <attvalue for="0" value="Cosmetology" />
+        </attvalues>
+      </node>
+      <node id="cosmetology license" label="cosmetology license">
+        <attvalues>
+          <attvalue for="0" value="Cosmetology" />
+        </attvalues>
+      </node>
+      <node id="pulling" label="pulling">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="pushing" label="pushing">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="standing" label="standing">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="walking" label="walking">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="docker" label="docker">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="kubernetes" label="kubernetes">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="css" label="css">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="html" label="html">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="diversity" label="diversity">
+        <attvalues>
+          <attvalue for="0" value="Diversity &amp; inclusion" />
+        </attvalues>
+      </node>
+      <node id="inclusion" label="inclusion">
+        <attvalues>
+          <attvalue for="0" value="Diversity &amp; inclusion" />
+        </attvalues>
+      </node>
+      <node id="electrical" label="electrical">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="plumbing" label="plumbing">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="verbal communication" label="verbal communication">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="written communication" label="written communication">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="bending" label="bending">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="reaching" label="reaching">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="mathematical calculations" label="mathematical calculations">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="planogram implementation" label="planogram implementation">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="confluence" label="confluence">
+        <attvalues>
+          <attvalue for="0" value="Agile tools" />
+        </attvalues>
+      </node>
+      <node id="jira" label="jira">
+        <attvalues>
+          <attvalue for="0" value="Agile tools" />
+        </attvalues>
+      </node>
+      <node id="javascript" label="javascript">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="equity" label="equity">
+        <attvalues>
+          <attvalue for="0" value="Diversity &amp; inclusion" />
+        </attvalues>
+      </node>
+      <node id="aws" label="aws">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="azure" label="azure">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="stooping" label="stooping">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="carpentry" label="carpentry">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="hvac" label="hvac">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="artificial intelligence" label="artificial intelligence">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="machine learning" label="machine learning">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="lifting" label="lifting">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="kneeling" label="kneeling">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="acls" label="acls">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="pals" label="pals">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="assessment" label="assessment">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="evaluation" label="evaluation">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="bls" label="bls">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="climbing" label="climbing">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="mechanical" label="mechanical">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="psychology" label="psychology">
+        <attvalues>
+          <attvalue for="0" value="Social work &amp; counseling" />
+        </attvalues>
+      </node>
+      <node id="social work" label="social work">
+        <attvalues>
+          <attvalue for="0" value="Social work &amp; counseling" />
+        </attvalues>
+      </node>
+      <node id="cooking" label="cooking">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="food preparation" label="food preparation">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="ability to meet deadlines" label="ability to meet deadlines">
+        <attvalues>
+          <attvalue for="0" value="Work style" />
+        </attvalues>
+      </node>
+      <node id="ability to work under pressure" label="ability to work under pressure">
+        <attvalues>
+          <attvalue for="0" value="Work style" />
+        </attvalues>
+      </node>
+      <node id="legal research" label="legal research">
+        <attvalues>
+          <attvalue for="0" value="Legal" />
+        </attvalues>
+      </node>
+      <node id="litigation" label="litigation">
+        <attvalues>
+          <attvalue for="0" value="Legal" />
+        </attvalues>
+      </node>
+      <node id="supervisory experience" label="supervisory experience">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="outlook" label="outlook">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="word" label="word">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="implementation" label="implementation">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="ability to work independently" label="ability to work independently">
+        <attvalues>
+          <attvalue for="0" value="Work style" />
+        </attvalues>
+      </node>
+      <node id="python" label="python">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="sql" label="sql">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="excel" label="excel">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="powerpoint" label="powerpoint">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="r" label="r">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="autocad" label="autocad">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="revit" label="revit">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="technical skills" label="technical skills">
+        <attvalues>
+          <attvalue for="0" value="Cosmetology" />
+        </attvalues>
+      </node>
+      <node id="carrying" label="carrying">
+        <attvalues>
+          <attvalue for="0" value="Physical requirements" />
+        </attvalues>
+      </node>
+      <node id="java" label="java">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="accounting" label="accounting">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="finance" label="finance">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="english" label="english">
+        <attvalues>
+          <attvalue for="0" value="Languages" />
+        </attvalues>
+      </node>
+      <node id="spanish" label="spanish">
+        <attvalues>
+          <attvalue for="0" value="Languages" />
+        </attvalues>
+      </node>
+      <node id="microsoft word" label="microsoft word">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="compassion" label="compassion">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="empathy" label="empathy">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="401(k) plan" label="401(k) plan">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="referral bonuses" label="referral bonuses">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="ability to work in a fastpaced environment" label="ability to work in a fastpaced environment">
+        <attvalues>
+          <attvalue for="0" value="Work style" />
+        </attvalues>
+      </node>
+      <node id="ability to work independently and as part of a team" label="ability to work independently and as part of a team">
+        <attvalues>
+          <attvalue for="0" value="Work style" />
+        </attvalues>
+      </node>
+      <node id="cpr" label="cpr">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="first aid" label="first aid">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="cpa" label="cpa">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="food safety" label="food safety">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="sanitation" label="sanitation">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="quality food production" label="quality food production">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="budgeting" label="budgeting">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="forecasting" label="forecasting">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="c++" label="c++">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="counseling" label="counseling">
+        <attvalues>
+          <attvalue for="0" value="Social work &amp; counseling" />
+        </attvalues>
+      </node>
+      <node id="financial reporting" label="financial reporting">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="software engineering" label="software engineering">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="oral communication" label="oral communication">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="planning" label="planning">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="cash handling" label="cash handling">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="nursing" label="nursing">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="patient care" label="patient care">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="marketing" label="marketing">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="tax preparation" label="tax preparation">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="tableau" label="tableau">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="data visualization" label="data visualization">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="food handling" label="food handling">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="agile" label="agile">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="financial analysis" label="financial analysis">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="hiring" label="hiring">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="training" label="training">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="electrical engineering" label="electrical engineering">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="mechanical engineering" label="mechanical engineering">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="case management" label="case management">
+        <attvalues>
+          <attvalue for="0" value="Social work &amp; counseling" />
+        </attvalues>
+      </node>
+      <node id="crisis intervention" label="crisis intervention">
+        <attvalues>
+          <attvalue for="0" value="Social work &amp; counseling" />
+        </attvalues>
+      </node>
+      <node id="patient assessment" label="patient assessment">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="patient education" label="patient education">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="fastpaced environment" label="fastpaced environment">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="maintenance" label="maintenance">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="auditing" label="auditing">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="safety and security" label="safety and security">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="merchandising" label="merchandising">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="repair" label="repair">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="troubleshooting" label="troubleshooting">
+        <attvalues>
+          <attvalue for="0" value="Maintenance &amp; trades" />
+        </attvalues>
+      </node>
+      <node id="linux" label="linux">
+        <attvalues>
+          <attvalue for="0" value="Software &amp; data" />
+        </attvalues>
+      </node>
+      <node id="retail experience" label="retail experience">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="account management" label="account management">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="customer relationship management" label="customer relationship management">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="store operations" label="store operations">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="management experience" label="management experience">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="retail operations" label="retail operations">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="medication administration" label="medication administration">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="construction management" label="construction management">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="engineering" label="engineering">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="inventory management" label="inventory management">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="civil engineering" label="civil engineering">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="research" label="research">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="teaching" label="teaching">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="coaching" label="coaching">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="mentoring" label="mentoring">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="business development" label="business development">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="business administration" label="business administration">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="driving" label="driving">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="loss prevention" label="loss prevention">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="negotiation" label="negotiation">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="prospecting" label="prospecting">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="sales" label="sales">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+      <node id="development" label="development">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="quality" label="quality">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="safety" label="safety">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="ethics" label="ethics">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="professionalism" label="professionalism">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="retail" label="retail">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="rn license" label="rn license">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="adaptability" label="adaptability">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="flexibility" label="flexibility">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="performance management" label="performance management">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="training and development" label="training and development">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="quality improvement" label="quality improvement">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="multitasking" label="multitasking">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="prioritization" label="prioritization">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="accuracy" label="accuracy">
+        <attvalues>
+          <attvalue for="0" value="none" />
+        </attvalues>
+      </node>
+      <node id="attention to detail" label="attention to detail">
+        <attvalues>
+          <attvalue for="0" value="none" />
+        </attvalues>
+      </node>
+      <node id="product knowledge" label="product knowledge">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="interpersonal skills" label="interpersonal skills">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="written skills" label="written skills">
+        <attvalues>
+          <attvalue for="0" value="Finance &amp; office" />
+        </attvalues>
+      </node>
+      <node id="documentation" label="documentation">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="care planning" label="care planning">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="medical terminology" label="medical terminology">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="infection control" label="infection control">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="scheduling" label="scheduling">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="evidencebased practice" label="evidencebased practice">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="initiative" label="initiative">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="conflict resolution" label="conflict resolution">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="stress management" label="stress management">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="critical thinking" label="critical thinking">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="project management" label="project management">
+        <attvalues>
+          <attvalue for="0" value="Engineering &amp; project management" />
+        </attvalues>
+      </node>
+      <node id="registered nurse license" label="registered nurse license">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="integrity" label="integrity">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="retail management" label="retail management">
+        <attvalues>
+          <attvalue for="0" value="Retail &amp; food service operations" />
+        </attvalues>
+      </node>
+      <node id="customer service" label="customer service">
+        <attvalues>
+          <attvalue for="0" value="none" />
+        </attvalues>
+      </node>
+      <node id="bachelor's degree in nursing" label="bachelor's degree in nursing">
+        <attvalues>
+          <attvalue for="0" value="Healthcare &amp; nursing" />
+        </attvalues>
+      </node>
+      <node id="crm" label="crm">
+        <attvalues>
+          <attvalue for="0" value="Sales &amp; business development" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="barber license" target="cosmetology license" id="0" weight="20.007682967309133" />
+      <edge source="barber license" target="technical skills" id="1" weight="13.566054641564387" />
+      <edge source="cosmetology license" target="technical skills" id="2" weight="13.841506660630435" />
+      <edge source="pulling" target="pushing" id="3" weight="19.53738229913152" />
+      <edge source="pulling" target="lifting" id="4" weight="14.1239985238647" />
+      <edge source="pulling" target="walking" id="5" weight="12.829663242438714" />
+      <edge source="pulling" target="standing" id="6" weight="12.803933627997525" />
+      <edge source="pulling" target="bending" id="7" weight="12.719831428766755" />
+      <edge source="pushing" target="lifting" id="8" weight="13.632605435129792" />
+      <edge source="pushing" target="walking" id="9" weight="13.345080791727142" />
+      <edge source="pushing" target="standing" id="10" weight="13.073404151338897" />
+      <edge source="pushing" target="bending" id="11" weight="12.739120360867341" />
+      <edge source="standing" target="walking" id="12" weight="19.196560473757668" />
+      <edge source="standing" target="bending" id="13" weight="16.64994352939565" />
+      <edge source="standing" target="lifting" id="14" weight="16.07295954293389" />
+      <edge source="standing" target="reaching" id="15" weight="14.8363104378942" />
+      <edge source="standing" target="stooping" id="16" weight="14.8363104378942" />
+      <edge source="standing" target="kneeling" id="17" weight="14.817943872232998" />
+      <edge source="standing" target="climbing" id="18" weight="12.144440378586777" />
+      <edge source="walking" target="bending" id="19" weight="16.66142948730247" />
+      <edge source="walking" target="lifting" id="20" weight="15.456528617441053" />
+      <edge source="walking" target="reaching" id="21" weight="14.92450398433842" />
+      <edge source="walking" target="stooping" id="22" weight="14.92450398433842" />
+      <edge source="walking" target="kneeling" id="23" weight="14.639662496062481" />
+      <edge source="walking" target="climbing" id="24" weight="12.411941275873518" />
+      <edge source="docker" target="kubernetes" id="25" weight="18.418508609845773" />
+      <edge source="docker" target="aws" id="26" weight="14.231839329967531" />
+      <edge source="docker" target="java" id="27" weight="13.226585950941677" />
+      <edge source="docker" target="python" id="28" weight="12.692094289905791" />
+      <edge source="docker" target="sql" id="29" weight="11.276515767405568" />
+      <edge source="kubernetes" target="aws" id="30" weight="14.338056309800391" />
+      <edge source="kubernetes" target="java" id="31" weight="13.6121840781153" />
+      <edge source="kubernetes" target="python" id="32" weight="12.056968524845441" />
+      <edge source="css" target="html" id="33" weight="18.271507486639056" />
+      <edge source="css" target="javascript" id="34" weight="16.491835418216663" />
+      <edge source="html" target="javascript" id="35" weight="15.777047928696874" />
+      <edge source="diversity" target="inclusion" id="36" weight="18.21775838487842" />
+      <edge source="diversity" target="equity" id="37" weight="14.74355667636728" />
+      <edge source="inclusion" target="equity" id="38" weight="16.429211993368302" />
+      <edge source="electrical" target="plumbing" id="39" weight="17.568699578236703" />
+      <edge source="electrical" target="mechanical" id="40" weight="15.240531363054542" />
+      <edge source="electrical" target="carpentry" id="41" weight="14.753342538279396" />
+      <edge source="electrical" target="hvac" id="42" weight="14.002775067220917" />
+      <edge source="electrical" target="maintenance" id="43" weight="10.484503646389747" />
+      <edge source="plumbing" target="carpentry" id="44" weight="16.289778559234115" />
+      <edge source="plumbing" target="hvac" id="45" weight="16.272490469608588" />
+      <edge source="verbal communication" target="written communication" id="46" weight="17.19482897772645" />
+      <edge source="written communication" target="oral communication" id="47" weight="11.984260150174425" />
+      <edge source="bending" target="reaching" id="48" weight="16.908749719437896" />
+      <edge source="bending" target="stooping" id="49" weight="16.360127307639917" />
+      <edge source="bending" target="lifting" id="50" weight="15.972749088836261" />
+      <edge source="bending" target="kneeling" id="51" weight="14.626410448706716" />
+      <edge source="bending" target="climbing" id="52" weight="12.057161250853694" />
+      <edge source="reaching" target="stooping" id="53" weight="15.544278025329533" />
+      <edge source="reaching" target="lifting" id="54" weight="13.960519700615052" />
+      <edge source="mathematical calculations" target="planogram implementation" id="55" weight="16.617239809422113" />
+      <edge source="mathematical calculations" target="supervisory experience" id="56" weight="14.604665766475856" />
+      <edge source="mathematical calculations" target="cash handling" id="57" weight="11.501144438824594" />
+      <edge source="mathematical calculations" target="fastpaced environment" id="58" weight="10.516206329376496" />
+      <edge source="planogram implementation" target="supervisory experience" id="59" weight="12.405733606010052" />
+      <edge source="confluence" target="jira" id="60" weight="16.613318527738844" />
+      <edge source="javascript" target="java" id="61" weight="13.05477589812014" />
+      <edge source="javascript" target="sql" id="62" weight="10.843303576005725" />
+      <edge source="javascript" target="python" id="63" weight="10.383529192974605" />
+      <edge source="aws" target="azure" id="64" weight="16.379904214290708" />
+      <edge source="aws" target="java" id="65" weight="13.641602791649971" />
+      <edge source="aws" target="python" id="66" weight="12.452074604750923" />
+      <edge source="aws" target="software engineering" id="67" weight="11.922166901161075" />
+      <edge source="aws" target="sql" id="68" weight="10.396862674535937" />
+      <edge source="stooping" target="kneeling" id="69" weight="15.929470034666673" />
+      <edge source="stooping" target="climbing" id="70" weight="15.23696855865934" />
+      <edge source="stooping" target="lifting" id="71" weight="14.08597173831043" />
+      <edge source="artificial intelligence" target="machine learning" id="72" weight="16.227755365390653" />
+      <edge source="machine learning" target="python" id="73" weight="12.072231417549371" />
+      <edge source="lifting" target="kneeling" id="74" weight="13.884064950145298" />
+      <edge source="lifting" target="climbing" id="75" weight="13.787174223314617" />
+      <edge source="lifting" target="carrying" id="76" weight="13.69891969823695" />
+      <edge source="lifting" target="driving" id="77" weight="8.88774985963891" />
+      <edge source="kneeling" target="climbing" id="78" weight="15.272972329385262" />
+      <edge source="acls" target="pals" id="79" weight="15.48506383800185" />
+      <edge source="acls" target="bls" id="80" weight="15.282783024415087" />
+      <edge source="acls" target="referral bonuses" id="81" weight="10.230544884048072" />
+      <edge source="acls" target="nursing" id="82" weight="8.324812123251087" />
+      <edge source="pals" target="bls" id="83" weight="12.067700566882918" />
+      <edge source="assessment" target="evaluation" id="84" weight="15.306719202230315" />
+      <edge source="assessment" target="implementation" id="85" weight="14.298079114749003" />
+      <edge source="assessment" target="planning" id="86" weight="11.558272108052618" />
+      <edge source="assessment" target="nursing" id="87" weight="8.394739602203138" />
+      <edge source="assessment" target="patient care" id="88" weight="7.85492728330241" />
+      <edge source="evaluation" target="implementation" id="89" weight="14.321382478900896" />
+      <edge source="evaluation" target="planning" id="90" weight="11.734286654063359" />
+      <edge source="evaluation" target="nursing" id="91" weight="8.217997126868228" />
+      <edge source="evaluation" target="patient care" id="92" weight="7.958086560592839" />
+      <edge source="bls" target="referral bonuses" id="93" weight="9.866265898243688" />
+      <edge source="bls" target="nursing" id="94" weight="8.189132442670203" />
+      <edge source="bls" target="patient care" id="95" weight="7.682235584036151" />
+      <edge source="psychology" target="social work" id="96" weight="15.005470039776217" />
+      <edge source="psychology" target="counseling" id="97" weight="12.195038770959385" />
+      <edge source="social work" target="counseling" id="98" weight="12.029025259104058" />
+      <edge source="social work" target="case management" id="99" weight="8.755084016081614" />
+      <edge source="cooking" target="food preparation" id="100" weight="14.923665013940303" />
+      <edge source="cooking" target="food safety" id="101" weight="10.039150474340342" />
+      <edge source="food preparation" target="food safety" id="102" weight="12.34909133059111" />
+      <edge source="food preparation" target="sanitation" id="103" weight="12.339107027661235" />
+      <edge source="food preparation" target="food handling" id="104" weight="11.053141514674587" />
+      <edge source="ability to meet deadlines" target="ability to work under pressure" id="105" weight="14.741269030055596" />
+      <edge source="ability to meet deadlines" target="ability to work independently" id="106" weight="14.248231761392761" />
+      <edge source="ability to meet deadlines" target="ability to work in a fastpaced environment" id="107" weight="10.996528740517547" />
+      <edge source="ability to work under pressure" target="ability to work independently" id="108" weight="13.162849521239405" />
+      <edge source="legal research" target="litigation" id="109" weight="14.632775813178204" />
+      <edge source="supervisory experience" target="cash handling" id="110" weight="8.030995424647115" />
+      <edge source="outlook" target="word" id="111" weight="14.47685102418594" />
+      <edge source="outlook" target="excel" id="112" weight="13.065363739174495" />
+      <edge source="outlook" target="microsoft word" id="113" weight="11.899025058587428" />
+      <edge source="outlook" target="powerpoint" id="114" weight="10.444663505762572" />
+      <edge source="word" target="excel" id="115" weight="14.05067658836262" />
+      <edge source="word" target="powerpoint" id="116" weight="12.167015921518821" />
+      <edge source="implementation" target="planning" id="117" weight="11.507921433289386" />
+      <edge source="ability to work independently" target="ability to work in a fastpaced environment" id="118" weight="9.698455373064787" />
+      <edge source="python" target="sql" id="119" weight="14.23061997318778" />
+      <edge source="python" target="r" id="120" weight="13.917744013201288" />
+      <edge source="python" target="java" id="121" weight="13.37110377958013" />
+      <edge source="python" target="c++" id="122" weight="12.202506931393835" />
+      <edge source="python" target="linux" id="123" weight="10.163725302257378" />
+      <edge source="python" target="software engineering" id="124" weight="10.037856396347475" />
+      <edge source="python" target="agile" id="125" weight="9.763453613083078" />
+      <edge source="sql" target="java" id="126" weight="12.766387835105764" />
+      <edge source="sql" target="r" id="127" weight="12.164258573076564" />
+      <edge source="sql" target="tableau" id="128" weight="11.267205471440587" />
+      <edge source="sql" target="data visualization" id="129" weight="11.262489829541975" />
+      <edge source="sql" target="agile" id="130" weight="10.654638106576854" />
+      <edge source="excel" target="powerpoint" id="131" weight="14.00822082177185" />
+      <edge source="excel" target="microsoft word" id="132" weight="13.340501931852373" />
+      <edge source="powerpoint" target="microsoft word" id="133" weight="10.314542127626147" />
+      <edge source="autocad" target="revit" id="134" weight="13.885904947222079" />
+      <edge source="autocad" target="electrical engineering" id="135" weight="9.956764853702605" />
+      <edge source="autocad" target="civil engineering" id="136" weight="9.700486545046122" />
+      <edge source="autocad" target="project management" id="137" weight="7.530556442694196" />
+      <edge source="java" target="software engineering" id="138" weight="11.985746217912641" />
+      <edge source="java" target="agile" id="139" weight="11.04898729727151" />
+      <edge source="accounting" target="finance" id="140" weight="13.440283561262945" />
+      <edge source="accounting" target="cpa" id="141" weight="12.379451271394263" />
+      <edge source="accounting" target="financial reporting" id="142" weight="12.150715364333598" />
+      <edge source="accounting" target="auditing" id="143" weight="10.439314731883174" />
+      <edge source="accounting" target="business administration" id="144" weight="9.314644418738581" />
+      <edge source="accounting" target="financial analysis" id="145" weight="9.27726310887827" />
+      <edge source="accounting" target="budgeting" id="146" weight="8.15868229061141" />
+      <edge source="accounting" target="forecasting" id="147" weight="8.053316363032277" />
+      <edge source="english" target="spanish" id="148" weight="13.370146144566053" />
+      <edge source="compassion" target="empathy" id="149" weight="13.288880455896035" />
+      <edge source="401(k) plan" target="referral bonuses" id="150" weight="12.824896548204261" />
+      <edge source="ability to work in a fastpaced environment" target="ability to work independently and as part of a team" id="151" weight="12.792296473905646" />
+      <edge source="ability to work in a fastpaced environment" target="attention to detail" id="152" weight="7.516916587110381" />
+      <edge source="cpr" target="first aid" id="153" weight="12.458495468673751" />
+      <edge source="food safety" target="quality food production" id="154" weight="12.33394514772513" />
+      <edge source="food safety" target="sanitation" id="155" weight="11.633001845590234" />
+      <edge source="food safety" target="food handling" id="156" weight="10.788825466318166" />
+      <edge source="food safety" target="safety and security" id="157" weight="10.42985609672979" />
+      <edge source="food safety" target="inventory management" id="158" weight="8.83206326357164" />
+      <edge source="food safety" target="scheduling" id="159" weight="7.907656038502249" />
+      <edge source="food safety" target="training" id="160" weight="7.7084172994034885" />
+      <edge source="quality food production" target="inventory management" id="161" weight="9.40607745554434" />
+      <edge source="quality food production" target="training" id="162" weight="9.182913366709373" />
+      <edge source="budgeting" target="forecasting" id="163" weight="12.222850799478254" />
+      <edge source="budgeting" target="financial reporting" id="164" weight="9.982103746381606" />
+      <edge source="budgeting" target="financial analysis" id="165" weight="8.997261805722056" />
+      <edge source="budgeting" target="scheduling" id="166" weight="7.765124302378246" />
+      <edge source="forecasting" target="financial analysis" id="167" weight="10.917351807675747" />
+      <edge source="forecasting" target="financial reporting" id="168" weight="9.917858446606344" />
+      <edge source="financial reporting" target="financial analysis" id="169" weight="9.908257843059733" />
+      <edge source="cash handling" target="merchandising" id="170" weight="10.402237845074566" />
+      <edge source="cash handling" target="driving" id="171" weight="9.25532647686768" />
+      <edge source="cash handling" target="inventory management" id="172" weight="8.429379720794488" />
+      <edge source="nursing" target="patient care" id="173" weight="11.3207921065749" />
+      <edge source="nursing" target="medication administration" id="174" weight="9.97176273472416" />
+      <edge source="nursing" target="rn license" id="175" weight="8.705988112076003" />
+      <edge source="nursing" target="patient education" id="176" weight="8.566247992745936" />
+      <edge source="nursing" target="care planning" id="177" weight="8.34382546790759" />
+      <edge source="nursing" target="quality improvement" id="178" weight="8.084169627670418" />
+      <edge source="nursing" target="evidencebased practice" id="179" weight="7.878457687539176" />
+      <edge source="nursing" target="registered nurse license" id="180" weight="7.634909192220247" />
+      <edge source="nursing" target="bachelor's degree in nursing" id="181" weight="7.500247026422819" />
+      <edge source="nursing" target="infection control" id="182" weight="7.487028524353792" />
+      <edge source="patient care" target="medication administration" id="183" weight="9.08760983521272" />
+      <edge source="patient care" target="patient education" id="184" weight="8.78147803806429" />
+      <edge source="patient care" target="quality improvement" id="185" weight="8.546086913048944" />
+      <edge source="patient care" target="medical terminology" id="186" weight="8.279473943402085" />
+      <edge source="patient care" target="infection control" id="187" weight="8.13767441863273" />
+      <edge source="patient care" target="critical thinking" id="188" weight="7.654476241072878" />
+      <edge source="marketing" target="tax preparation" id="189" weight="11.289964736380362" />
+      <edge source="marketing" target="sales" id="190" weight="8.640026053722757" />
+      <edge source="hiring" target="training" id="191" weight="10.809119366606337" />
+      <edge source="hiring" target="scheduling" id="192" weight="7.934648067715126" />
+      <edge source="hiring" target="coaching" id="193" weight="7.735807669959255" />
+      <edge source="hiring" target="inventory management" id="194" weight="7.5007865626889725" />
+      <edge source="training" target="development" id="195" weight="9.056733944592914" />
+      <edge source="training" target="coaching" id="196" weight="8.57746784991948" />
+      <edge source="training" target="scheduling" id="197" weight="7.987263811720428" />
+      <edge source="training" target="inventory management" id="198" weight="7.681041658867446" />
+      <edge source="electrical engineering" target="mechanical engineering" id="199" weight="10.738934659853294" />
+      <edge source="case management" target="crisis intervention" id="200" weight="10.543623381604219" />
+      <edge source="patient assessment" target="patient education" id="201" weight="10.530562900899358" />
+      <edge source="patient assessment" target="medication administration" id="202" weight="9.905882931280232" />
+      <edge source="patient education" target="medication administration" id="203" weight="9.070840347545762" />
+      <edge source="patient education" target="quality improvement" id="204" weight="8.416746802058762" />
+      <edge source="patient education" target="critical thinking" id="205" weight="7.82649345023379" />
+      <edge source="maintenance" target="troubleshooting" id="206" weight="8.404623389824728" />
+      <edge source="safety and security" target="inventory management" id="207" weight="9.705707651412354" />
+      <edge source="merchandising" target="retail experience" id="208" weight="10.15624537106317" />
+      <edge source="merchandising" target="store operations" id="209" weight="10.09535949660967" />
+      <edge source="merchandising" target="retail operations" id="210" weight="10.020125371008282" />
+      <edge source="merchandising" target="inventory management" id="211" weight="9.335759674395259" />
+      <edge source="merchandising" target="loss prevention" id="212" weight="9.104177912139795" />
+      <edge source="merchandising" target="retail" id="213" weight="8.692226267664104" />
+      <edge source="merchandising" target="product knowledge" id="214" weight="8.425444293155849" />
+      <edge source="merchandising" target="retail management" id="215" weight="7.573515864716762" />
+      <edge source="merchandising" target="customer service" id="216" weight="7.523595761313144" />
+      <edge source="repair" target="troubleshooting" id="217" weight="10.289339574368709" />
+      <edge source="retail experience" target="management experience" id="218" weight="10.071051640922372" />
+      <edge source="account management" target="customer relationship management" id="219" weight="10.14299331573876" />
+      <edge source="account management" target="business development" id="220" weight="9.368905175688404" />
+      <edge source="account management" target="sales" id="221" weight="8.60754425967418" />
+      <edge source="account management" target="negotiation" id="222" weight="8.536136675407295" />
+      <edge source="customer relationship management" target="negotiation" id="223" weight="7.518921657439961" />
+      <edge source="retail operations" target="inventory management" id="224" weight="7.494578194345997" />
+      <edge source="medication administration" target="documentation" id="225" weight="8.390494121263037" />
+      <edge source="construction management" target="engineering" id="226" weight="9.878290923832964" />
+      <edge source="construction management" target="civil engineering" id="227" weight="9.691334087957703" />
+      <edge source="engineering" target="project management" id="228" weight="7.801563646013367" />
+      <edge source="inventory management" target="scheduling" id="229" weight="7.531802240366491" />
+      <edge source="research" target="teaching" id="230" weight="9.432771990966264" />
+      <edge source="coaching" target="mentoring" id="231" weight="9.398523957036428" />
+      <edge source="coaching" target="development" id="232" weight="8.316141154778702" />
+      <edge source="coaching" target="performance management" id="233" weight="8.127559661115843" />
+      <edge source="business development" target="negotiation" id="234" weight="9.084489160098073" />
+      <edge source="business development" target="sales" id="235" weight="7.837890430782537" />
+      <edge source="prospecting" target="sales" id="236" weight="9.07919237423038" />
+      <edge source="sales" target="retail" id="237" weight="8.782711014332275" />
+      <edge source="sales" target="product knowledge" id="238" weight="7.91055503585249" />
+      <edge source="sales" target="crm" id="239" weight="7.477860333084697" />
+      <edge source="quality" target="safety" id="240" weight="8.981753583659048" />
+      <edge source="ethics" target="professionalism" id="241" weight="8.782908583172379" />
+      <edge source="professionalism" target="integrity" id="242" weight="7.577425179280568" />
+      <edge source="adaptability" target="flexibility" id="243" weight="8.63237875975271" />
+      <edge source="adaptability" target="initiative" id="244" weight="7.870909203875706" />
+      <edge source="performance management" target="training and development" id="245" weight="8.603769020360371" />
+      <edge source="multitasking" target="prioritization" id="246" weight="8.442166981162138" />
+      <edge source="accuracy" target="attention to detail" id="247" weight="8.426137636211594" />
+      <edge source="interpersonal skills" target="written skills" id="248" weight="8.404035534627123" />
+      <edge source="conflict resolution" target="stress management" id="249" weight="7.827532077375632" />
+    </edges>
+  </graph>
+</gexf>
