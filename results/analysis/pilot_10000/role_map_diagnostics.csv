@@ -1,0 +1,283 @@
+standardized_role,n_postings,n_covered,coverage,in_map
+academic advisor,39,31,0.7948717948717948,True
+account executive,101,96,0.9504950495049505,True
+account manager,99,92,0.9292929292929293,True
+accountant,32,30,0.9375,True
+accounting manager,46,46,1.0,True
+accounts payable specialist,14,11,0.7857142857142857,False
+accounts receivable specialist,24,21,0.875,True
+actuary,8,7,0.875,False
+administrative assistant,32,30,0.9375,True
+administrative coordinator,21,20,0.9523809523809523,True
+ai engineer,6,5,0.8333333333333334,False
+analytics engineer,2,2,1.0,False
+assembly technician,15,12,0.8,False
+assistant controller,12,11,0.9166666666666666,False
+assistant operations manager,27,25,0.9259259259259259,True
+assistant store manager,84,81,0.9642857142857143,True
+attorney,84,64,0.7619047619047619,True
+auditor,41,36,0.8780487804878049,True
+automation engineer,9,9,1.0,False
+automotive technician,34,29,0.8529411764705882,True
+backend developer,14,14,1.0,False
+banker,36,33,0.9166666666666666,True
+barista,18,15,0.8333333333333334,False
+bartender,22,22,1.0,True
+beautician,13,11,0.8461538461538461,False
+behavior analyst,16,15,0.9375,False
+biologist,21,19,0.9047619047619048,True
+bookkeeper,6,6,1.0,False
+brand manager,10,10,1.0,False
+business analyst,37,29,0.7837837837837838,True
+business consultant,9,7,0.7777777777777778,False
+business development manager,34,33,0.9705882352941176,True
+business development representative,7,7,1.0,False
+business intelligence analyst,20,20,1.0,True
+business operations manager,10,10,1.0,False
+buyer,25,22,0.88,True
+caregiver,4,3,0.75,False
+carpenter,15,14,0.9333333333333333,False
+case manager,95,86,0.9052631578947369,True
+cashier,3,3,1.0,False
+certified nursing assistant,54,44,0.8148148148148148,True
+chef,110,95,0.8636363636363636,True
+chemical engineer,6,3,0.5,False
+chemist,21,18,0.8571428571428571,True
+civil engineer,84,79,0.9404761904761905,True
+civil engineering technician,29,25,0.8620689655172413,True
+claims adjuster,24,16,0.6666666666666666,True
+clinical research associate,8,7,0.875,False
+clinical research coordinator,20,19,0.95,True
+cloud architect,6,5,0.8333333333333334,False
+cloud engineer,10,9,0.9,False
+communications manager,17,16,0.9411764705882353,False
+communications specialist,6,3,0.5,False
+compensation and benefits specialist,11,10,0.9090909090909091,False
+compliance manager,21,20,0.9523809523809523,True
+compliance specialist,10,8,0.8,False
+computer vision engineer,6,5,0.8333333333333334,False
+construction estimator,35,33,0.9428571428571428,True
+construction manager,43,40,0.9302325581395349,True
+construction project manager,68,65,0.9558823529411765,True
+construction superintendent,96,85,0.8854166666666666,True
+construction worker,13,11,0.8461538461538461,False
+content marketing specialist,2,2,1.0,False
+content writer,17,13,0.7647058823529411,False
+controller,17,17,1.0,False
+controls engineer,24,19,0.7916666666666666,True
+cook,28,27,0.9642857142857143,True
+creative director,8,8,1.0,False
+credit analyst,12,12,1.0,False
+ct technologist,157,117,0.7452229299363057,True
+customer service representative,143,136,0.951048951048951,True
+customer success manager,22,20,0.9090909090909091,True
+cybersecurity analyst,18,12,0.6666666666666666,False
+data analyst,31,31,1.0,True
+data engineer,27,25,0.9259259259259259,True
+data entry clerk,9,7,0.7777777777777778,False
+data scientist,5,5,1.0,False
+database administrator,5,5,1.0,False
+delivery driver,2,0,0.0,False
+dental assistant,18,11,0.6111111111111112,False
+dental hygienist,65,45,0.6923076923076923,True
+design engineer,22,22,1.0,True
+devops engineer,15,15,1.0,False
+digital marketing specialist,14,11,0.7857142857142857,False
+editor,12,7,0.5833333333333334,False
+electrical engineer,57,47,0.8245614035087719,True
+electrical technician,11,11,1.0,False
+electrician,29,23,0.7931034482758621,True
+embedded software engineer,24,20,0.8333333333333334,True
+energy analyst,4,4,1.0,False
+energy engineer,6,5,0.8333333333333334,False
+environmental engineer,47,37,0.7872340425531915,True
+executive assistant,36,33,0.9166666666666666,True
+field engineer,10,9,0.9,False
+field service technician,30,29,0.9666666666666667,True
+financial advisor,29,24,0.8275862068965517,True
+financial analyst,56,53,0.9464285714285714,True
+financial consultant,13,11,0.8461538461538461,False
+fitness instructor,94,72,0.7659574468085106,True
+forklift operator,4,4,1.0,False
+front desk agent,44,42,0.9545454545454546,True
+frontend developer,7,7,1.0,False
+full stack developer,25,21,0.84,True
+game developer,6,5,0.8333333333333334,False
+general manager,153,147,0.9607843137254902,True
+generative ai engineer,5,4,0.8,False
+government affairs specialist,10,8,0.8,False
+graphic designer,8,7,0.875,False
+hair stylist,93,84,0.9032258064516129,True
+healthcare administrator,25,18,0.72,True
+host,76,66,0.868421052631579,True
+hotel manager,33,27,0.8181818181818182,True
+housekeeper,35,30,0.8571428571428571,True
+human resources assistant,7,6,0.8571428571428571,False
+human resources business partner,22,20,0.9090909090909091,True
+human resources coordinator,9,8,0.8888888888888888,False
+human resources generalist,26,24,0.9230769230769231,True
+human resources manager,30,29,0.9666666666666667,True
+hvac technician,38,36,0.9473684210526315,True
+industrial designer,12,11,0.9166666666666666,False
+industrial engineer,8,8,1.0,False
+information security manager,17,12,0.7058823529411765,False
+inside sales representative,48,48,1.0,True
+installer,13,10,0.7692307692307693,False
+instructor,31,22,0.7096774193548387,True
+insurance agent,24,21,0.875,True
+insurance underwriter,11,10,0.9090909090909091,False
+interior designer,23,19,0.8260869565217391,True
+inventory specialist,15,15,1.0,False
+investment analyst,18,18,1.0,False
+it manager,21,19,0.9047619047619048,True
+it support specialist,30,26,0.8666666666666667,True
+journalist,10,7,0.7,False
+laboratory manager,16,14,0.875,False
+laboratory technician,13,12,0.9230769230769231,False
+learning and development specialist,42,33,0.7857142857142857,True
+leasing consultant,22,19,0.8636363636363636,True
+legal assistant,16,12,0.75,False
+legal counsel,28,24,0.8571428571428571,True
+licensed practical nurse,97,92,0.9484536082474226,True
+licensed therapist,162,141,0.8703703703703703,True
+line cook,37,29,0.7837837837837838,True
+logistics coordinator,20,16,0.8,True
+logistics manager,31,28,0.9032258064516129,True
+machine learning engineer,5,2,0.4,False
+machine learning scientist,5,5,1.0,False
+machine operator,10,5,0.5,False
+machinist,23,19,0.8260869565217391,True
+maintenance manager,34,32,0.9411764705882353,True
+maintenance supervisor,59,53,0.8983050847457628,True
+maintenance technician,42,37,0.8809523809523809,True
+management consultant,12,10,0.8333333333333334,False
+manufacturing engineer,24,23,0.9583333333333334,True
+manufacturing technician,9,8,0.8888888888888888,False
+market research analyst,4,4,1.0,False
+marketing analyst,8,8,1.0,False
+marketing coordinator,9,8,0.8888888888888888,False
+marketing manager,17,15,0.8823529411764706,False
+marketing specialist,4,3,0.75,False
+material handler,9,6,0.6666666666666666,False
+mechanic,23,18,0.782608695652174,True
+mechanical engineer,48,40,0.8333333333333334,True
+mechanical technician,3,2,0.6666666666666666,False
+medical assistant,39,34,0.8717948717948718,True
+medical director,23,18,0.782608695652174,True
+medical technologist,74,54,0.7297297297297297,True
+merchandising manager,21,20,0.9523809523809523,True
+merchandising specialist,13,13,1.0,False
+mlops engineer,3,3,1.0,False
+mobile developer,9,8,0.8888888888888888,False
+mortgage loan officer,22,16,0.7272727272727273,True
+network engineer,34,26,0.7647058823529411,True
+nlp engineer,4,2,0.5,False
+nurse manager,162,149,0.9197530864197531,True
+nurse practitioner,192,161,0.8385416666666666,True
+occupational therapist,38,27,0.7105263157894737,True
+office manager,22,18,0.8181818181818182,True
+operations analyst,8,6,0.75,False
+operations coordinator,7,7,1.0,False
+operations manager,57,50,0.8771929824561403,True
+operations specialist,4,3,0.75,False
+outside sales representative,32,31,0.96875,True
+package handler,3,3,1.0,False
+paralegal,19,17,0.8947368421052632,False
+patient care technician,22,21,0.9545454545454546,True
+payroll specialist,12,12,1.0,False
+people operations specialist,4,4,1.0,False
+personal trainer,16,13,0.8125,False
+pharmacist,20,15,0.75,True
+pharmacy technician,6,6,1.0,False
+phlebotomist,6,3,0.5,False
+physical therapist,74,52,0.7027027027027027,True
+physician,326,159,0.48773006134969327,True
+physician assistant,63,39,0.6190476190476191,True
+plumber,7,7,1.0,False
+portfolio manager,12,9,0.75,False
+power systems engineer,29,26,0.896551724137931,True
+process engineer,22,21,0.9545454545454546,True
+procurement manager,27,24,0.8888888888888888,True
+procurement specialist,9,7,0.7777777777777778,False
+product analyst,2,2,1.0,False
+product designer,6,6,1.0,False
+product manager,14,14,1.0,False
+product marketing manager,2,2,1.0,False
+product owner,2,2,1.0,False
+production manager,44,41,0.9318181818181818,True
+production supervisor,87,81,0.9310344827586207,True
+production worker,27,21,0.7777777777777778,True
+professor,87,74,0.8505747126436781,True
+program coordinator,31,23,0.7419354838709677,True
+program manager,37,35,0.9459459459459459,True
+project coordinator,21,20,0.9523809523809523,True
+project engineer,60,54,0.9,True
+project manager,58,56,0.9655172413793104,True
+property manager,46,41,0.8913043478260869,True
+public policy analyst,12,11,0.9166666666666666,False
+public relations specialist,7,6,0.8571428571428571,False
+qa engineer,32,26,0.8125,True
+quality engineer,48,41,0.8541666666666666,True
+quality inspector,57,48,0.8421052631578947,True
+radiologic technologist,99,82,0.8282828282828283,True
+real estate agent,21,17,0.8095238095238095,True
+real estate analyst,9,8,0.8888888888888888,False
+receptionist,29,22,0.7586206896551724,True
+recruiter,27,22,0.8148148148148148,True
+registered nurse,792,720,0.9090909090909091,True
+renewable energy engineer,8,8,1.0,False
+research assistant,10,9,0.9,False
+research associate,23,21,0.9130434782608695,True
+research scientist,32,28,0.875,True
+respiratory therapist,38,25,0.6578947368421053,True
+restaurant manager,217,208,0.9585253456221198,True
+retail sales associate,172,171,0.9941860465116279,True
+retail supervisor,197,187,0.949238578680203,True
+risk analyst,17,17,1.0,False
+sales consultant,83,76,0.9156626506024096,True
+sales development representative,8,8,1.0,False
+sales manager,73,71,0.9726027397260274,True
+sales representative,24,24,1.0,True
+school counselor,38,33,0.868421052631579,True
+scrum master,7,5,0.7142857142857143,False
+security architect,8,7,0.875,False
+security engineer,10,8,0.8,False
+security officer,36,29,0.8055555555555556,True
+security supervisor,35,34,0.9714285714285714,True
+seo specialist,2,2,1.0,False
+server,30,26,0.8666666666666667,True
+service technician,21,18,0.8571428571428571,True
+site reliability engineer,13,13,1.0,False
+site supervisor,55,53,0.9636363636363636,True
+social media specialist,7,6,0.8571428571428571,False
+social worker,23,19,0.8260869565217391,True
+software engineer,97,85,0.8762886597938144,True
+software tester,12,11,0.9166666666666666,False
+solutions architect,30,24,0.8,True
+special education teacher,64,47,0.734375,True
+staff accountant,49,47,0.9591836734693877,True
+store manager,131,129,0.9847328244274809,True
+strategy consultant,9,9,1.0,False
+supply chain analyst,8,7,0.875,False
+supply chain manager,26,24,0.9230769230769231,True
+surgeon,139,87,0.6258992805755396,True
+systems administrator,42,32,0.7619047619047619,True
+talent acquisition specialist,10,7,0.7,False
+tax accountant,53,46,0.8679245283018868,True
+tax manager,53,49,0.9245283018867925,True
+teacher,28,15,0.5357142857142857,True
+teaching assistant,49,31,0.6326530612244898,True
+technical support specialist,8,8,1.0,False
+technology consultant,12,10,0.8333333333333334,False
+treasury analyst,6,6,1.0,False
+truck driver,21,12,0.5714285714285714,True
+ui designer,1,0,0.0,False
+underwriter,10,9,0.9,False
+utility technician,10,7,0.7,False
+ux designer,7,6,0.8571428571428571,False
+warehouse associate,25,15,0.6,True
+warehouse manager,33,31,0.9393939393939394,True
+warehouse supervisor,35,33,0.9428571428571428,True
+web designer,5,4,0.8,False
+web developer,4,4,1.0,False
+welder,7,7,1.0,False
