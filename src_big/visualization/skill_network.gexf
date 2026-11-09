@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-11-07">
+  <meta lastmodifieddate="2026-11-09">
     <creator>NetworkX 3.7</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -760,12 +760,12 @@
       </node>
       <node id="accuracy" label="accuracy">
         <attvalues>
-          <attvalue for="0" value="none" />
+          <attvalue for="0" value="Not assigned" />
         </attvalues>
       </node>
       <node id="attention to detail" label="attention to detail">
         <attvalues>
-          <attvalue for="0" value="none" />
+          <attvalue for="0" value="Not assigned" />
         </attvalues>
       </node>
       <node id="product knowledge" label="product knowledge">
@@ -855,7 +855,7 @@
       </node>
       <node id="customer service" label="customer service">
         <attvalues>
-          <attvalue for="0" value="none" />
+          <attvalue for="0" value="Not assigned" />
         </attvalues>
       </node>
       <node id="bachelor's degree in nursing" label="bachelor's degree in nursing">
