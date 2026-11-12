@@ -1,4 +1,4 @@
-"""Run the PCY, skill-community and role-community stages from the terminal."""
+"""Run the PCY, skill-community and role-cluster stages from the terminal."""
 
 import argparse
 import json
@@ -9,8 +9,8 @@ from tempfile import TemporaryDirectory
 import networkx as nx
 import pandas as pd
 
-from job_communities import cluster_job_roles
 from pcy import load_postings, run_pcy
+from role_clusters import cluster_roles
 from role_similarity import build_role_map
 from skill_communities import build_skill_network, partition_skills
 
@@ -31,12 +31,14 @@ def parse_args():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--min-support", type=float, default=0.0025)
     parser.add_argument("--buckets", type=int, default=250_000)
-    parser.add_argument("--min-pair-count", type=int, default=25)
     parser.add_argument("--min-lift", type=float, default=1.2)
     parser.add_argument("--max-prevalence", type=float, default=0.10)
-    parser.add_argument("--max-edges", type=int, default=1_500, help="Skill graph edge cap; 0 disables it.")
     parser.add_argument("--skill-resolution", type=float, default=3.0)
-    parser.add_argument("--role-resolution", type=float, default=1.0)
+    parser.add_argument("--role-resolution", type=float, default=1.5)
+    parser.add_argument(
+        "--min-title-similarity", type=float, default=0.4,
+        help="Postings whose title matched its role below this similarity are left out of role profiles.",
+    )
     parser.add_argument("--min-role-postings", type=int, default=20)
     parser.add_argument("--min-role-coverage", type=float, default=0.25)
     parser.add_argument("--min-role-similarity", type=float, default=0.50)
@@ -46,13 +48,14 @@ def parse_args():
     if not 0 < args.min_support <= 1:
         parser.error("--min-support must be in (0, 1].")
     if not all(0 <= value <= 1 for value in (
-        args.max_prevalence, args.min_role_coverage, args.min_role_similarity,
+        args.max_prevalence, args.min_title_similarity, args.min_role_coverage,
+        args.min_role_similarity,
     )):
-        parser.error("Prevalence, role coverage and role similarity must be in [0, 1].")
-    if min(args.sample_size, args.buckets, args.min_pair_count, args.min_role_postings, args.neighbors) < 1:
+        parser.error("Prevalence, title similarity, role coverage and role similarity must be in [0, 1].")
+    if min(args.sample_size, args.buckets, args.min_role_postings, args.neighbors) < 1:
         parser.error("Sample size, buckets, minimum counts and neighbors must be positive.")
-    if args.max_edges < 0 or not 0 <= args.seed < 2**32:
-        parser.error("The edge cap must be nonnegative and the seed must be in [0, 2**32).")
+    if not 0 <= args.seed < 2**32:
+        parser.error("The seed must be in [0, 2**32).")
     if not (
         isfinite(args.min_lift) and args.min_lift > 1
         and isfinite(args.skill_resolution) and args.skill_resolution > 0
@@ -86,7 +89,10 @@ def write_results(destination, tables, graphs, manifest, family_figure):
 def main():
     args = parse_args()
     sample_size = None if args.full else args.sample_size
-    postings, input_counts = load_postings(args.input, sample_size=sample_size, seed=args.seed)
+    postings, input_counts = load_postings(
+        args.input, sample_size=sample_size, seed=args.seed,
+        min_title_similarity=args.min_title_similarity,
+    )
     print(f"Using {len(postings):,} of {input_counts['eligible_rows']:,} eligible postings.", flush=True)
     pairs, prevalence, min_count = run_pcy(
         postings, min_support=args.min_support, n_buckets=args.buckets,
@@ -111,14 +117,9 @@ def main():
     print(f"PCY: {len(pairs):,} frequent pairs (minimum count: {min_count:,}).", flush=True)
 
     if args.stage in {"skills", "roles"}:
-        graph_settings = {
-            "min_lift": args.min_lift,
-            "min_pair_count": args.min_pair_count,
-            "max_edges": args.max_edges or None,
-        }
         for label, max_prevalence in [("full", None), ("specialized", args.max_prevalence)]:
             graph, edges = build_skill_network(
-                pairs, prevalence, max_prevalence=max_prevalence, **graph_settings,
+                pairs, prevalence, min_lift=args.min_lift, max_prevalence=max_prevalence,
             )
             membership = partition_skills(graph, resolution=args.skill_resolution, seed=args.seed)
             n_groups = int(membership["community"].nunique())
@@ -139,20 +140,20 @@ def main():
             min_coverage=args.min_role_coverage, min_similarity=args.min_role_similarity,
             neighbors=args.neighbors,
         )
-        graph, membership, summaries = cluster_job_roles(
+        graph, membership, summaries = cluster_roles(
             roles, edges, resolution=args.role_resolution, seed=args.seed,
         )
         tables.update({
             "role_map_diagnostics": roles.reset_index(),
             "role_community_profiles": profiles.reset_index(),
             "role_similarity_edges": edges,
-            "job_community_membership": membership,
-            "job_community_summary": summaries,
+            "role_cluster_membership": membership,
+            "role_cluster_summary": summaries,
         })
         graphs["role_graph"] = graph
         manifest["roles_in_map"] = len(membership)
-        manifest["job_communities"] = len(summaries)
-        print(f"Roles: {len(membership):,} included in {len(summaries):,} communities.", flush=True)
+        manifest["role_clusters"] = len(summaries)
+        print(f"Roles: {len(membership):,} included in {len(summaries):,} role clusters.", flush=True)
 
         if args.family:
             import matplotlib

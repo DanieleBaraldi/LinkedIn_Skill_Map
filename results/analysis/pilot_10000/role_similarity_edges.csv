@@ -1,342 +1,297 @@
 role_a,role_b,cosine_similarity,top_community_ids,shared_skills
-ct technologist,radiologic technologist,0.9917729271114244,0 | 6 | 1,patient care | radiology | bls | medical imaging | travel
-licensed practical nurse,registered nurse,0.9903742116395505,0 | 12 | 10,nursing | patient care | bls | cpr | documentation
-licensed practical nurse,surgeon,0.9899287334438392,0 | 10 | 12,patient care | bls | cpr | collaboration | infection control
-registered nurse,surgeon,0.9849586403455484,0 | 12 | 10,patient care | bls | cpr | collaboration | infection control
-construction estimator,construction project manager,0.9837262510126131,1 | 4 | 6,project management | construction management | engineering | risk management | estimating
-account manager,business development manager,0.9836333366907021,3 | 6 | 1,sales | negotiation | account management | business development | customer relationship management
-accounting manager,staff accountant,0.9805056370811063,4 | 14 | 6,accounting | excel | financial reporting | budgeting | financial analysis
-construction project manager,project engineer,0.9803535758292253,1 | 6 | 2,project management | civil engineering | autocad | engineering | construction management
-construction manager,construction project manager,0.9803309175364296,1 | 6 | 2,project management | construction management | scheduling | budgeting | quality control
-nurse practitioner,registered nurse,0.9801056504164011,0 | 10 | 12,nursing | patient care | bls | documentation | patient education
-licensed practical nurse,nurse practitioner,0.9796159361967623,0 | 6 | 10,nursing | patient care | bls | patient education | documentation
-power systems engineer,project engineer,0.9779331806340983,1 | 6 | 2,project management | mechanical engineering | autocad | engineering | electrical engineering
-it manager,project manager,0.977907504776293,1 | 4 | 3,project management | interpersonal skills | change management | team leadership | collaboration
-account manager,outside sales representative,0.977514907219424,3 | 6 | 1,sales | negotiation | account management | business development | relationship building
-chef,restaurant manager,0.9773871272180843,2 | 6 | 9,food safety | inventory management | food preparation | training | sanitation
-nurse practitioner,surgeon,0.9766626548147677,0 | 10 | 6,patient care | bls | cpr | collaboration | continuing education
-construction project manager,electrical engineer,0.976351211149965,1 | 6 | 4,project management | autocad | revit | mechanical engineering | presentation skills
-electrical engineer,project engineer,0.976054022455197,1 | 6 | 2,project management | autocad | electrical engineering | mechanical engineering | revit
-security supervisor,warehouse supervisor,0.9748754363815055,2 | 6 | 9,training | supervision | decision making | scheduling | conflict resolution
-financial analyst,staff accountant,0.9747613145507047,4 | 14 | 6,accounting | budgeting | excel | financial analysis | financial reporting
-construction estimator,electrical engineer,0.9746459989432091,1 | 6 | 4,project management | data analysis | technical writing | engineering | interpersonal skills
-electrical engineer,mechanical engineer,0.9744532518172301,1 | 6 | 16,project management | autocad | revit | data analysis | electrical engineering
-construction superintendent,project engineer,0.9743082424695114,1 | 2 | 6,project management | construction management | scheduling | safety | budget management
-construction project manager,quality engineer,0.9740902127446001,1 | 4 | 6,project management | risk management | quality control | engineering | organizational skills
-civil engineer,civil engineering technician,0.9734364221830447,1 | 6 | 3,autocad | civil engineering | project management | interpersonal skills | business development
-construction manager,construction superintendent,0.9733037321750179,1 | 2 | 6,project management | construction management | scheduling | construction | quality control
-business development manager,outside sales representative,0.973000516145245,3 | 6 | 1,sales | negotiation | presentation skills | account management | business development
-licensed practical nurse,radiologic technologist,0.972933826781903,0 | 6 | 12,patient care | bls | medical terminology | cpr | critical thinking
-project engineer,quality engineer,0.9728539357402765,1 | 6 | 4,project management | electrical engineering | engineering | risk management | autocad
-hotel manager,warehouse manager,0.9728395857323557,2 | 4 | 6,budgeting | adaptability | inventory management | sales | scheduling
-nurse manager,physical therapist,0.9723395614297214,0 | 2 | 10,patient care | cpr | documentation | patient education | interpersonal skills
-construction manager,project engineer,0.9723143772516453,1 | 6 | 2,project management | construction management | project planning | scheduling | engineering
-account executive,account manager,0.971800218045911,3 | 6 | 4,sales | account management | negotiation | business development | presentation skills
-it manager,program manager,0.9698920854713002,1 | 4 | 3,project management | data analysis | change management | reporting | collaboration
-accounting manager,financial analyst,0.9687268249539333,4 | 14 | 6,accounting | excel | budgeting | finance | financial reporting
-accounting manager,auditor,0.968591147879519,4 | 1 | 6,accounting | cpa | excel | financial reporting | analytical skills
-licensed practical nurse,patient care technician,0.9677139554729376,0 | 12 | 10,patient care | cpr | bls | nursing | patient education
-nurse practitioner,radiologic technologist,0.967264067605301,0 | 6 | 12,patient care | bls | cpr | critical thinking | documentation
-chef,cook,0.9668284659764935,2 | 6 | 9,food preparation | food safety | sanitation | cooking | food handling
-civil engineer,electrical engineer,0.96663234234437,1 | 6 | 3,project management | autocad | revit | technical writing | presentation skills
-patient care technician,surgeon,0.9663079853972288,0 | 12 | 10,patient care | bls | cpr | adaptability | infection control
-respiratory therapist,surgeon,0.9662512396892109,0 | 12 | 10,patient care | bls | cpr | adaptability | collaboration
-manufacturing engineer,mechanical engineer,0.9662150716603629,1 | 6 | 16,mechanical engineering | project management | autocad | analytical skills | manufacturing
-occupational therapist,physical therapist,0.9659715395992682,0 | 6 | 12,patient care | documentation | interpersonal skills | continuing education | critical thinking
-construction manager,project coordinator,0.9657730753645948,1 | 6 | 2,project management | scheduling | construction management | excel | project planning
-mechanical engineer,project engineer,0.9651129043736754,1 | 6 | 2,project management | mechanical engineering | autocad | analytical skills | design
-production manager,production supervisor,0.9651109414714052,1 | 2 | 6,quality control | continuous improvement | manufacturing | safety | decision making
-case manager,nurse practitioner,0.9649576307835926,0 | 6 | 10,nursing | patient care | documentation | collaboration | cpr
-accountant,accounting manager,0.9648619493148737,4 | 6 | 14,accounting | financial reporting | excel | budgeting | financial analysis
-design engineer,electrical engineer,0.9647654479079583,1 | 6 | 8,electrical engineering | project management | autocad | mechanical engineering | troubleshooting
-dental hygienist,registered nurse,0.964764923414478,0 | 10 | 12,patient care | cpr | patient education | bls | professionalism
-civil engineer,mechanical engineer,0.9646664517152806,1 | 6 | 10,project management | autocad | design | written communication | revit
-project manager,qa engineer,0.9644746349700036,1 | 2 | 4,engineering | data analysis | excel | interpersonal skills | quality control
-project coordinator,project manager,0.9641091408541889,1 | 6 | 2,project management | construction management | risk management | excel | scheduling
-dental hygienist,licensed practical nurse,0.964059183382315,0 | 10 | 2,patient care | cpr | patient education | bls | interpersonal skills
-registered nurse,respiratory therapist,0.9629790518950645,0 | 12 | 10,bls | patient care | critical thinking | cpr | acls
-electrical engineer,quality engineer,0.9627510643250556,1 | 6 | 4,project management | electrical engineering | data analysis | autocad | mechanical engineering
-general manager,retail supervisor,0.9627391342043157,2 | 11 | 6,inventory management | training | sales | decision making | adaptability
-retail supervisor,store manager,0.9626672788797102,2 | 11 | 6,inventory management | merchandising | training | sales | retail experience
-dental hygienist,surgeon,0.9626199182538663,0 | 10 | 12,patient care | cpr | bls | continuing education | professionalism
-patient care technician,registered nurse,0.9624737869770617,0 | 12 | 10,patient care | bls | cpr | nursing | patient education
-ct technologist,licensed practical nurse,0.9624644083708036,0 | 6 | 12,patient care | bls | cpr | acls | medical terminology
-civil engineer,construction estimator,0.9622443323073656,1 | 6 | 3,project management | business development | excel | engineering | interpersonal skills
-maintenance manager,maintenance supervisor,0.9621409427180864,2 | 1 | 6,plumbing | hvac | supervisory experience | maintenance | training
-design engineer,mechanical engineer,0.961229514556793,1 | 6 | 10,mechanical engineering | project management | manufacturing | autocad | organizational skills
-case manager,physical therapist,0.9611081401475914,0 | 6 | 10,patient care | documentation | cpr | interpersonal skills | critical thinking
-program manager,project manager,0.9611007442889549,1 | 4 | 3,project management | risk management | data analysis | change management | reporting
-environmental engineer,project manager,0.9609632578220505,1 | 4 | 6,project management | engineering | collaboration | data analysis | planning
-manufacturing engineer,project engineer,0.9599281721590006,1 | 6 | 16,project management | autocad | engineering | mechanical engineering | team leadership
-construction project manager,construction superintendent,0.9598920566209087,1 | 2 | 6,project management | construction management | scheduling | quality control | construction
-construction project manager,environmental engineer,0.9580722790449181,1 | 4 | 6,project management | autocad | civil engineering | engineering | planning
-nurse practitioner,physician,0.9573394081575032,0 | 10 | 6,patient care | research | continuing education | interpersonal skills | patient education
-account manager,real estate agent,0.9572950239011176,3 | 6 | 2,sales | negotiation | organizational skills | data analysis | multitasking
-civil engineering technician,project engineer,0.956877483130706,1 | 6 | 3,civil engineering | autocad | project management | organizational skills | analytical skills
-biologist,compliance manager,0.9566776613393221,1 | 4 | 6,data analysis | project management | multitasking | quality assurance | ability to meet deadlines
-environmental engineer,quality engineer,0.9566264776985856,1 | 4 | 6,project management | data analysis | engineering | quality assurance | risk management
-dental hygienist,physician,0.9565895922019709,0 | 10 | 2,patient care | continuing education | interpersonal skills | patient education | collaboration
-ct technologist,surgeon,0.9565322476304067,0 | 6 | 12,patient care | bls | cpr | radiology | continuing education
-civil engineering technician,mechanical engineer,0.956357801452339,1 | 6 | 2,project management | autocad | organizational skills | data analysis | critical thinking
-construction project manager,program manager,0.9563482195612134,1 | 4 | 2,project management | risk management | quality assurance | reporting | budget management
-case manager,occupational therapist,0.9560057929398564,0 | 6 | 12,documentation | patient care | nursing | interpersonal skills | assessment
-physician,surgeon,0.9559824643272047,0 | 10 | 6,patient care | continuing education | research | collaboration | interpersonal skills
-civil engineer,interior designer,0.9559820436703625,1 | 10 | 6,project management | autocad | excel | collaboration | design
-nurse practitioner,respiratory therapist,0.9559266490890796,0 | 12 | 6,bls | patient care | nursing | critical thinking | cpr
-environmental engineer,it manager,0.9551242023984552,1 | 4 | 6,project management | collaboration | data analysis | data management | mentoring
-assistant store manager,merchandising manager,0.9550612030917036,2 | 11 | 3,merchandising | sales | inventory management | training | adaptability
-design engineer,interior designer,0.9549328937766565,1 | 10 | 2,project management | autocad | architecture | excel | manufacturing
-physician,physician assistant,0.9547657350042466,0 | 10 | 6,patient care | interpersonal skills | patient education | pto | research
-occupational therapist,respiratory therapist,0.9544125951584963,0 | 12 | 6,patient care | bls | interpersonal communication | nursing | critical thinking
-account manager,mortgage loan officer,0.9541167210089219,3 | 4 | 6,sales | business development | adaptability | crm | networking
-accountant,financial analyst,0.9539660086146408,4 | 6 | 14,accounting | excel | financial analysis | analytical skills | budgeting
-account executive,outside sales representative,0.9536826354041121,3 | 6 | 9,sales | negotiation | account management | presentation skills | business development
-procurement manager,supply chain manager,0.9534672183632648,1 | 4 | 6,project management | data analysis | analytical skills | excel | budgeting
-construction superintendent,power systems engineer,0.9534562307827428,1 | 2 | 6,project management | quality control | construction management | safety | scheduling
-account executive,mortgage loan officer,0.9531462827671424,3 | 4 | 6,sales | adaptability | business development | crm | lead generation
-civil engineering technician,power systems engineer,0.9531069308584422,1 | 6 | 3,autocad | project management | civil engineering | organizational skills | analytical skills
-operations manager,production supervisor,0.9529979355357134,2 | 1 | 6,training | scheduling | supervision | safety | inventory management
-logistics manager,supply chain manager,0.9528120960884008,1 | 2 | 6,analytical skills | data analysis | excel | project management | inventory management
-account executive,insurance agent,0.952599101294321,3 | 6 | 9,sales | networking | crm | marketing | adaptability
-cook,line cook,0.9519275625966309,2 | 6 | 9,food preparation | sanitation | food safety | food handling | multitasking
-process engineer,quality engineer,0.9516122616049184,1 | 6 | 4,project management | data analysis | manufacturing | process improvement | quality assurance
-embedded software engineer,software engineer,0.95152996638561,8 | 1 | 10,linux | python | c++ | aws | devops
-outside sales representative,recruiter,0.9514570175913646,3 | 6 | 9,sales | negotiation | business development | relationship building | account management
-electrical engineer,manufacturing engineer,0.9514408197516914,1 | 6 | 16,project management | autocad | mechanical engineering | technical writing | troubleshooting
-chemist,compliance manager,0.9514396599551654,1 | 4 | 6,data analysis | analytical skills | collaboration | interpersonal skills | organizational skills
-construction superintendent,production manager,0.9514387752365294,1 | 2 | 6,project management | quality control | safety | budgeting | interpersonal skills
-retail supervisor,warehouse associate,0.9511947290919104,2 | 11 | 6,inventory management | organizational skills | decision making | merchandising | ability to work in a fastpaced environment
-chef,server,0.9511734265335092,2 | 6 | 9,food safety | food preparation | sanitation | hospitality | food handling
-sales consultant,sales representative,0.9509138947545823,3 | 11 | 6,sales | negotiation | product knowledge | driver's license | merchandising
-business analyst,compliance manager,0.9507673670997732,1 | 4 | 6,analytical skills | data analysis | project management | collaboration | interpersonal skills
-construction project manager,project coordinator,0.9504505902486206,1 | 6 | 2,project management | construction management | scheduling | civil engineering | risk management
-general manager,hotel manager,0.950333935252473,2 | 6 | 9,training | scheduling | adaptability | conflict resolution | flexibility
-chef,line cook,0.9502297287220565,2 | 9 | 6,food preparation | food safety | sanitation | cooking | flexibility
-certified nursing assistant,occupational therapist,0.9493691488957028,0 | 6 | 12,patient care | interpersonal skills | bls | nursing | documentation
-certified nursing assistant,medical assistant,0.9492272183743946,0 | 6 | 12,patient care | interpersonal skills | cpr | organizational skills | bls
-physician assistant,surgeon,0.9490867447156587,0 | 10 | 12,patient care | 401k | collaboration | nursing | professionalism
-general manager,warehouse manager,0.9489637702676246,2 | 6 | 9,inventory management | team management | budgeting | adaptability | management
-project manager,supply chain manager,0.9478612780156858,1 | 2 | 6,project management | excel | data analysis | multitasking | budgeting
-mortgage loan officer,real estate agent,0.9475872112484016,3 | 2 | 6,lead generation | sales | coaching | financial analysis | networking
-nurse practitioner,physician assistant,0.9475301335380572,0 | 10 | 6,patient care | collaboration | documentation | nursing | education
-project engineer,qa engineer,0.9470900429492739,1 | 2 | 6,engineering | analytical skills | project management | excel | java
-business development manager,real estate agent,0.9469502329002002,3 | 6 | 1,sales | negotiation | marketing | data analysis | networking
-assistant store manager,store manager,0.9467564019689727,2 | 11 | 6,merchandising | sales | retail experience | inventory management | retail management
-auditor,biologist,0.946648385544192,4 | 1 | 6,data analysis | project management | business development | excel | initiative
-account manager,recruiter,0.9466438872045506,3 | 6 | 9,sales | business development | negotiation | relationship building | account management
-it manager,qa engineer,0.9460767362250502,1 | 4 | 2,data analysis | continuous improvement | interpersonal skills | collaboration | development
-assistant operations manager,assistant store manager,0.9457903953095912,11 | 2 | 6,merchandising | sales | retail experience | inventory management | training
-dental hygienist,nurse manager,0.9457876760129126,0 | 2 | 10,patient care | scheduling | cpr | interpersonal skills | patient education
-production manager,quality engineer,0.9457750635839064,1 | 6 | 4,project management | continuous improvement | quality assurance | quality control | manufacturing
-hotel manager,security supervisor,0.944309701690219,2 | 6 | 9,training | conflict resolution | flexibility | scheduling | supervision
-environmental engineer,process engineer,0.9442812752792499,1 | 4 | 6,project management | analytical skills | collaboration | data analysis | quality assurance
-human resources manager,production manager,0.943661320966268,1 | 2 | 4,project management | collaboration | interpersonal skills | training and development | safety
-case manager,nurse manager,0.9430684057395115,0 | 6 | 10,nursing | patient care | collaboration | cpr | rn license
-buyer,supply chain manager,0.941789262672706,1 | 2 | 6,excel | inventory management | analytical skills | organizational skills | data analysis
-logistics manager,project manager,0.9415974207642839,1 | 2 | 4,project management | excel | negotiation | data analysis | budgeting
-construction manager,quality inspector,0.9413231026961634,1 | 6 | 2,quality control | quality assurance | driver's license | excel | construction management
-procurement manager,project manager,0.9409473206420156,1 | 4 | 3,project management | risk management | contract management | excel | negotiation
-assistant operations manager,store manager,0.9405126032112673,11 | 2 | 6,inventory management | merchandising | sales | interpersonal skills | retail experience
-chemist,procurement manager,0.9404716268677619,1 | 4 | 6,data analysis | analytical skills | excel | written communication | collaboration
-general manager,security supervisor,0.9399814141858668,2 | 6 | 9,training | management | interpersonal skills | decision making | conflict resolution
-host,line cook,0.9397941146544742,2 | 6 | 9,multitasking | flexibility | food safety | sanitation | food handling
-customer success manager,hotel manager,0.9394361017668441,2 | 6 | 3,adaptability | flexibility | inventory management | multitasking | project management
-logistics manager,operations manager,0.9394338782636295,2 | 1 | 6,project management | analytical skills | supervision | inventory management | coaching
-restaurant manager,server,0.9391876980045635,2 | 6 | 9,food safety | food preparation | hospitality | sanitation | flexibility
-operations manager,warehouse manager,0.9391663458989791,2 | 6 | 1,inventory management | management | scheduling | training | organizational skills
-account manager,sales manager,0.939046699637349,3 | 6 | 2,sales | negotiation | business development | presentation skills | relationship building
-data analyst,research associate,0.9388231176666471,4 | 1 | 10,data analysis | r | collaboration | project management | python
-assistant store manager,inside sales representative,0.9386661169686153,11 | 2 | 3,sales | merchandising | inventory management | retail experience | computer skills
-certified nursing assistant,physical therapist,0.9383425936300557,0 | 6 | 12,patient care | cpr | documentation | interpersonal skills | critical thinking
-manufacturing engineer,process engineer,0.9383197142217317,1 | 6 | 16,mechanical engineering | project management | troubleshooting | interpersonal skills | quality
-security supervisor,site supervisor,0.938151767322866,6 | 2 | 1,interpersonal skills | training | scheduling | supervision | decision making
-business development manager,recruiter,0.9381431038925506,3 | 6 | 1,sales | business development | negotiation | relationship building | account management
-biologist,tax manager,0.9381124817837462,4 | 1 | 6,project management | research | data analysis | technical writing | budgeting
-business intelligence analyst,data analyst,0.937834847591542,4 | 1 | 8,data analysis | data visualization | sql | project management | excel
-general manager,restaurant manager,0.9377314479912539,2 | 6 | 9,training | inventory management | scheduling | team management | food safety
-electrical engineer,interior designer,0.9375086229427738,1 | 2 | 6,project management | autocad | revit | computer skills | management
-sales consultant,sales manager,0.9363976969039831,3 | 6 | 2,sales | negotiation | adaptability | crm | product knowledge
-manufacturing engineer,quality inspector,0.9363595810247322,1 | 6 | 16,manufacturing | quality control | excel | troubleshooting | analytical skills
-assistant store manager,customer service representative,0.9362589968226583,6 | 11 | 2,retail experience | sales | inventory management | merchandising | retail
-auditor,staff accountant,0.9359865745880763,4 | 1 | 6,accounting | cpa | auditing | excel | financial reporting
-customer service representative,front desk agent,0.9357120243502021,6 | 9 | 2,sales | multitasking | decision making | cash handling | merchandising
-licensed therapist,school counselor,0.9356097583301748,0 | 20 | 6,counseling | documentation | case management | empathy | collaboration
-operations manager,site supervisor,0.9355551454325869,2 | 6 | 1,project management | training | scheduling | supervision | decision making
-site supervisor,warehouse supervisor,0.9351890916225569,2 | 6 | 1,training | organizational skills | scheduling | project management | quality control
-accountant,chemist,0.9351501669371358,4 | 6 | 1,organizational skills | data analysis | analytical skills | excel | interpersonal skills
-customer success manager,financial advisor,0.9350022607919948,3 | 6 | 2,interpersonal skills | multitasking | presentation skills | collaboration | product knowledge
-research associate,research scientist,0.9349081667116566,4 | 1 | 10,data analysis | collaboration | troubleshooting | statistics | project management
-customer service representative,merchandising manager,0.9348346732560995,6 | 11 | 2,sales | decision making | inventory management | merchandising | retail
-general manager,merchandising manager,0.934487175490335,2 | 6 | 11,training | inventory management | management | scheduling | sales
-human resources manager,logistics manager,0.9343493926153696,2 | 1 | 4,coaching | data analysis | excel | project management | continuous improvement
-controls engineer,electrical engineer,0.9342016513103009,1 | 4 | 16,electrical engineering | project management | autocad | data analysis | mechanical engineering
-civil engineering technician,quality inspector,0.9341038829276513,1 | 6 | 3,project management | civil engineering | data analysis | interpersonal skills | travel
-full stack developer,software engineer,0.9339442619461349,8 | 1 | 18,java | sql | javascript | aws | python
-hotel manager,warehouse supervisor,0.9339442619461348,2 | 6 | 9,training | adaptability | scheduling | inventory management | multitasking
-recruiter,sales manager,0.9337800628093295,3 | 6 | 2,sales | negotiation | business development | relationship building | account management
-claims adjuster,executive assistant,0.9333441247487626,6 | 1 | 14,organizational skills | multitasking | written communication | analytical skills | data analysis
-human resources manager,operations manager,0.9328363414261063,2 | 1 | 6,project management | training | management | safety | coaching
-construction superintendent,production supervisor,0.9326914982580858,1 | 2 | 6,quality control | scheduling | safety | interpersonal skills | quality assurance
-professor,teacher,0.9326139201414752,10 | 6 | 12,curriculum development | collaboration | teaching | diversity | critical thinking
-buyer,logistics manager,0.9316230195364142,1 | 2 | 3,negotiation | excel | analytical skills | inventory management | data analysis
-assistant operations manager,customer service representative,0.9314057781652814,6 | 11 | 2,retail experience | sales | cash handling | inventory management | merchandising
-auditor,tax manager,0.9303311112253865,4 | 1 | 6,accounting | cpa | project management | analytical skills | data analysis
-insurance agent,outside sales representative,0.9297669512542731,3 | 6 | 9,sales | lead generation | networking | flexibility | crm
-outside sales representative,sales consultant,0.9287182803261851,3 | 6 | 9,sales | negotiation | adaptability | crm | self motivation
-maintenance manager,operations manager,0.9281655447777377,2 | 1 | 6,project management | scheduling | training | inventory management | supervision
-financial advisor,sales manager,0.9277683401716256,3 | 6 | 2,sales | business development | presentation skills | marketing | multitasking
-line cook,server,0.9276782484214302,2 | 9 | 6,food safety | food preparation | food handling | sanitation | cleaning
-controls engineer,project engineer,0.927098538679029,1 | 2 | 4,project management | autocad | mechanical engineering | electrical engineering | scheduling
-maintenance manager,production supervisor,0.9268827601018406,1 | 2 | 6,scheduling | training | decision making | organization | inventory management
-instructor,learning and development specialist,0.9258692490540372,10 | 6 | 2,curriculum development | organizational skills | conflict resolution | safety | teaching
-business analyst,qa engineer,0.9252133019595787,1 | 6 | 4,data analysis | analytical skills | excel | interpersonal skills | collaboration
-bartender,front desk agent,0.9246677167950396,9 | 7 | 15,adaptability | decision making | cash handling | multitasking | sales
-insurance agent,recruiter,0.9223855913043011,3 | 6 | 9,sales | adaptability | motivation | relationship building | interpersonal skills
-maintenance supervisor,production supervisor,0.9213981439953957,1 | 2 | 6,training | supervision | quality control | interpersonal skills | safety
-buyer,procurement manager,0.9211625710347885,1 | 3 | 6,negotiation | excel | analytical skills | contract management | budgeting
-cook,restaurant manager,0.920669315896245,2 | 6 | 9,food safety | food preparation | sanitation | hospitality | multitasking
-research associate,tax manager,0.9204166787959047,4 | 1 | 10,research | project management | data analysis | analytical skills | budgeting
-controls engineer,mechanical engineer,0.919920852332559,1 | 16 | 4,project management | mechanical engineering | autocad | troubleshooting | data analysis
-qa engineer,solutions architect,0.9185972002249574,1 | 8 | 2,analytical skills | mentoring | data analysis | collaboration | linux
-learning and development specialist,medical director,0.917726235643259,10 | 2 | 1,collaboration | conflict resolution | data analysis | decision making | quality assurance
-accounts receivable specialist,administrative coordinator,0.9167196639012191,6 | 12 | 2,excel | medical terminology | organizational skills | adaptability | analytical skills
-administrative coordinator,security supervisor,0.9163682186772164,6 | 2 | 15,interpersonal skills | scheduling | decision making | analytical skills | data analysis
-fitness instructor,pharmacist,0.9162958517811894,2 | 6 | 0,interpersonal skills | supervision | coaching | conflict resolution | mentoring
-customer success manager,sales manager,0.914822649056637,3 | 6 | 2,data analysis | adaptability | flexibility | multitasking | presentation skills
-business analyst,it manager,0.9145945223947188,1 | 4 | 6,project management | change management | interpersonal skills | troubleshooting | collaboration
-sales manager,sales representative,0.913462486058012,3 | 2 | 6,sales | negotiation | business development | presentation skills | relationship building
-automotive technician,it support specialist,0.9121817098024457,16 | 6 | 3,troubleshooting | driver's license | training | account management | interpersonal skills
-academic advisor,special education teacher,0.911597806356152,10 | 6 | 2,collaboration | interpersonal skills | teaching | curriculum development | organizational skills
-administrative assistant,administrative coordinator,0.910899447169828,6 | 14 | 2,excel | organizational skills | interpersonal skills | scheduling | project management
-pharmacist,site supervisor,0.9108898592869626,2 | 6 | 0,interpersonal skills | supervision | training | inventory management | collaboration
-account manager,financial advisor,0.9089812099498853,3 | 6 | 4,sales | business development | presentation skills | organizational skills | multitasking
-chef,warehouse associate,0.9085265582877595,2 | 6 | 9,inventory management | food safety | lifting | bending | inventory control
-academic advisor,learning and development specialist,0.9058587403221312,10 | 6 | 2,collaboration | project management | curriculum development | organizational skills | critical thinking
-business analyst,data analyst,0.9055276930075209,1 | 4 | 6,project management | data analysis | sql | collaboration | critical thinking
-store manager,warehouse associate,0.9054086578037455,2 | 11 | 6,inventory management | organizational skills | ability to work in a fastpaced environment | inventory control | lifting
-maintenance supervisor,operations manager,0.9048746967212271,2 | 1 | 6,training | supervision | interpersonal skills | organizational skills | supervisory experience
-human resources generalist,human resources manager,0.9047765759995906,2 | 15 | 1,performance management | training | project management | compliance | conflict resolution
-case manager,licensed therapist,0.9032123577251158,0 | 6 | 20,social work | documentation | collaboration | case management | counseling
-data engineer,software engineer,0.902626167086907,8 | 1 | 10,java | sql | aws | python | project management
-customer success manager,human resources business partner,0.9021672908844337,15 | 1 | 6,project management | adaptability | data analysis | collaboration | performance management
-professor,special education teacher,0.901261697741051,10 | 6 | 4,collaboration | curriculum development | teaching | data analysis | interpersonal skills
-network engineer,systems administrator,0.9009507474950726,16 | 8 | 1,troubleshooting | networking | python | project management | documentation
-financial advisor,property manager,0.9008558613756962,6 | 3 | 2,sales | interpersonal skills | marketing | multitasking | organizational skills
-special education teacher,teaching assistant,0.9006548164055426,10 | 6 | 2,collaboration | teaching | interpersonal skills | education | empathy
-construction superintendent,machinist,0.9001745902899553,1 | 2 | 16,quality control | project management | safety | interpersonal skills | engineering
-fitness instructor,physical therapist,0.9000892073472965,0 | 2 | 6,cpr | interpersonal skills | scheduling | supervision | evaluation
-special education teacher,teacher,0.8997112283312386,10 | 6 | 17,curriculum development | collaboration | teaching | assessment | empathy
-hvac technician,maintenance technician,0.8994922272988488,23 | 16 | 6,troubleshooting | hvac | maintenance | plumbing | valid driver's license
-business analyst,healthcare administrator,0.8989542170318378,1 | 6 | 4,analytical skills | excel | outlook | data analysis | interpersonal skills
-office manager,security supervisor,0.8983712845901486,2 | 6 | 9,interpersonal skills | training | flexibility | scheduling | decision making
-fitness instructor,security officer,0.8982623488013124,6 | 0 | 9,first aid | cpr | safety | adaptability | conflict resolution
-pharmacist,receptionist,0.8967653066149135,6 | 2 | 0,patient care | inventory management | supervision | organizational skills | professionalism
-inside sales representative,merchandising manager,0.8964159462546477,11 | 3 | 2,inventory management | sales | product knowledge | merchandising | standing
-logistics manager,property manager,0.8963355505882312,2 | 6 | 3,excel | supervision | coaching | data analysis | project management
-operations manager,property manager,0.8962787933194932,2 | 6 | 1,supervision | interpersonal skills | sales | coaching | organizational skills
-business analyst,research scientist,0.8953800992734153,4 | 1 | 6,data analysis | analytical skills | collaboration | troubleshooting | critical thinking
-project manager,solutions architect,0.895340458831072,1 | 3 | 2,project management | client relations | collaboration | data analysis | team leadership
-fitness instructor,instructor,0.8931273873339355,6 | 2 | 10,interpersonal skills | safety | teaching | conflict resolution | adaptability
-case manager,school counselor,0.8927994707636417,0 | 6 | 20,documentation | case management | driver's license | counseling | collaboration
-it manager,solutions architect,0.8922475622488879,1 | 3 | 4,project management | collaboration | data analysis | team leadership | linux
-medical director,program coordinator,0.8910891416949476,1 | 10 | 2,collaboration | education | conflict resolution | data analysis | research
-financial advisor,leasing consultant,0.890846347261332,6 | 3 | 2,sales | organizational skills | marketing | multitasking | collaboration
-academic advisor,professor,0.890515434539147,10 | 6 | 12,collaboration | teaching | mentoring | education | critical thinking
-maintenance supervisor,production worker,0.8901889623706616,1 | 6 | 2,maintenance | multitasking | quality control | safety | troubleshooting
-human resources business partner,human resources generalist,0.8895090082248461,15 | 2 | 1,performance management | conflict resolution | interpersonal skills | project management | decision making
-compliance manager,research scientist,0.8891154775574055,4 | 1 | 6,analytical skills | collaboration | data analysis | project management | organizational skills
-inside sales representative,sales representative,0.8878345689612329,3 | 11 | 2,sales | retail experience | merchandising | product knowledge | inventory management
-office manager,warehouse supervisor,0.8877739090739416,2 | 6 | 9,organizational skills | scheduling | adaptability | excel | training
-administrative assistant,executive assistant,0.8870616357187737,6 | 1 | 14,organizational skills | excel | interpersonal skills | project management | multitasking
-professor,teaching assistant,0.8868701720569659,10 | 12 | 0,mentoring | collaboration | education | teaching | interpersonal skills
-hotel manager,office manager,0.886582923412108,2 | 4 | 9,scheduling | adaptability | training | budgeting | flexibility
-academic advisor,teaching assistant,0.8858308843357261,10 | 12 | 6,mentoring | collaboration | education | teaching | interpersonal skills
-leasing consultant,property manager,0.8852120989473085,6 | 3 | 2,sales | marketing | computer skills | driver's license | multitasking
-healthcare administrator,supply chain manager,0.8839638066575503,1 | 6 | 4,analytical skills | excel | strategic planning | scheduling | budgeting
-administrative coordinator,executive assistant,0.8838956334276061,6 | 1 | 14,organizational skills | interpersonal skills | excel | adaptability | powerpoint
-host,warehouse associate,0.8829779870105089,2 | 6 | 7,food safety | ability to work in a fastpaced environment | lifting | organizational skills | bending
-front desk agent,general manager,0.8825976896058039,2 | 6 | 9,sales | adaptability | decision making | multitasking | flexibility
-human resources business partner,human resources manager,0.8813033376727096,15 | 1 | 2,project management | performance management | data analysis | collaboration | coaching
-licensed therapist,social worker,0.881171947920314,20 | 0 | 10,social work | psychology | collaboration | case management | counseling
-banker,recruiter,0.8794387998997282,3 | 1 | 6,sales | relationship building | adaptability | collaboration | coaching
-receptionist,site supervisor,0.8788638108839263,6 | 2 | 0,organizational skills | scheduling | data entry | multitasking | inventory management
-academic advisor,teacher,0.8774206647718983,10 | 6 | 12,collaboration | teaching | curriculum development | diversity | empathy
-field service technician,it support specialist,0.8770601945474351,16 | 3 | 6,troubleshooting | driver's license | project management | training | written communication
-learning and development specialist,program coordinator,0.8766536630824832,10 | 1 | 6,project management | collaboration | conflict resolution | excel | written communication
-host,server,0.8765682546416568,2 | 7 | 6,hospitality | food safety | sanitation | food handling | ability to work in a fastpaced environment
-chemist,healthcare administrator,0.8758487326046206,6 | 4 | 1,analytical skills | excel | adaptability | flexibility | outlook
-accounts receivable specialist,healthcare administrator,0.8756894378522753,6 | 4 | 12,medical terminology | data entry | adaptability | analytical skills | excel
-accountant,logistics coordinator,0.8737145946946613,6 | 4 | 2,accounting | data analysis | excel | interpersonal skills | multitasking
-administrative coordinator,security officer,0.8721275019278472,6 | 9 | 2,adaptability | lifting | professionalism | analytical skills | interpersonal skills
-customer service representative,truck driver,0.8709325844391337,6 | 9 | 3,lifting | cleaning | interpersonal skills | organizational skills | physical strength
-human resources generalist,production supervisor,0.8704723282810193,2 | 1 | 15,training | decision making | interpersonal skills | conflict resolution | performance management
-administrative assistant,chemist,0.8698210844017373,6 | 1 | 4,organizational skills | excel | interpersonal skills | analytical skills | data analysis
-biologist,clinical research coordinator,0.8681642694865161,4 | 1 | 6,data analysis | multitasking | quality assurance | research | project management
-program coordinator,project manager,0.8672561628929398,1 | 6 | 10,project management | collaboration | excel | conflict resolution | change management
-machinist,production manager,0.8665450215121003,1 | 2 | 16,manufacturing | quality control | engineering | food safety | interpersonal skills
-production supervisor,production worker,0.8660256995380918,1 | 6 | 2,manufacturing | inventory management | organization | quality control | safety
-occupational therapist,school counselor,0.8653808750005193,0 | 6 | 12,documentation | interpersonal skills | safety | 401k | compassion
-academic advisor,instructor,0.8650058026149992,10 | 6 | 2,interpersonal skills | teaching | curriculum development | organizational skills | project management
-medical assistant,physical therapist,0.8634677591432854,0 | 6 | 12,patient care | cpr | interpersonal skills | critical thinking | scheduling
-data engineer,full stack developer,0.8632945494199441,8 | 4 | 1,python | sql | java | aws | troubleshooting
-production worker,quality inspector,0.862800895882022,1 | 6 | 16,manufacturing | quality control | troubleshooting | organization | analytical skills
-automotive technician,service technician,0.8625391677723809,16 | 3 | 6,driver's license | valid driver's license | troubleshooting | maintenance | motivation
-machinist,maintenance supervisor,0.8619524547730116,1 | 2 | 16,quality control | interpersonal skills | troubleshooting | safety | project management
-security officer,security supervisor,0.8617413943680473,6 | 2 | 9,computer skills | driver's license | flexibility | adaptability | analytical skills
-business analyst,business intelligence analyst,0.8615481083698318,1 | 4 | 6,project management | data analysis | analytical skills | sql | excel
-medical assistant,receptionist,0.8614405009708757,6 | 12 | 0,scheduling | data entry | patient care | organizational skills | medical terminology
-attorney,legal counsel,0.8613610333119875,22 | 6 | 3,legal research | legal writing | negotiation | organizational skills | collaboration
-chemist,logistics coordinator,0.8599573128142549,6 | 4 | 2,data analysis | excel | interpersonal skills | organizational skills | written communication
-leasing consultant,outside sales representative,0.8597559917190483,3 | 6 | 1,sales | marketing | organizational skills | computer skills | data analysis
-logistics coordinator,security supervisor,0.8589918416244181,6 | 2 | 4,interpersonal skills | data analysis | excel | organization | compliance
-accountant,accounts receivable specialist,0.85847762497737,4 | 6 | 14,accounting | excel | organizational skills | analytical skills | data analysis
-it support specialist,mechanic,0.855631403995019,16 | 6 | 1,troubleshooting | driver's license | interpersonal skills | documentation | inventory control
-banker,sales manager,0.8551722203838343,3 | 6 | 2,sales | relationship building | adaptability | coaching | data analysis
-business intelligence analyst,financial analyst,0.8548370843347681,4 | 6 | 14,data analysis | excel | analytical skills | project management | data visualization
-host,housekeeper,0.8524739357931692,7 | 2 | 6,multitasking | physical stamina | cleaning | sanitation | lifting
-recruiter,tax accountant,0.8515972915064963,3 | 7 | 10,sales | collaboration | fastpaced environment | coaching | excel
-data engineer,embedded software engineer,0.8502866638637189,8 | 1 | 10,python | aws | troubleshooting | devops | linux
-it support specialist,service technician,0.85,16 | 3 | 6,troubleshooting | driver's license | adaptability | interpersonal skills | oral communication
-it support specialist,network engineer,0.8499729839720955,16 | 6 | 3,troubleshooting | networking | interpersonal skills | project management | documentation
-it support specialist,maintenance technician,0.8474988556598927,16 | 6 | 3,troubleshooting | driver's license | interpersonal skills | prioritization | written communication
-bartender,customer service representative,0.8471302438948372,9 | 6 | 7,sales | multitasking | decision making | cash handling | merchandising
-financial advisor,legal counsel,0.8467066109578009,3 | 6 | 4,interpersonal skills | organizational skills | risk management | collaboration | regulatory compliance
-field service technician,service technician,0.8460854310747131,3 | 16 | 6,troubleshooting | valid driver's license | driver's license | maintenance | travel
-claims adjuster,quality inspector,0.8455844666187251,6 | 1 | 3,analytical skills | microsoft word | documentation | driver's license | excel
-embedded software engineer,full stack developer,0.843851243851426,8 | 1 | 16,python | linux | aws | troubleshooting | devops
-human resources manager,medical director,0.8425578014075258,2 | 1 | 10,collaboration | data analysis | management | conflict resolution | development
-automotive technician,field service technician,0.8416989730820337,16 | 3 | 2,valid driver's license | maintenance | troubleshooting | driver's license | sales
-front desk agent,truck driver,0.8415690937597382,6 | 9 | 7,adaptability | lifting | flexibility | interpersonal skills | organizational skills
-medical technologist,security officer,0.8378145870742636,6 | 0 | 1,computer skills | cpr | interpersonal skills | excel | training
-clinical research coordinator,tax manager,0.8356818871164201,4 | 6 | 1,analytical skills | research | data analysis | interpersonal skills | organizational skills
-customer success manager,legal counsel,0.8355931226465452,3 | 6 | 1,collaboration | adaptability | interpersonal skills | analytical skills | flexibility
-chemist,clinical research coordinator,0.8354563412243804,4 | 6 | 1,data analysis | organizational skills | analytical skills | interpersonal skills | travel
-electrician,retail sales associate,0.8338606041300846,7 | 11 | 2,cash handling | driving | safety | lifting | fastpaced environment
-administrative assistant,claims adjuster,0.8335147786930465,6 | 1 | 14,organizational skills | multitasking | analytical skills | microsoft word | written communication
-banker,business development manager,0.8327977669693021,3 | 1 | 6,sales | relationship building | adaptability | data analysis | integrity
-medical technologist,quality inspector,0.8325963614977888,1 | 6 | 0,quality control | quality assurance | troubleshooting | computer skills | organization
-medical technologist,physical therapist,0.8321710039714149,0 | 6 | 2,patient care | cpr | interpersonal skills | bls | continuing education
-mortgage loan officer,tax accountant,0.8313543168801293,3 | 4 | 2,sales | tax preparation | accounting | coaching | cpa
-business analyst,network engineer,0.8309416911927421,1 | 6 | 16,troubleshooting | interpersonal skills | project management | analytical skills | documentation
-field service technician,systems administrator,0.8272632444229991,16 | 3 | 1,troubleshooting | project management | documentation | verbal communication | written communication
-real estate agent,tax accountant,0.8266940379132839,3 | 2 | 10,sales | marketing | coaching | analytical skills | excel
-bartender,electrician,0.8259895118305851,7 | 15 | 11,cash handling | decision making | product knowledge | lifting | safety
-electrician,store manager,0.824793309746825,11 | 2 | 7,cash handling | lifting | fastpaced environment | organization | retail
-bartender,truck driver,0.8190152298267468,9 | 7 | 6,adaptability | flexibility | lifting | product knowledge | scheduling
-automotive technician,maintenance technician,0.8155260397084286,16 | 6 | 3,maintenance | valid driver's license | troubleshooting | driver's license | safety
-business analyst,systems administrator,0.8117090271010347,1 | 16 | 8,troubleshooting | change management | project management | presentation skills | data analysis
-retail sales associate,store manager,0.8115108981977782,11 | 7 | 2,merchandising | cash handling | inventory management | store management | retail experience
-maintenance technician,mechanic,0.8103078300877434,16 | 6 | 9,troubleshooting | maintenance | quality control | driver's license | driving
-electrician,housekeeper,0.8074067371021344,7 | 16 | 6,lifting | physical strength | safety | bending | flexibility
-field service technician,mechanic,0.8059493939906083,16 | 1 | 2,troubleshooting | maintenance | documentation | decision making | driver's license
-hvac technician,maintenance supervisor,0.8019223437314679,2 | 16 | 23,maintenance | training | plumbing | hvac | troubleshooting
-bartender,housekeeper,0.7946795761774588,7 | 9 | 6,multitasking | lifting | ability to work independently | flexibility | safety
-school counselor,social worker,0.7927796743435361,20 | 0 | 6,case management | counseling | documentation | collaboration | psychology
-bartender,retail sales associate,0.7872563209946358,7 | 11 | 9,cash handling | merchandising | sales | fastpaced environment | lifting
-hvac technician,maintenance manager,0.7758606132598664,2 | 23 | 16,hvac | decision making | plumbing | maintenance | training
-hair stylist,truck driver,0.7594325608934834,9 | 6 | 2,flexibility | organizational skills | scheduling | adaptability | product knowledge
-hair stylist,security officer,0.7244554121011418,9 | 6 | 2,flexibility | collaboration | professionalism | scheduling | technical skills
-hair stylist,host,0.690489896046118,9 | 6 | 2,flexibility | organization | organizational skills | ability to work in a fastpaced environment | professionalism
-attorney,financial advisor,0.6830134905171072,6 | 3 | 10,organizational skills | interpersonal skills | collaboration | written communication | business development
-attorney,leasing consultant,0.6777067235064329,6 | 3 | 10,organizational skills | collaboration | interpersonal skills | negotiation | research
-case manager,social worker,0.6745844301410238,0 | 20 | 10,social work | case management | collaboration | documentation | counseling
+retail supervisor,store manager,0.9906333865635535,1 | 12 | 2,merchandising | inventory management | sales | training | retail experience
+licensed practical nurse,physician,0.9889449717472063,0 | 16 | 1,patient care | healthcare | collaboration | patient education | medical
+physician,physician assistant,0.988808876174957,0 | 11 | 16,patient care | healthcare | research | patient education | collaboration
+licensed practical nurse,registered nurse,0.988034677838903,0 | 18 | 7,nursing | patient care | cpr | bls | medication administration
+nurse practitioner,registered nurse,0.9880158705326555,0 | 18 | 11,nursing | patient care | bls | critical thinking | patient education
+physician,surgeon,0.9875847308355478,0 | 11 | 1,patient care | healthcare | 401k | medical | bls
+licensed practical nurse,surgeon,0.9870151865861839,0 | 1 | 11,patient care | bls | healthcare | cpr | critical thinking
+physician assistant,surgeon,0.9846855494148801,0 | 11 | 7,patient care | healthcare | bls | 401k | interpersonal skills
+account executive,account manager,0.9846171216524244,2 | 11 | 7,sales | account management | negotiation | business development | customer relationship management
+electrical engineer,mechanical engineer,0.9838035138756767,3 | 6 | 11,project management | autocad | revit | technical writing | mechanical engineering
+ct technologist,radiologic technologist,0.9833665933285755,0 | 6 | 11,radiology | patient care | medical imaging | bls | medical terminology
+physician,radiologic technologist,0.9829738104338726,0 | 10 | 11,patient care | healthcare | collaboration | 401k | medical
+registered nurse,surgeon,0.9824250395936822,0 | 7 | 11,patient care | bls | healthcare | cpr | critical thinking
+radiologic technologist,registered nurse,0.9815763325306477,0 | 7 | 11,patient care | bls | critical thinking | cpr | healthcare
+dental hygienist,physician,0.9811360436129852,0 | 1 | 16,patient care | collaboration | healthcare | patient education | 401k
+civil engineer,construction project manager,0.9810799395285039,3 | 2 | 11,project management | autocad | civil engineering | construction | analytical skills
+construction project manager,electrical engineer,0.9798845288092679,3 | 6 | 11,project management | autocad | revit | quality control | technical writing
+accountant,staff accountant,0.978678045507322,4 | 15 | 11,accounting | excel | financial reporting | analytical skills | attention to detail
+electrical engineer,project engineer,0.9779979505423434,3 | 6 | 2,project management | autocad | electrical engineering | quality control | technical writing
+nurse manager,physical therapist,0.9779299668576038,0 | 1 | 7,patient care | critical thinking | cpr | interpersonal skills | documentation
+physician assistant,registered nurse,0.9770343712831727,0 | 7 | 11,patient care | healthcare | bls | patient education | interpersonal skills
+occupational therapist,physical therapist,0.9762274009927056,0 | 7 | 17,patient care | documentation | critical thinking | interpersonal skills | cpr
+environmental engineer,procurement manager,0.9746109052081039,3 | 4 | 2,project management | data analysis | collaboration | interpersonal skills | risk management
+licensed practical nurse,nurse practitioner,0.9746094261782977,0 | 16 | 11,nursing | patient care | patient education | bls | documentation
+assistant store manager,retail supervisor,0.9742934432532303,12 | 1 | 2,merchandising | training | sales | inventory management | retail experience
+cook,line cook,0.9740467311136829,1 | 7 | 10,sanitation | food preparation | food safety | cooking | food handling
+assistant store manager,store manager,0.9730061795749586,12 | 1 | 2,merchandising | sales | inventory management | scheduling | training
+nurse practitioner,physician assistant,0.9724095824768624,0 | 11 | 16,patient care | interpersonal skills | healthcare | bls | patient education
+auditor,controller,0.971647432828907,4 | 3 | 11,accounting | financial reporting | cpa | excel | project management
+mechanical engineer,power systems engineer,0.9715794208477859,3 | 11 | 6,project management | mechanical engineering | engineering | mentoring | technical writing
+account executive,outside sales representative,0.9705830629581002,2 | 11 | 7,sales | crm | negotiation | presentation skills | account management
+construction project manager,power systems engineer,0.9701723742307428,3 | 11 | 6,project management | risk management | engineering | presentation skills | project planning
+electrical engineer,power systems engineer,0.9698269904597978,3 | 6 | 11,electrical engineering | project management | technical writing | mechanical engineering | written communication
+dental hygienist,surgeon,0.9695725489824556,0 | 1 | 7,patient care | cpr | bls | healthcare | 401k
+controller,tax manager,0.9689541354107578,4 | 2 | 3,accounting | finance | cpa | excel | project management
+nurse practitioner,physical therapist,0.9683244398653122,0 | 11 | 18,patient care | documentation | critical thinking | patient education | cpr
+design engineer,mechanical engineer,0.9683184440924277,3 | 6 | 11,mechanical engineering | project management | autocad | design | engineering
+dental hygienist,physician assistant,0.9681929819977745,0 | 1 | 16,patient care | 401k | patient education | bls | healthcare
+construction superintendent,project manager,0.9678022293016397,3 | 1 | 6,project management | construction management | scheduling | budgeting | quality control
+ct technologist,surgeon,0.9673341800441508,0 | 11 | 7,patient care | bls | healthcare | cpr | critical thinking
+construction project manager,project engineer,0.9672092209818118,3 | 6 | 4,project management | engineering | autocad | civil engineering | budgeting
+ct technologist,dental hygienist,0.9664021634505388,0 | 2 | 1,patient care | cpr | attention to detail | bls | healthcare
+program manager,project manager,0.9656941593383748,3 | 4 | 13,project management | risk management | stakeholder management | data analysis | engineering
+construction manager,construction superintendent,0.9652535379491568,3 | 1 | 6,project management | construction management | scheduling | construction | supervision
+construction project manager,construction superintendent,0.9648676321132974,3 | 6 | 11,project management | construction management | construction | scheduling | quality control
+civil engineer,electrical engineer,0.9643304941650703,3 | 2 | 6,autocad | project management | quality control | technical writing | budgeting
+nurse manager,nurse practitioner,0.9642912662498425,0 | 11 | 18,nursing | patient care | bls | critical thinking | quality improvement
+civil engineer,power systems engineer,0.9640371427138734,3 | 11 | 2,project management | technical writing | electrical engineering | engineering | mechanical engineering
+construction manager,construction project manager,0.963942521722735,3 | 1 | 11,project management | construction management | construction | scheduling | civil engineering
+maintenance supervisor,production supervisor,0.9638524951897521,6 | 1 | 13,training | scheduling | supervision | safety | supervisory experience
+account manager,business development manager,0.9625012069371656,2 | 3 | 7,sales | negotiation | account management | business development | data analysis
+maintenance manager,production manager,0.9617606901846563,6 | 3 | 1,project management | scheduling | maintenance | interpersonal skills | team leadership
+nurse practitioner,occupational therapist,0.9614979373507083,0 | 11 | 16,patient care | collaboration | critical thinking | documentation | interpersonal skills
+maintenance technician,mechanic,0.9609205812178271,6 | 10 | 11,troubleshooting | maintenance | attention to detail | computer skills | electrical
+construction project manager,project manager,0.9608194348030038,3 | 11 | 4,project management | budgeting | construction management | scheduling | engineering
+nurse manager,professor,0.9600483028814961,0 | 1 | 16,collaboration | data analysis | patient care | education | clinical experience
+construction project manager,environmental engineer,0.9598190747973647,3 | 2 | 4,project management | civil engineering | risk management | collaboration | engineering
+construction superintendent,project engineer,0.9595504852067182,3 | 6 | 1,project management | scheduling | budgeting | budget management | attention to detail
+design engineer,project engineer,0.9578758621049448,3 | 6 | 11,project management | mechanical engineering | electrical | manufacturing | autocad
+production supervisor,warehouse supervisor,0.9576188216630007,1 | 6 | 13,training | safety | supervisory experience | team management | attention to detail
+design engineer,electrical engineer,0.9571608935744945,3 | 6 | 11,project management | autocad | revit | technical writing | quality control
+chef,restaurant manager,0.9567846198732187,1 | 7 | 13,food safety | inventory management | food preparation | sanitation | training
+auditor,tax manager,0.9556477366439963,4 | 3 | 11,accounting | cpa | excel | project management | attention to detail
+nurse practitioner,professor,0.9555130198873873,0 | 11 | 16,research | collaboration | patient care | teaching | assessment
+property manager,tax manager,0.9551057174595742,4 | 2 | 7,attention to detail | interpersonal skills | excel | project management | compliance
+case manager,licensed therapist,0.9549182494812631,14 | 0 | 11,social work | case management | collaboration | crisis intervention | counseling
+network engineer,systems administrator,0.954859302912314,6 | 5 | 3,troubleshooting | python | project management | security | networking
+business analyst,cybersecurity analyst,0.9545536510184605,3 | 5 | 11,data analysis | analytical skills | project management | sql | attention to detail
+environmental engineer,program manager,0.9540949442417156,3 | 4 | 11,project management | data analysis | collaboration | risk management | engineering
+maintenance manager,maintenance supervisor,0.95387352691457,6 | 1 | 3,maintenance | plumbing | electrical | scheduling | training
+assistant store manager,customer service representative,0.9537697250709166,12 | 2 | 7,sales | retail experience | attention to detail | retail | decision making
+hvac technician,maintenance technician,0.9534780581829224,6 | 10 | 7,troubleshooting | electrical | maintenance | hvac | attention to detail
+nurse manager,occupational therapist,0.9530796716368516,0 | 7 | 1,patient care | collaboration | critical thinking | interpersonal skills | cpr
+qa engineer,quality engineer,0.9505799303053164,6 | 3 | 11,quality assurance | data analysis | analytical skills | quality control | attention to detail
+account manager,outside sales representative,0.9504857380196496,2 | 11 | 7,sales | negotiation | customer relationship management | account management | business development
+business development manager,mortgage loan officer,0.9496549543277889,2 | 3 | 7,lead generation | adaptability | relationship building | sales | multitasking
+construction manager,project manager,0.9493188358626848,3 | 1 | 11,project management | construction management | scheduling | engineering | civil engineering
+accountant,financial analyst,0.9487116358811843,4 | 11 | 15,excel | financial reporting | accounting | attention to detail | analytical skills
+production manager,qa engineer,0.9475400148235323,6 | 3 | 11,attention to detail | collaboration | quality control | organizational skills | quality assurance
+general manager,restaurant manager,0.9474509787577132,1 | 13 | 2,inventory management | training | scheduling | food safety | team leadership
+marketing manager,procurement manager,0.9470251007849452,3 | 4 | 2,project management | data analysis | analytical skills | collaboration | attention to detail
+account executive,business development manager,0.9468303695512186,2 | 7 | 4,sales | business development | relationship building | negotiation | account management
+account manager,mortgage loan officer,0.9460273464733702,2 | 7 | 3,sales | attention to detail | adaptability | relationship building | analytical skills
+customer service representative,retail supervisor,0.9454865156709247,12 | 7 | 1,sales | retail experience | decision making | inventory management | attention to detail
+accounting manager,controller,0.9453773938426621,4 | 11 | 3,accounting | budgeting | excel | financial reporting | financial analysis
+physical therapist,professor,0.9452725881149691,0 | 1 | 16,patient care | assessment | collaboration | diversity | mentoring
+accountant,accounting manager,0.9441059434134838,4 | 11 | 15,accounting | excel | financial reporting | budgeting | financial analysis
+financial analyst,staff accountant,0.9440682983788846,4 | 15 | 11,excel | accounting | financial reporting | analytical skills | attention to detail
+procurement manager,program manager,0.9438726144214247,3 | 4 | 2,project management | data analysis | risk management | collaboration | reporting
+maintenance manager,production supervisor,0.9438252776470554,6 | 1 | 13,training | scheduling | interpersonal skills | supervisory experience | supervision
+merchandising manager,retail supervisor,0.943566363071598,1 | 12 | 7,merchandising | training | inventory management | sales | coaching
+operations manager,site supervisor,0.9432650126467838,1 | 13 | 3,decision making | scheduling | project management | supervision | interpersonal skills
+accounting manager,auditor,0.9430456326170398,4 | 3 | 11,accounting | cpa | financial reporting | excel | financial statements
+sales consultant,sales representative,0.9429702468566593,2 | 7 | 12,sales | adaptability | attention to detail | business development | negotiation
+account manager,financial advisor,0.9428101285975995,2 | 11 | 7,sales | business development | adaptability | project management | relationship building
+civil engineering technician,project engineer,0.9427923678114499,3 | 6 | 4,autocad | engineering | project management | civil engineering | construction
+assistant store manager,merchandising manager,0.9411289471757963,12 | 1 | 7,merchandising | training | inventory management | sales | adaptability
+certified nursing assistant,registered nurse,0.9410173604268783,0 | 7 | 19,patient care | bls | nursing | critical thinking | cpr
+general manager,operations manager,0.9408713691831648,1 | 13 | 2,inventory management | training | attention to detail | scheduling | team management
+auditor,financial analyst,0.9404208578624292,4 | 11 | 3,accounting | analytical skills | financial reporting | excel | interpersonal skills
+full stack developer,software engineer,0.9400584574232423,5 | 6 | 3,sql | python | java | javascript | aws
+fitness instructor,physical therapist,0.939284423926389,0 | 1 | 11,cpr | interpersonal skills | first aid | patient care | sales
+civil engineering technician,environmental engineer,0.939241506747467,3 | 4 | 6,project management | data analysis | engineering | civil engineering | driver's license
+chemist,quality inspector,0.9387745105874021,6 | 7 | 3,attention to detail | quality control | data analysis | documentation | excel
+general manager,store manager,0.9387622403129363,1 | 2 | 13,inventory management | scheduling | training | team management | attention to detail
+civil engineering technician,construction project manager,0.9386568345977965,3 | 4 | 6,autocad | engineering | project management | civil engineering | construction
+account executive,financial advisor,0.93814654007164,2 | 11 | 7,sales | business development | multitasking | interpersonal skills | adaptability
+electrician,hvac technician,0.93806231360999,6 | 10 | 7,troubleshooting | repair | driver's license | valid driver's license | safety
+marketing manager,program coordinator,0.9376452960729162,3 | 2 | 11,data analysis | project management | flexibility | interpersonal skills | organizational skills
+customer service representative,merchandising manager,0.9375192647167425,7 | 12 | 1,sales | retail | multitasking | inventory management | flexibility
+human resources manager,operations manager,0.9370350020132056,1 | 2 | 13,performance management | attention to detail | decision making | safety | collaboration
+fitness instructor,physician assistant,0.9363686447129602,0 | 11 | 1,interpersonal skills | flexible schedule | organizational skills | patient care | cpr
+construction estimator,environmental engineer,0.9360744822899464,3 | 2 | 4,project management | excel | attention to detail | engineering | civil engineering
+academic advisor,compliance manager,0.9354591446264997,4 | 3 | 0,data analysis | collaboration | project management | budgeting | coaching
+fitness instructor,radiologic technologist,0.9350821680330237,0 | 11 | 1,cpr | attention to detail | computer skills | patient care | first aid
+accounting manager,staff accountant,0.9350331213529499,4 | 15 | 11,accounting | excel | financial reporting | budgeting | attention to detail
+line cook,server,0.9348550936985432,1 | 10 | 7,attention to detail | food preparation | food safety | physical stamina | sanitation
+construction estimator,construction project manager,0.9347768079233947,3 | 11 | 2,project management | budgeting | construction | construction management | engineering
+executive assistant,paralegal,0.934706802560162,11 | 10 | 7,attention to detail | organizational skills | multitasking | project management | excel
+hotel manager,security supervisor,0.9344045093560164,7 | 1 | 13,training | team leadership | adaptability | coaching | conflict resolution
+certified nursing assistant,nurse practitioner,0.9342097283733197,0 | 11 | 19,patient care | bls | nursing | critical thinking | cpr
+certified nursing assistant,physician assistant,0.9342061499175163,0 | 11 | 1,patient care | interpersonal skills | bls | healthcare | documentation
+maintenance technician,quality inspector,0.9333578632676133,6 | 10 | 7,attention to detail | organizational skills | project management | troubleshooting | computer skills
+customer service representative,inside sales representative,0.9333211562109287,2 | 7 | 12,sales | attention to detail | inventory management | retail operations | merchandising
+human resources business partner,operations manager,0.9315376972054455,1 | 13 | 4,performance management | data analysis | analytical skills | decision making | excel
+production manager,quality engineer,0.9311095783463516,6 | 3 | 4,quality control | engineering | project management | quality assurance | attention to detail
+civil engineer,construction estimator,0.9307204230562893,3 | 2 | 11,project management | analytical skills | construction | budgeting | multitasking
+legal counsel,mortgage loan officer,0.9303197255065954,2 | 3 | 7,attention to detail | adaptability | analytical skills | project management | multitasking
+operations manager,warehouse supervisor,0.9294589302153778,1 | 13 | 6,inventory management | training | team management | attention to detail | budgeting
+account manager,sales manager,0.9284910554731934,2 | 7 | 11,sales | negotiation | attention to detail | customer relationship management | data analysis
+academic advisor,claims adjuster,0.9278297053821614,4 | 2 | 11,data analysis | written communication | conflict resolution | evaluation | collaboration
+executive assistant,office manager,0.9277088581960057,11 | 7 | 10,attention to detail | organizational skills | interpersonal skills | multitasking | scheduling
+mechanic,medical technologist,0.9274384940639061,6 | 11 | 10,troubleshooting | attention to detail | computer skills | training | analytical skills
+administrative assistant,executive assistant,0.9273526999991946,7 | 10 | 11,attention to detail | interpersonal skills | multitasking | excel | organization
+operations manager,security supervisor,0.9272281329204645,1 | 7 | 13,training | supervision | team leadership | multitasking | scheduling
+assistant store manager,inside sales representative,0.9271377445172484,2 | 12 | 1,sales | inventory management | attention to detail | adaptability | merchandising
+hvac technician,mechanic,0.9269452815334314,6 | 10 | 7,troubleshooting | maintenance | attention to detail | electrical | training
+academic advisor,healthcare administrator,0.9262344163262186,4 | 0 | 2,data analysis | budgeting | collaboration | project management | data entry
+electrician,field service technician,0.9250482359384458,6 | 2 | 10,troubleshooting | valid driver's license | driver's license | repair | safety
+behavior analyst,licensed therapist,0.9250088842261526,14 | 0 | 11,psychology | counseling | interpersonal skills | social work | supervision
+business analyst,program manager,0.924022761125137,3 | 4 | 11,project management | data analysis | decision making | engineering | reporting
+insurance agent,outside sales representative,0.9235828356944152,2 | 11 | 7,sales | account management | presentation skills | computer skills | marketing
+maintenance supervisor,warehouse supervisor,0.923292429560523,1 | 6 | 7,safety | training | supervisory experience | attention to detail | budgeting
+security supervisor,site supervisor,0.9231025218032232,1 | 7 | 13,interpersonal skills | supervision | conflict resolution | organization | organizational skills
+buyer,property manager,0.9227078901608878,2 | 4 | 1,budgeting | multitasking | attention to detail | reporting | data analysis
+clinical research coordinator,healthcare administrator,0.9224233461079576,0 | 4 | 11,data analysis | collaboration | nursing | training | data entry
+academic advisor,program coordinator,0.9223282964256797,2 | 3 | 11,data analysis | project management | collaboration | strategic planning | decision making
+account executive,sales consultant,0.9223084655275515,2 | 7 | 11,sales | negotiation | adaptability | attention to detail | business development
+accountant,logistics coordinator,0.9219371685318973,4 | 11 | 10,accounting | attention to detail | data analysis | excel | organizational skills
+chef,cook,0.9216820987118026,1 | 7 | 10,food preparation | food safety | sanitation | cooking | inventory management
+academic advisor,property manager,0.9213791011621604,4 | 2 | 11,budgeting | data analysis | data entry | project management | written communication
+nurse manager,respiratory therapist,0.9206811666274631,0 | 18 | 13,critical thinking | acls | bls | decision making | patient care
+restaurant manager,retail supervisor,0.920668888890425,1 | 13 | 12,training | inventory management | coaching | attention to detail | scheduling
+customer service representative,front desk agent,0.920520589164195,7 | 2 | 1,sales | multitasking | retail experience | data entry | flexibility
+account executive,insurance agent,0.9202878934596695,2 | 7 | 11,sales | account management | multitasking | presentation skills | marketing
+property manager,warehouse manager,0.9197888665774014,4 | 1 | 7,attention to detail | budgeting | multitasking | organizational skills | reporting
+account manager,sales consultant,0.9195709285680783,2 | 7 | 11,sales | negotiation | attention to detail | adaptability | business development
+sales consultant,sales manager,0.9192581097621307,2 | 7 | 1,sales | negotiation | attention to detail | business development | organization
+customer success manager,operations manager,0.9185412899783177,1 | 2 | 7,inventory management | attention to detail | project management | training | data analysis
+mechanic,quality inspector,0.9184567352887436,6 | 10 | 11,attention to detail | troubleshooting | computer skills | training | valid driver's license
+inside sales representative,sales representative,0.918185119042644,2 | 7 | 12,sales | inventory management | adaptability | lifting | attention to detail
+physical therapist,respiratory therapist,0.9176889583952537,0 | 18 | 11,documentation | critical thinking | patient care | healthcare | patient education
+human resources business partner,site supervisor,0.9169704339886239,1 | 13 | 3,conflict resolution | interpersonal skills | decision making | management | attention to detail
+sales manager,sales representative,0.91691673382932,2 | 7 | 12,sales | customer relationship management | inventory management | business development | organization
+buyer,procurement manager,0.9166286236461029,3 | 2 | 4,negotiation | analytical skills | data analysis | project management | budgeting
+civil engineering technician,manufacturing engineer,0.9163545065533522,3 | 6 | 4,project management | autocad | data analysis | quality control | engineering
+auditor,research scientist,0.9160526301902183,4 | 11 | 3,data analysis | analytical skills | attention to detail | excel | project management
+pharmacist,security supervisor,0.9157407660699831,7 | 1 | 6,adaptability | organizational skills | conflict resolution | supervision | collaboration
+electrician,maintenance technician,0.9156316555285356,6 | 10 | 2,troubleshooting | valid driver's license | repair | project management | driver's license
+fitness instructor,teaching assistant,0.9155599544444376,0 | 11 | 1,interpersonal skills | cpr | organization | organizational skills | attention to detail
+qa engineer,quality inspector,0.9152933284357279,6 | 3 | 11,attention to detail | quality assurance | quality control | data analysis | engineering
+construction estimator,marketing manager,0.9150011618809671,3 | 2 | 11,project management | attention to detail | analytical skills | multitasking | interpersonal skills
+hvac technician,production worker,0.9148828756494374,6 | 7 | 10,attention to detail | troubleshooting | physical strength | professionalism | ability to work under pressure
+maintenance technician,production worker,0.9144528331973804,6 | 10 | 7,attention to detail | troubleshooting | physical strength | inventory management | walking
+maintenance technician,service technician,0.9143848027021225,6 | 10 | 7,troubleshooting | valid driver's license | attention to detail | project management | electrical
+compliance manager,procurement manager,0.9136510716555843,3 | 4 | 11,project management | analytical skills | data analysis | collaboration | risk management
+business development manager,financial advisor,0.9133496723435817,2 | 7 | 4,sales | adaptability | business development | project management | multitasking
+claims adjuster,property manager,0.9132233209773138,4 | 2 | 11,reporting | conflict resolution | interpersonal skills | data analysis | written communication
+manufacturing engineer,project engineer,0.9132008149390586,3 | 6 | 4,mechanical engineering | project management | quality assurance | autocad | manufacturing
+chef,line cook,0.9122674004950428,1 | 7 | 10,food preparation | food safety | sanitation | cooking | multitasking
+general manager,human resources manager,0.9111128044815267,1 | 2 | 13,conflict resolution | attention to detail | decision making | interpersonal skills | organizational skills
+cook,server,0.9108785389462513,1 | 10 | 7,food preparation | attention to detail | food safety | physical stamina | sanitation
+human resources manager,security supervisor,0.9100579794532471,1 | 7 | 2,interpersonal skills | conflict resolution | organizational skills | multitasking | organization
+nurse practitioner,respiratory therapist,0.909921827662471,0 | 18 | 11,critical thinking | documentation | acls | bls | patient care
+buyer,financial advisor,0.9097426014064816,2 | 4 | 1,multitasking | project management | relationship building | attention to detail | collaboration
+assistant store manager,front desk agent,0.9089642843711961,1 | 2 | 7,sales | interpersonal skills | scheduling | conflict resolution | retail experience
+host,server,0.9087981367090012,1 | 10 | 7,attention to detail | food safety | food preparation | multitasking | physical stamina
+administrative assistant,paralegal,0.9086132431227412,7 | 10 | 11,attention to detail | excel | multitasking | organization | powerpoint
+behavior analyst,case manager,0.9085723734801809,14 | 0 | 11,social work | counseling | psychology | collaboration | assessment
+general manager,hotel manager,0.9082868342211946,1 | 13 | 7,training | management | scheduling | attention to detail | inventory management
+banker,mortgage loan officer,0.9081960004260414,2 | 7 | 3,sales | adaptability | attention to detail | relationship building | client relationship management
+operations manager,warehouse manager,0.9079163783531881,1 | 4 | 13,attention to detail | inventory management | team management | project management | analytical skills
+case manager,school counselor,0.9078108270492945,14 | 0 | 11,collaboration | case management | social work | crisis intervention | counseling
+hotel manager,operations manager,0.9071638791338303,1 | 7 | 13,attention to detail | training | inventory management | scheduling | team management
+customer success manager,hotel manager,0.9067909391257251,7 | 1 | 2,inventory management | sales | attention to detail | training | organization
+buyer,program coordinator,0.9067308491900523,2 | 3 | 11,data analysis | project management | analytical skills | attention to detail | collaboration
+customer success manager,security supervisor,0.9062517985445789,7 | 1 | 2,training | organization | team leadership | collaboration | inventory management
+compliance manager,medical director,0.9060163932139832,0 | 4 | 16,collaboration | data analysis | project management | regulatory compliance | decision making
+chemist,quality engineer,0.9057728587006166,6 | 3 | 4,data analysis | quality control | attention to detail | excel | project management
+insurance agent,sales consultant,0.9056991842397424,2 | 7 | 11,sales | self motivation | networking | adaptability | business development
+behavior analyst,school counselor,0.9055735442849253,14 | 0 | 11,counseling | social work | assessment | collaboration | attention to detail
+mechanic,production worker,0.9055495679530857,6 | 10 | 7,attention to detail | troubleshooting | computer skills | physical stamina | adaptability
+research scientist,tax manager,0.9054869504296342,4 | 11 | 3,analytical skills | attention to detail | excel | project management | collaboration
+instructor,teaching assistant,0.9053426709276644,0 | 11 | 7,interpersonal skills | training | collaboration | organizational skills | adaptability
+claims adjuster,tax manager,0.905089633738233,4 | 2 | 11,analytical skills | interpersonal skills | negotiation | written communication | data analysis
+clinical research coordinator,instructor,0.9050889174285759,0 | 11 | 4,collaboration | nursing | organizational skills | excel | interpersonal skills
+host,line cook,0.904864833385116,1 | 7 | 10,attention to detail | multitasking | food safety | food preparation | physical stamina
+case manager,social worker,0.9040889900143034,14 | 0 | 7,case management | social work | collaboration | crisis intervention | counseling
+network engineer,qa engineer,0.9037747685703115,6 | 3 | 5,collaboration | project management | analytical skills | attention to detail | electrical engineering
+cybersecurity analyst,solutions architect,0.9037153559737674,3 | 5 | 11,project management | risk management | analytical skills | aws | interpersonal skills
+financial analyst,research scientist,0.9034674539606562,4 | 11 | 3,data analysis | analytical skills | attention to detail | collaboration | organizational skills
+business analyst,solutions architect,0.9032566267955424,3 | 5 | 11,project management | agile | collaboration | written communication | analytical skills
+academic advisor,medical director,0.9030655760599654,0 | 4 | 11,data analysis | collaboration | project management | teaching | decision making
+logistics coordinator,research scientist,0.9024089201531732,4 | 11 | 10,data analysis | attention to detail | organizational skills | excel | analytical skills
+front desk agent,retail supervisor,0.9018603004652105,1 | 7 | 2,sales | product knowledge | retail experience | training | interpersonal skills
+instructor,occupational therapist,0.9013761136136146,0 | 11 | 7,interpersonal skills | collaboration | organizational skills | assessment | nursing
+account manager,legal counsel,0.9006497668331852,2 | 11 | 3,negotiation | attention to detail | analytical skills | adaptability | project management
+data engineer,full stack developer,0.9004960525346439,5 | 1 | 6,sql | java | python | aws | cloud computing
+occupational therapist,teaching assistant,0.9002350649559039,0 | 7 | 11,interpersonal skills | cpr | flexibility | collaboration | education
+assistant operations manager,assistant store manager,0.8997670332290414,12 | 1 | 11,retail experience | merchandising | scheduling | training | inventory management
+compliance manager,healthcare administrator,0.8995965601819793,4 | 0 | 1,data analysis | budgeting | interpersonal skills | ability to work independently | collaboration
+assistant operations manager,retail supervisor,0.8979095966228464,1 | 12 | 11,merchandising | training | inventory management | retail experience | sales
+chemist,production manager,0.8966175598816224,6 | 3 | 4,attention to detail | quality control | collaboration | project management | documentation
+automotive technician,service technician,0.8952433469057584,10 | 6 | 2,valid driver's license | driver's license | attention to detail | interpersonal skills | maintenance
+human resources business partner,human resources manager,0.8951020274510342,1 | 13 | 2,performance management | conflict resolution | interpersonal skills | collaboration | decision making
+field service technician,service technician,0.8946195548855574,6 | 10 | 2,troubleshooting | valid driver's license | driver's license | safety | travel
+logistics manager,mortgage loan officer,0.8944510191988999,2 | 7 | 3,adaptability | decision making | multitasking | project management | relationship building
+logistics coordinator,office manager,0.8942031602334577,11 | 4 | 7,attention to detail | excel | organizational skills | data analysis | data entry
+field service technician,it support specialist,0.893896971502849,6 | 2 | 10,troubleshooting | valid driver's license | training | attention to detail | project management
+cybersecurity analyst,program manager,0.8936836494739803,3 | 4 | 11,risk management | data analysis | project management | attention to detail | aws
+business intelligence analyst,data analyst,0.8936143540776299,4 | 5 | 3,data analysis | sql | project management | data visualization | reporting
+assistant operations manager,store manager,0.8923673561671811,1 | 12 | 11,merchandising | inventory management | scheduling | training | sales
+it support specialist,quality inspector,0.8920376741460593,6 | 10 | 3,attention to detail | documentation | organizational skills | project management | troubleshooting
+general manager,warehouse manager,0.8913520728054865,1 | 13 | 4,inventory management | team management | attention to detail | budgeting | data analysis
+legal counsel,program coordinator,0.8907652012052116,2 | 11 | 3,interpersonal skills | adaptability | organizational skills | project management | analytical skills
+banker,customer success manager,0.8891425641272421,2 | 7 | 3,compliance | sales | attention to detail | client relationship management | critical thinking
+attorney,legal counsel,0.8883459000080103,2 | 11 | 7,negotiation | attention to detail | analytical skills | interpersonal skills | organizational skills
+assistant store manager,retail sales associate,0.8875307046173774,12 | 2 | 7,merchandising | sales | inventory management | attention to detail | management
+logistics manager,sales manager,0.885550016484097,2 | 7 | 13,negotiation | multitasking | organization | account management | business development
+design engineer,manufacturing engineer,0.8851141611445151,3 | 6 | 1,mechanical engineering | project management | quality control | manufacturing | autocad
+auditor,business intelligence analyst,0.8849450194145597,4 | 3 | 11,project management | excel | data analysis | attention to detail | interpersonal skills
+customer service representative,retail sales associate,0.8848169195850631,12 | 2 | 7,sales | attention to detail | retail | retail experience | multitasking
+cook,host,0.8833619311408929,1 | 7 | 10,attention to detail | multitasking | cleaning | food safety | food preparation
+administrative assistant,office manager,0.8815304722609109,7 | 11 | 10,attention to detail | multitasking | interpersonal skills | excel | data analysis
+clinical research coordinator,medical director,0.8809921937040598,0 | 4 | 11,data analysis | nursing | collaboration | regulatory compliance | adaptability
+electrician,it support specialist,0.8806831264179623,6 | 2 | 10,troubleshooting | valid driver's license | project management | networking | driver's license
+learning and development specialist,site supervisor,0.8803646192576736,1 | 3 | 11,interpersonal skills | project management | organizational skills | attention to detail | training
+pharmacist,security officer,0.8786591199041243,6 | 7 | 11,written communication | attention to detail | decision making | analytical skills | conflict resolution
+data engineer,software engineer,0.8783970435003843,5 | 3 | 4,sql | python | java | aws | docker
+licensed therapist,social worker,0.8782070248931437,14 | 0 | 11,social work | counseling | case management | crisis intervention | psychology
+business analyst,systems administrator,0.8772597725689691,3 | 5 | 6,project management | troubleshooting | sql | analytical skills | attention to detail
+data analyst,data engineer,0.8754303173969946,5 | 4 | 3,sql | python | data analysis | data management | data visualization
+qa engineer,systems administrator,0.873366217880955,6 | 3 | 11,project management | analytical skills | attention to detail | multitasking | java
+fitness instructor,personal trainer,0.8715255578155938,0 | 11 | 13,first aid | cpr | motivation | attention to detail | interpersonal skills
+automotive technician,pharmacist,0.8708695635193764,6 | 10 | 7,attention to detail | flexibility | interpersonal skills | maintenance | multitasking
+host,receptionist,0.8688743874860604,7 | 1 | 10,attention to detail | multitasking | organizational skills | flexibility | adaptability
+attorney,program coordinator,0.868561678393857,11 | 2 | 7,interpersonal skills | analytical skills | attention to detail | organizational skills | collaboration
+automotive technician,mechanic,0.8675973148825432,6 | 10 | 11,attention to detail | computer skills | maintenance | valid driver's license | 401k
+customer success manager,logistics manager,0.8662769360011237,2 | 7 | 3,organization | project management | sales | account management | business development
+mechanic,security officer,0.8659577534774352,6 | 11 | 10,computer skills | attention to detail | physical stamina | valid driver's license | analytical skills
+it support specialist,medical technologist,0.8632504819128517,6 | 0 | 10,troubleshooting | attention to detail | training | analytical skills | safety
+licensed therapist,school counselor,0.8632026697006726,14 | 0 | 11,counseling | crisis intervention | case management | social work | collaboration
+power systems engineer,solutions architect,0.8620857954034646,3 | 11 | 6,project management | presentation skills | risk management | written communication | documentation
+network engineer,quality inspector,0.861913694079586,6 | 3 | 7,attention to detail | documentation | excel | project management | troubleshooting
+inside sales representative,retail sales associate,0.8617345806201014,12 | 2 | 7,sales | attention to detail | inventory management | retail operations | merchandising
+instructor,learning and development specialist,0.8610131232951421,0 | 11 | 1,interpersonal skills | organizational skills | collaboration | excel | nursing
+school counselor,special education teacher,0.8590764198148888,16 | 11 | 7,collaboration | interpersonal skills | attention to detail | data analysis | organizational skills
+medical technologist,quality inspector,0.8582375408521579,6 | 10 | 0,attention to detail | quality assurance | quality control | troubleshooting | data analysis
+medical director,special education teacher,0.8575918414741898,16 | 11 | 4,collaboration | data analysis | interpersonal skills | adaptability | diversity
+office manager,paralegal,0.8571969679889792,11 | 7 | 10,organizational skills | attention to detail | excel | multitasking | interpersonal skills
+business analyst,business intelligence analyst,0.8571441265948836,3 | 4 | 5,project management | sql | data analysis | excel | attention to detail
+instructor,personal trainer,0.8567492209075659,0 | 11 | 2,excel | cpr | written communication | adaptability | data analysis
+receptionist,security supervisor,0.8547044363883279,7 | 1 | 11,adaptability | computer skills | conflict resolution | multitasking | organization
+healthcare administrator,learning and development specialist,0.8542706604802185,1 | 0 | 11,interpersonal skills | project management | training | collaboration | excel
+personal trainer,teaching assistant,0.8539138633102944,0 | 7 | 11,flexibility | cpr | adaptability | education | interpersonal skills
+automotive technician,security officer,0.8515644856734614,6 | 10 | 11,attention to detail | driver's license | computer skills | interpersonal skills | multitasking
+attorney,paralegal,0.8511783899643796,11 | 10 | 7,attention to detail | analytical skills | interpersonal skills | negotiation | organizational skills
+banker,hotel manager,0.8478483427903329,7 | 2 | 1,attention to detail | adaptability | sales | coaching | multitasking
+office manager,receptionist,0.847836308415705,7 | 11 | 1,multitasking | attention to detail | organizational skills | data entry | scheduling
+teacher,teaching assistant,0.8455136709158805,0 | 7 | 11,flexibility | patience | adaptability | collaboration | education
+academic advisor,special education teacher,0.8441452154294977,4 | 16 | 11,data analysis | collaboration | teaching | attention to detail | critical thinking
+behavior analyst,social worker,0.8224427117701572,14 | 0 | 1,counseling | social work | psychology | supervision | assessment
+business analyst,data analyst,0.8103428624926158,5 | 4 | 3,project management | sql | data analysis | agile | analytical skills
+software engineer,solutions architect,0.805914247498533,5 | 3 | 11,java | collaboration | agile | written communication | design
+outside sales representative,tax accountant,0.8057322061153331,2 | 9 | 7,sales | marketing | attention to detail | collaboration | diversity
+sales consultant,tax accountant,0.8009892563777249,2 | 12 | 7,sales | attention to detail | retail | marketing | coaching
+account executive,tax accountant,0.7975747540031529,2 | 16 | 7,sales | marketing | attention to detail | collaboration | data entry
+receptionist,teacher,0.7589013458261079,7 | 0 | 11,empathy | organizational skills | flexibility | organization | adaptability
+instructor,teacher,0.756852359336943,0 | 11 | 7,teaching | collaboration | organizational skills | adaptability | safety
+banker,truck driver,0.7088269392343046,9 | 2 | 6,training | attention to detail | computer skills | driver's license | driving
+it support specialist,truck driver,0.6924614248163988,6 | 2 | 0,training | driving | attention to detail | lifting | troubleshooting
+personal trainer,truck driver,0.6924085427100285,0 | 2 | 9,excel | verbal communication | attention to detail | bending | physical strength
+hair stylist,receptionist,0.678064198571496,7 | 1 | 11,attention to detail | organizational skills | flexibility | organization | professionalism
+data analyst,full stack developer,0.6716518824609341,5 | 3 | 7,sql | python | agile | analytical skills | azure
+hair stylist,host,0.6282164355499311,7 | 1 | 10,attention to detail | flexibility | organizational skills | interpersonal skills | adaptability
+hair stylist,security supervisor,0.6041801359097655,7 | 1 | 11,training | organization | organizational skills | interpersonal skills | scheduling

@@ -45,7 +45,8 @@ to filter candidates before counting their support exactly. The pilot uses
 checks how many candidates reach the second pass and how this affects runtime.
 
 In notebook 02, nodes are skills and edges connect skills that co-occur.
-The graph filters pairs by count and lift, and Louvain uses the edge score as
+The graph keeps pairs with lift of at least 1.2 (PCY has already applied
+minimum support), and Louvain uses the edge score as
 its weight. The specialized graph excludes skills above the prevalence cutoff.
 Its partition at **resolution 3.0** is used to build the role profiles.
 
@@ -67,7 +68,7 @@ edge weight. The selected pilot setting is **`ROLE_RESOLUTION = 1.5`**.
 | --- | --- |
 | `role_summary` | Posting counts, coverage, and which roles entered the graph. |
 | `role_profiles` and `role_edges` | The skill-community prevalence of each role and the strongest retained links, with contributing skill communities and specific shared skills. |
-| `job_community_summary` and the role graph | The size and composition of role clusters. Node colors indicate the clusters found by the second Louvain pass. |
+| `role_cluster_summary` and the role graph | The size and composition of role clusters. Node colors indicate the clusters found by the second Louvain pass. |
 | Family comparisons | The existing `role_family` taxonomy provides a separate comparison. Within-family heatmaps show role similarity and differences in skill-community prevalence. The macro-area heatmap compares posting-weighted family profiles. |
 
 ### 04 · Check whether the clusters persist across seeds

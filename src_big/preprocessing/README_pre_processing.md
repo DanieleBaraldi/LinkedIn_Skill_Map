@@ -95,7 +95,9 @@ bachelor's degree
 equal opportunity employer
 ```
 
-`registered nurse` is also removed from the **skill vocabulary**, because it is an occupation/qualification label rather than a skill. It remains a valid occupation in the later job-title taxonomy.
+Occupation names such as `registered nurse` and `physician` are also removed from the **skill vocabulary**, because they would repeat the role label. They remain valid occupations in the job-title taxonomy. Domain terms such as `healthcare` and `accounts payable` are kept as skills.
+
+The list lives in `src_common/skill_vocabulary.py`. The PCY stage imports the same list, so there is only one definition.
 
 ---
 
@@ -145,14 +147,14 @@ This adds the raw `job_title` to every retained posting.
 
 ## 6. Job-title cleaning
 
-Raw job titles are normalized using lightweight text cleaning:
+Raw job titles are normalized before matching:
 
-- HTML decoding;
-- lowercase conversion;
-- stripping leading/trailing whitespace;
-- collapsing repeated whitespace.
+- HTML decoding and lowercase conversion;
+- removing bracketed text, pay (`$2,126 per week`), requisition IDs and long codes, and `job in <place>` suffixes;
+- removing a leading `travel` before nurse and allied-health titles;
+- collapsing whitespace and dangling separators.
 
-The goal is not to remove useful occupational information such as seniority or specialization, but to make equivalent strings easier to compare.
+Seniority and specialization are kept. A title that is only a bracket keeps its contents. Postings whose title starts with `volunteer:` are dropped. See `docs/adr/0003-title-classification-cleanup.md`.
 
 ---
 

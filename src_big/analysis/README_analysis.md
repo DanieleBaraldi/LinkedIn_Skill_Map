@@ -2,15 +2,15 @@
 
 Run the repeatable analysis from the repository root. The input is the
 classified CSV from preprocessing, with `job_link`, `standardized_role`,
-`role_family` and `skills`. The default location is
+`role_family`, `skills` and `similarity`. The default location is
 `data/processed/linkedin_jobs_classified.csv`.
 
 | File | Responsibility |
 | --- | --- |
-| `pcy.py` | Clean and sample postings, run the two PCY passes and calculate pair metrics. |
+| `pcy.py` | Clean and sample postings, run the two PCY passes and calculate pair metrics. Removes the non-skill terms in `src_common/skill_vocabulary.py` and drops the role of postings whose title similarity is below 0.4. |
 | `skill_communities.py` | Build the full and specialized skill graphs and detect their Louvain communities. |
 | `role_similarity.py` | Calculate the existing role profiles and cosine similarity edges. |
-| `job_communities.py` | Cluster the role graph and summarize each community. |
+| `role_clusters.py` | Group the role graph into role clusters and summarize each one. |
 | `role_family_analysis.py` | Compare canonical role families and the roles within them. |
 | `run_analysis.py` | Configure and run the stages, then optionally export the results. |
 
@@ -42,11 +42,12 @@ profiles:
 python src_big/analysis/run_analysis.py --full --stage skills
 ```
 
-Use `--help` to see the parameter overrides. The graph edge cap is 1,500 by
-default, including with `--full`. Use `--max-edges 0` for all qualifying
-edges. The PCY minimum count scales with the number of input postings through
-the support fraction. The skill-graph minimum count and role eligibility
-thresholds are separate parameters.
+Use `--help` to see the parameter overrides. Skill-graph edges are filtered
+by PCY's minimum support and by `--min-lift` (1.2). Both are shares, so they
+mean the same thing at any sample size (`docs/adr/0002`). There is no edge cap.
+`--min-title-similarity` (0.4) leaves poorly classified postings out of the
+role profiles while keeping their skills (`docs/adr/0003`). Role clusters use
+`--role-resolution` 1.5 by default.
 
 ## Outputs
 

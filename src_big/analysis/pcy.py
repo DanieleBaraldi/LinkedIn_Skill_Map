@@ -1,63 +1,18 @@
 """Prepare classified postings and discover frequent skill pairs with PCY."""
 
 import ast
+import sys
 from collections import Counter
 from itertools import combinations
 from math import ceil
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src_common"))
+from skill_vocabulary import NON_SKILLS  # noqa: E402
 
-PCY_NON_SKILLS = {
-    '401(k) plan',
-    '401k retirement plan',
-    '401k retirement savings plan',
-    'accounts payable',
-    'accounts receivable',
-    'background check',
-    'confidentiality',
-    'credentials',
-    'cv',
-    'dental',
-    'dental benefits',
-    'dental coverage',
-    'dental insurance',
-    'drug screening',
-    'email alerts',
-    'employee assistance program',
-    'employee stock purchase plan',
-    'guaranteed hours',
-    'health insurance',
-    'healthcare',
-    'holiday pay',
-    'identity theft protection',
-    'job search',
-    'life insurance',
-    'longterm disability',
-    'medical',
-    'medical benefits',
-    'medical coverage',
-    'medical insurance',
-    'nurse practitioner',
-    'paid time off',
-    'paid vacation',
-    'physician',
-    'physician assistant',
-    'professional profile',
-    'referral bonus',
-    'referral bonuses',
-    'registered nurse',
-    'rn',
-    'shortterm disability',
-    'travel nursing',
-    'tuition reimbursement',
-    'vision',
-    'vision benefits',
-    'vision coverage',
-    'vision insurance',
-    'weekly pay',
-}
 
 PAIR_COLUMNS = [
     "skill_1", "skill_2", "pair_count", "support", "skill_1_count",
@@ -76,19 +31,25 @@ def _clean_skills(value):
     if not isinstance(value, list):
         return []
     return list(dict.fromkeys(
-        skill for skill in value if isinstance(skill, str) and skill not in PCY_NON_SKILLS
+        skill for skill in value if isinstance(skill, str) and skill not in NON_SKILLS
     ))
 
 
-def load_postings(path, *, sample_size=10_000, seed=42):
+def load_postings(path, *, sample_size=10_000, seed=42, min_title_similarity=0.4):
     """Read just the required columns and select rows with nonempty baskets.
 
     Pass sample_size=None to keep every eligible row. Sampling happens after
     cleaning, matching the exploration notebook's sampling population.
+
+    Postings whose title matched its role with similarity below
+    min_title_similarity keep their skills but lose their role, so they count
+    for PCY and skill communities but not for role profiles (ADR 0003).
     """
-    required = ["job_link", "standardized_role", "role_family", "skills"]
+    required = ["job_link", "standardized_role", "role_family", "skills", "similarity"]
     postings = pd.read_csv(path, usecols=required)
     input_rows = len(postings)
+    unclassified = postings.pop("similarity").lt(min_title_similarity)
+    postings.loc[unclassified, ["standardized_role", "role_family"]] = np.nan
     postings["skills_pcy"] = postings.pop("skills").map(_clean_skills)
     postings = postings.loc[postings["skills_pcy"].map(bool)]
     eligible_rows = len(postings)
@@ -100,7 +61,11 @@ def load_postings(path, *, sample_size=10_000, seed=42):
                 f"Cannot sample {sample_size:,} rows from {eligible_rows:,} eligible postings."
             )
         postings = postings.sample(n=sample_size, random_state=seed)
-    return postings, {"input_rows": input_rows, "eligible_rows": eligible_rows}
+    return postings, {
+        "input_rows": input_rows,
+        "eligible_rows": eligible_rows,
+        "unclassified_rows": int(postings["standardized_role"].isna().sum()),
+    }
 
 
 def _pair_hash(first, second, n_buckets):

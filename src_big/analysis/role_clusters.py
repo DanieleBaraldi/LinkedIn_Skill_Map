@@ -1,4 +1,4 @@
-"""Build a role graph and describe its Louvain communities."""
+"""Build the role graph and group its roles into role clusters with Louvain."""
 
 from collections import Counter
 
@@ -6,8 +6,8 @@ import networkx as nx
 import pandas as pd
 
 
-def cluster_job_roles(role_summary, role_edges, *, resolution=1.0, seed=42):
-    """Return the graph, a role-to-community table and one summary per community."""
+def cluster_roles(role_summary, role_edges, *, resolution=1.5, seed=42):
+    """Return the graph, a role-to-cluster table and one summary per role cluster."""
     graph = nx.from_pandas_edgelist(
         role_edges, "role_a", "role_b",
         edge_attr=["cosine_similarity", "top_community_ids", "shared_skills"],
@@ -26,8 +26,8 @@ def cluster_job_roles(role_summary, role_edges, *, resolution=1.0, seed=42):
 
     assignments = []
     rows = []
-    for community_id, members in enumerate(sorted(groups, key=lambda group: (-len(group), min(group)))):
-        assignments.extend((role, community_id) for role in sorted(members))
+    for cluster_id, members in enumerate(sorted(groups, key=lambda group: (-len(group), min(group)))):
+        assignments.extend((role, cluster_id) for role in sorted(members))
         internal = graph.subgraph(members)
         internal_weight = internal.size(weight="cosine_similarity")
         external_weight = sum(
@@ -43,18 +43,18 @@ def cluster_job_roles(role_summary, role_edges, *, resolution=1.0, seed=42):
             skills.update({skill.strip() for skill in attrs["shared_skills"].split("|") if skill.strip()})
         ranked_skills = sorted(skills.items(), key=lambda item: (-item[1], item[0]))
         rows.append((
-            community_id, len(members), internal.number_of_edges(),
+            cluster_id, len(members), internal.number_of_edges(),
             internal_weight / total_weight if total_weight else None,
             " | ".join(role for role, _ in role_strength[:5]),
             " | ".join(skill for skill, _ in ranked_skills[:5]),
         ))
 
-    membership = pd.DataFrame(assignments, columns=["standardized_role", "community"])
+    membership = pd.DataFrame(assignments, columns=["standardized_role", "role_cluster"])
     nx.set_node_attributes(
-        graph, dict(zip(membership["standardized_role"], membership["community"])), "community",
+        graph, dict(zip(membership["standardized_role"], membership["role_cluster"])), "role_cluster",
     )
     summary = pd.DataFrame(rows, columns=[
-        "community", "n_roles", "n_internal_edges", "internal_weight_share",
+        "role_cluster", "n_roles", "n_internal_edges", "internal_weight_share",
         "top_roles", "top_shared_skills",
     ])
     return graph, membership, summary
