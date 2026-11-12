@@ -1,380 +1,381 @@
 community,skill,prevalence
-0,administration,0.0049
-0,administrative support,0.0047
-0,advocacy,0.0052
-0,analytics,0.0038
-0,banking,0.0033
-0,benefits,0.0066
-0,billing,0.0063
-0,business acumen,0.0061
-0,business analysis,0.0048
-0,classroom management,0.005
-0,client management,0.0044
-0,client relations,0.0067
-0,client service,0.0055
-0,clinical skills,0.0041
-0,college degree,0.0053
-0,communication,0.4397
-0,computer proficiency,0.0052
-0,coordination,0.0084
-0,cost control,0.0056
+0,ability to work flexible hours,0.0029
+0,administration,0.0046
+0,advocacy,0.0046
+0,analysis,0.0056
+0,business administration,0.0066
+0,business analysis,0.0042
+0,clean driving record,0.0042
+0,client management,0.0051
+0,client service,0.0043
+0,college degree,0.0048
+0,communication,0.443
+0,computer proficiency,0.0068
+0,crisis management,0.0036
+0,critical thinking skills,0.0041
 0,cultural sensitivity,0.0034
-0,curriculum development,0.006
-0,customer focus,0.005
-0,customer satisfaction,0.0049
-0,decisionmaking skills,0.0041
-0,digital marketing,0.0042
-0,efficiency,0.0034
-0,employee relations,0.0048
-0,english,0.0117
-0,english fluency,0.0045
-0,english language proficiency,0.0041
-0,enthusiasm,0.0036
-0,equipment operation,0.0043
-0,erp systems,0.0047
-0,execution,0.0046
-0,financial services,0.0036
-0,flexible work schedule,0.006
-0,goal setting,0.0049
-0,health and safety,0.0049
-0,hipaa compliance,0.0043
-0,housekeeping,0.0058
-0,insurance,0.006
-0,interviewing,0.0047
-0,legal research,0.0051
-0,lesson planning,0.0047
-0,mathematical skills,0.0044
-0,mental health counseling,0.0041
-0,monitoring,0.0053
-0,payroll,0.0076
-0,pricing,0.0039
-0,procurement,0.0054
-0,punctuality,0.004
-0,purchasing,0.0036
-0,record keeping,0.0076
-0,research skills,0.0036
-0,resilience,0.0042
-0,safety management,0.0051
-0,safety protocols,0.0048
-0,team environment,0.0039
-0,technical skills,0.0071
-0,technology,0.0058
-0,transportation,0.0052
-0,work ethic,0.0042
-0,writing,0.0093
-0,writing skills,0.0046
-1,401k,0.0138
-1,acls,0.0218
-1,bachelor's degree in nursing,0.0041
-1,bls,0.0348
-1,bsn,0.0053
-1,care planning,0.0044
-1,clinical experience,0.0065
-1,cpr,0.0313
-1,delegation,0.0091
-1,discharge planning,0.006
-1,documentation,0.0374
-1,evidencebased practice,0.0041
-1,first aid,0.0092
-1,healthcare,0.0266
-1,hipaa,0.0082
-1,infection control,0.0103
-1,medical,0.0133
-1,medical equipment,0.0036
-1,medical imaging,0.0048
-1,medical records,0.0068
-1,medical terminology,0.0125
-1,medication administration,0.0144
-1,nursing,0.0634
-1,nursing process,0.0042
-1,pals,0.0078
-1,patient assessment,0.0077
-1,patient care,0.074
-1,patient education,0.0184
-1,patient safety,0.0055
-1,radiology,0.0097
-1,registered nurse license,0.0039
-1,rn license,0.0089
-2,ability to lift heavy objects,0.0056
-2,basic computer skills,0.0065
-2,basic math skills,0.0043
-2,cashier,0.005
-2,cashiering,0.0035
-2,computer literacy,0.0082
-2,customer service,0.2276
-2,food service,0.0052
-2,ged,0.0058
-2,hospitality,0.0111
-2,math skills,0.0042
-2,merchandise handling,0.0035
-2,performance evaluation,0.0047
-2,physical ability,0.0053
-2,physical demands,0.0067
-2,physical fitness,0.0087
-2,physical requirements,0.008
-2,pos system,0.0028
-2,pos systems,0.0046
-2,recruiting,0.0059
-2,reliable transportation,0.0077
-2,retail management,0.0093
-2,retail sales,0.0067
-2,safety procedures,0.0079
-2,sales skills,0.0049
-2,stock management,0.0035
-2,stocker,0.0033
-2,store operations,0.0031
-2,valid driver's license,0.0213
-3,architecture,0.0063
-3,autocad,0.0157
-3,budget management,0.0152
-3,change management,0.0096
-3,civil engineering,0.0106
-3,construction,0.0109
-3,construction management,0.0109
-3,contract management,0.0073
-3,design,0.0084
-3,electrical engineering,0.0139
-3,engineering,0.0243
-3,mechanical engineering,0.0139
-3,presentation,0.0083
-3,program management,0.0057
-3,project management,0.0932
-3,project planning,0.0063
-3,revit,0.0059
-3,risk assessment,0.0087
-3,risk management,0.0219
-3,stakeholder management,0.0078
-3,technical writing,0.0115
-4,cleanliness,0.0067
-4,coaching,0.0287
-4,cooking,0.0044
-4,development,0.0109
-4,exceptional customer service,0.0036
-4,flexible schedule,0.0156
-4,food handling,0.0067
-4,food preparation,0.0139
-4,food safety,0.0271
-4,hiring,0.0144
-4,internal communication,0.0036
-4,inventory management,0.0554
-4,mentoring,0.0223
-4,quality food production,0.0039
-4,recruitment,0.0094
-4,safety and security,0.0058
-4,sanitation,0.0131
-4,scheduling,0.0502
-4,supervision,0.0274
-4,training,0.0623
-5,accounting,0.027
-5,auditing,0.0061
-5,budgeting,0.0364
-5,cpa,0.0054
-5,data analysis,0.0638
-5,data management,0.0096
-5,data visualization,0.0064
-5,finance,0.0116
-5,financial analysis,0.0131
-5,financial management,0.0091
-5,financial reporting,0.0117
-5,financial statements,0.0041
-5,forecasting,0.0126
-5,performance management,0.0142
-5,process improvement,0.0102
-5,regulatory compliance,0.0123
-5,reporting,0.0281
-6,ability to travel,0.0055
-6,active listening,0.0076
-6,analysis,0.0064
-6,analytical thinking,0.0081
-6,creativity,0.0085
-6,english proficiency,0.0075
-6,guest service,0.0057
-6,logistics,0.0057
-6,market research,0.0058
-6,problem solving,0.2383
-6,relationship management,0.004
-6,report writing,0.0091
-6,safety compliance,0.0054
-6,selfstarter,0.006
-6,supply chain management,0.0076
-6,team collaboration,0.0104
-6,testing,0.0073
-7,account management,0.0118
-7,business development,0.0208
-7,client relationship management,0.0076
-7,crm,0.0093
-7,customer relationship management,0.008
-7,driver's license,0.0246
-7,lead generation,0.006
-7,negotiation,0.0305
-7,networking,0.0122
-7,prospecting,0.005
-7,relationship building,0.016
-7,sales,0.0717
-7,salesforce,0.0066
-7,strategic planning,0.0126
-7,travel,0.0263
-7,visual merchandising,0.0054
-8,agile,0.0084
-8,aws,0.0094
-8,azure,0.0044
-8,c++,0.0045
-8,cloud computing,0.0061
-8,docker,0.0053
-8,go,0.0032
-8,java,0.0104
-8,javascript,0.006
-8,kubernetes,0.0049
-8,machine learning,0.0064
-8,python,0.0176
-8,r,0.0032
-8,sql,0.016
-9,adaptability,0.0469
-9,data entry,0.0218
-9,ethics,0.0095
-9,flexibility,0.0418
-9,initiative,0.0166
-9,integrity,0.0135
-9,multitasking,0.0507
-9,organization,0.0376
-9,physical stamina,0.016
-9,physical strength,0.0166
-9,prioritization,0.0186
-9,professionalism,0.0193
-9,self motivation,0.0129
-9,time management,0.1231
-10,carpentry,0.004
-10,compliance,0.0211
-10,electrical,0.0074
-10,hvac,0.0072
-10,maintenance,0.0159
-10,manufacturing,0.0118
-10,plumbing,0.006
-10,quality assurance,0.0281
-10,quality control,0.0285
-10,repair,0.0044
-10,safety,0.032
-10,security,0.0099
-10,troubleshooting,0.0338
-11,business administration,0.0077
-11,continuous improvement,0.0105
-11,detailoriented,0.0112
-11,email,0.0066
-11,excel,0.053
-11,microsoft office,0.1258
-11,microsoft word,0.014
-11,outlook,0.014
-11,powerpoint,0.0181
-11,property management,0.0062
-11,public speaking,0.009
-11,sap,0.0099
-11,word,0.0149
-12,accountability,0.0074
-12,continuing education,0.0116
-12,data collection,0.0074
-12,dependability,0.0047
-12,h&r block income tax course,0.003
-12,independent work,0.0075
-12,marketing,0.0216
-12,positive attitude,0.0101
-12,reliability,0.0067
-12,sales experience,0.0061
-12,tax preparation,0.0056
-12,teamwork,0.1945
-13,bending,0.0136
-13,carrying,0.0035
-13,climbing,0.007
-13,kneeling,0.0056
-13,lifting,0.0215
-13,pulling,0.0036
-13,pushing,0.0038
-13,reaching,0.007
-13,standing,0.0135
-13,stooping,0.0076
-13,walking,0.0117
-14,cash handling,0.0225
-14,cash handling procedures,0.0029
-14,cash register operation,0.0064
-14,cleaning,0.0137
-14,driving,0.0096
-14,fastpaced environment,0.0181
-14,mathematical calculations,0.0082
-14,planogram implementation,0.0036
-14,planogram implementation and maintenance,0.0028
-14,stocking,0.0055
-14,supervisory experience,0.0201
-15,analytical skills,0.0457
-15,computer skills,0.026
-15,interpersonal skills,0.0756
-15,management experience,0.0071
-15,oral communication,0.0077
-15,organizational skills,0.0597
-15,presentation skills,0.0221
-15,retail experience,0.0245
-15,verbal communication,0.027
-15,written communication,0.0321
-15,written skills,0.0045
-16,diversity and inclusion,0.0115
-16,event planning,0.0069
-16,human resources,0.0077
-16,leadership,0.1574
-16,operations,0.0076
-16,operations management,0.0065
-16,paid holidays,0.0124
-16,restaurant management,0.0065
-16,sales management,0.0064
-16,strategic thinking,0.006
-16,training and development,0.0104
-17,ability to meet deadlines,0.007
-17,ability to work in a fastpaced environment,0.0137
-17,ability to work independently,0.0115
-17,ability to work independently and as part of a team,0.0091
-17,ability to work under pressure,0.0081
-17,accuracy,0.0107
-17,attention to detail,0.0989
-17,strong work ethic,0.0058
-17,team player,0.0157
-18,collaboration,0.0671
-18,diversity,0.0149
-18,education,0.0156
-18,equity,0.0049
-18,inclusion,0.0101
-18,innovation,0.0095
-18,quality improvement,0.0133
-18,research,0.0264
-18,teaching,0.0147
-19,assessment,0.0121
-19,critical thinking,0.0386
-19,evaluation,0.0105
-19,implementation,0.0062
-19,interpersonal communication,0.008
-19,pc skills,0.0039
-19,planning,0.0247
-19,service excellence,0.0031
-20,inventory control,0.0107
-20,loss prevention,0.0075
-20,management,0.0232
-20,merchandising,0.0297
-20,product knowledge,0.0149
-20,retail,0.0181
-20,retail operations,0.0084
-20,store management,0.0058
-21,conflict resolution,0.0312
-21,decision making,0.045
-21,motivation,0.0185
-21,stress management,0.0099
-21,team building,0.0116
-21,team leadership,0.0269
-21,team management,0.0269
-22,case management,0.0157
-22,counseling,0.0118
-22,crisis intervention,0.0071
-22,psychology,0.0081
-22,social work,0.0105
-23,compassion,0.0124
-23,empathy,0.0154
-23,patience,0.0051
-24,barber license,0.0051
-24,cosmetology license,0.0049
-25,css,0.003
-25,html,0.0036
+0,customer focus,0.007
+0,customer relations,0.0046
+0,customer satisfaction,0.0047
+0,database management,0.0044
+0,detail orientation,0.0053
+0,email,0.0052
+0,emergency response,0.0052
+0,english,0.0098
+0,english fluency,0.0056
+0,english language,0.0039
+0,feedback,0.0045
+0,financial planning,0.0051
+0,flexible work schedule,0.005
+0,google suite,0.0039
+0,health and safety,0.006
+0,heavy lifting,0.0043
+0,hipaa compliance,0.0045
+0,hygiene,0.0035
+0,independence,0.0039
+0,installation,0.0049
+0,interviewing,0.0052
+0,logistics,0.006
+0,manual dexterity,0.0046
+0,market research,0.0041
+0,merchandise handling,0.0029
+0,monitoring,0.0052
+0,ms excel,0.0046
+0,operations management,0.006
+0,patience,0.0041
+0,people management,0.0047
+0,performance evaluation,0.0038
+0,performance improvement,0.0045
+0,physical demands,0.0063
+0,physical requirements,0.0077
+0,presentation,0.0054
+0,problem solving skills,0.0036
+0,productivity,0.0043
+0,program management,0.0062
+0,punctuality,0.0047
+0,resource management,0.005
+0,selfstarter,0.0046
+0,social media,0.005
+0,staff development,0.005
+0,team collaboration,0.0118
+0,team development,0.005
+0,team environment,0.0044
+0,technical skills,0.0059
+0,technical support,0.0056
+0,technology,0.0053
+0,vendor management,0.005
+0,work ethic,0.0045
+0,writing,0.008
+1,401(k),0.0143
+1,acls,0.0259
+1,bachelor's degree in nursing,0.0038
+1,bls,0.0381
+1,bsn,0.0065
+1,care planning,0.0055
+1,continuing education,0.0126
+1,cpr,0.0317
+1,critical care,0.0061
+1,delegation,0.0067
+1,dentistry,0.0061
+1,discharge planning,0.0071
+1,documentation,0.0386
+1,evidencebased practice,0.0059
+1,first aid,0.008
+1,healthcare,0.0242
+1,infection control,0.0092
+1,medical,0.0149
+1,medical records,0.0062
+1,medication administration,0.0151
+1,nrp,0.0033
+1,nursing,0.0632
+1,nursing process,0.0059
+1,pals,0.008
+1,patient assessment,0.0094
+1,patient care,0.0782
+1,patient education,0.0196
+1,patient safety,0.006
+1,radiology,0.0085
+1,registered nurse (rn),0.0092
+1,registered nurse license,0.0054
+1,rn license,0.01
+1,tncc,0.0033
+1,treatment planning,0.0088
+1,wound care,0.0057
+2,architecture,0.0054
+2,autocad,0.0134
+2,budget management,0.0154
+2,change management,0.0106
+2,civil engineering,0.0103
+2,client relations,0.0072
+2,compliance,0.021
+2,construction,0.0105
+2,construction management,0.0106
+2,continuous improvement,0.0117
+2,contract management,0.0062
+2,data analysis,0.0634
+2,data collection,0.008
+2,data management,0.0084
+2,design,0.0078
+2,electrical engineering,0.0136
+2,engineering,0.0204
+2,master's degree,0.0142
+2,mechanical engineering,0.0102
+2,microsoft project,0.0033
+2,process improvement,0.0127
+2,project management,0.0925
+2,project planning,0.0059
+2,quality assurance,0.0259
+2,regulatory compliance,0.0131
+2,report writing,0.0081
+2,revit,0.0055
+2,risk assessment,0.0108
+2,risk management,0.0237
+2,stakeholder management,0.0057
+2,statistics,0.0045
+2,strategic planning,0.0114
+2,technical writing,0.0091
+3,ability to lift heavy objects,0.0069
+3,basic computer skills,0.0078
+3,basic math skills,0.0045
+3,cash control,0.0031
+3,cashier,0.0042
+3,cashiering,0.0033
+3,computer literacy,0.0083
+3,customer service,0.2252
+3,food service,0.0044
+3,ged,0.0065
+3,housekeeping,0.0054
+3,management experience,0.006
+3,math skills,0.0042
+3,mathematical skills,0.0047
+3,operations,0.0056
+3,payroll,0.007
+3,physical ability,0.0051
+3,physical strength,0.0144
+3,pos system,0.0031
+3,pos systems,0.0044
+3,reliable transportation,0.007
+3,safety procedures,0.008
+3,sales experience,0.0077
+3,sales skills,0.0049
+3,stocker,0.0029
+3,stocking,0.006
+3,store management,0.0057
+3,valid driver's license,0.0232
+4,agile,0.0078
+4,aws,0.0097
+4,azure,0.0045
+4,c++,0.0048
+4,css,0.0045
+4,data science,0.0038
+4,data visualization,0.0056
+4,docker,0.004
+4,html,0.0044
+4,java,0.012
+4,javascript,0.0073
+4,kubernetes,0.0046
+4,linux,0.0059
+4,machine learning,0.007
+4,python,0.0186
+4,r,0.004
+4,sql,0.0184
+4,tableau,0.0063
+5,ability to travel,0.0058
+5,active listening,0.0056
+5,business acumen,0.0062
+5,client relationship management,0.0067
+5,crossfunctional collaboration,0.0071
+5,decisionmaking skills,0.0036
+5,english proficiency,0.0091
+5,guest service,0.004
+5,human resources,0.0077
+5,industry knowledge,0.0036
+5,insurance,0.0071
+5,manufacturing,0.011
+5,problem solving,0.2367
+5,relationship management,0.0063
+5,root cause analysis,0.0079
+5,safety compliance,0.0061
+6,account management,0.0106
+6,business development,0.0192
+6,crm,0.007
+6,customer relationship management,0.007
+6,lead generation,0.0062
+6,marketing,0.0202
+6,negotiation,0.0324
+6,networking,0.0127
+6,presentation skills,0.0189
+6,product knowledge,0.0159
+6,prospecting,0.0046
+6,relationship building,0.0159
+6,retail,0.0169
+6,sales,0.0696
+6,tax preparation,0.0052
+6,visual merchandising,0.0057
+7,cleanliness,0.0056
+7,cooking,0.0045
+7,coordination,0.0081
+7,flexible schedule,0.015
+7,food handling,0.0062
+7,food preparation,0.0134
+7,food safety,0.0225
+7,internal communication,0.0025
+7,inventory management,0.0566
+7,quality food production,0.0025
+7,restaurant management,0.0083
+7,safety and security,0.0049
+7,sanitation,0.0109
+7,scheduling,0.047
+8,bending,0.0131
+8,carrying,0.0033
+8,climbing,0.0075
+8,driving,0.0097
+8,kneeling,0.0064
+8,lifting,0.0266
+8,pulling,0.004
+8,pushing,0.0046
+8,reaching,0.0085
+8,sitting,0.0032
+8,standing,0.0152
+8,stooping,0.0078
+8,walking,0.0127
+9,accountability,0.0072
+9,cost control,0.0058
+9,diversity and inclusion,0.0125
+9,event planning,0.0072
+9,hospitality,0.0112
+9,leadership,0.1547
+9,safety management,0.006
+9,sales management,0.0076
+9,security,0.0092
+9,strategic thinking,0.0074
+9,team building,0.0107
+9,training and development,0.0115
+10,coaching,0.0274
+10,conflict resolution,0.03
+10,development,0.0082
+10,hiring,0.0138
+10,management,0.0222
+10,mentoring,0.0205
+10,performance management,0.0153
+10,recruitment,0.0095
+10,team leadership,0.029
+10,team management,0.0265
+10,training,0.0597
+11,compassion,0.0133
+11,creativity,0.0085
+11,critical thinking,0.0388
+11,detailoriented,0.0097
+11,empathy,0.0127
+11,ethics,0.0083
+11,medical terminology,0.0118
+11,professionalism,0.0183
+11,self motivation,0.0112
+11,stress management,0.0085
+11,time management,0.1236
+12,ability to meet deadlines,0.0077
+12,ability to work in a fastpaced environment,0.0141
+12,ability to work independently,0.0116
+12,ability to work independently and as part of a team,0.0082
+12,ability to work under pressure,0.01
+12,accuracy,0.0113
+12,analytical thinking,0.0084
+12,attention to detail,0.1061
+12,strong work ethic,0.0072
+12,team player,0.0149
+13,data entry,0.0185
+13,excel,0.049
+13,microsoft office,0.1248
+13,microsoft word,0.0143
+13,outlook,0.0158
+13,powerpoint,0.0162
+13,public speaking,0.0069
+13,salesforce,0.0088
+13,sap,0.0125
+13,word,0.014
+14,accounting,0.026
+14,analytical skills,0.0471
+14,budgeting,0.0361
+14,cpa,0.0055
+14,finance,0.0116
+14,financial analysis,0.013
+14,financial management,0.0088
+14,financial reporting,0.0113
+14,forecasting,0.013
+14,reporting,0.0285
+15,collaboration,0.065
+15,diversity,0.0185
+15,education,0.0161
+15,equity,0.0073
+15,inclusion,0.0123
+15,innovation,0.0115
+15,quality improvement,0.0126
+15,research,0.0268
+15,teaching,0.015
+16,cash handling,0.0259
+16,cash register operation,0.006
+16,cleaning,0.0144
+16,fastpaced environment,0.0201
+16,interpersonal communication,0.008
+16,mathematical calculations,0.0082
+16,planogram implementation,0.0049
+16,safety policies and practices,0.003
+16,supervisory experience,0.0213
+17,inventory control,0.013
+17,loss prevention,0.0096
+17,merchandising,0.0292
+17,physical stamina,0.0192
+17,retail experience,0.0213
+17,retail management,0.0127
+17,retail operations,0.008
+17,retail sales,0.0087
+17,store operations,0.0062
+18,adaptability,0.0473
+18,decision making,0.0421
+18,flexibility,0.0439
+18,initiative,0.0157
+18,motivation,0.018
+18,multitasking,0.0479
+18,organization,0.037
+18,prioritization,0.0205
+19,computer skills,0.0281
+19,interpersonal skills,0.0753
+19,oral communication,0.0098
+19,organizational skills,0.0634
+19,verbal communication,0.0256
+19,written communication,0.0317
+19,written skills,0.003
+20,independent work,0.0071
+20,integrity,0.0118
+20,physical fitness,0.0092
+20,positive attitude,0.0103
+20,reliability,0.0069
+20,teamwork,0.1917
+21,maintenance,0.0141
+21,quality control,0.0255
+21,repair,0.0041
+21,safety,0.0363
+21,supervision,0.0279
+21,troubleshooting,0.0315
+22,case management,0.0171
+22,counseling,0.0124
+22,crisis intervention,0.0072
+22,psychology,0.0079
+22,social work,0.0108
+23,assessment,0.0124
+23,evaluation,0.0117
+23,implementation,0.0074
+23,planning,0.0236
+24,electrical,0.005
+24,hvac,0.0073
+24,plumbing,0.0046
+25,barber license,0.0045
+25,cosmetology license,0.0045
+26,legal research,0.0063
+26,legal writing,0.0039
+27,family medicine,0.0043
+27,internal medicine,0.0075
+28,hipaa,0.0071
+28,osha,0.007
+29,driver's license,0.0245
+29,travel,0.0276

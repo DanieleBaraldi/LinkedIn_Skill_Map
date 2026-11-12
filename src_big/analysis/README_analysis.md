@@ -13,6 +13,7 @@ classified CSV from preprocessing, with `job_link`, `standardized_role`,
 | `role_clusters.py` | Group the role graph into role clusters and summarize each one. |
 | `role_family_analysis.py` | Compare canonical role families and the roles within them. |
 | `run_analysis.py` | Configure and run the stages, then optionally export the results. |
+| `validation.py` | Check that the results hold across samples and against a skill-level baseline. |
 
 Use the Python environment from the notebooks. The core command uses NumPy,
 pandas and NetworkX with Louvain support. The optional family analysis also
@@ -48,6 +49,20 @@ mean the same thing at any sample size (`docs/adr/0002`). There is no edge cap.
 `--min-title-similarity` (0.4) leaves poorly classified postings out of the
 role profiles while keeping their skills (`docs/adr/0003`). Role clusters use
 `--role-resolution` 1.5 by default.
+
+## Validate before scaling
+
+```powershell
+python src_big/analysis/validation.py --output results/analysis/validation_10000
+```
+
+This runs the pilot on three samples (seeds 42, 7 and 2024) and compares each
+pair. Skill communities pass when the median ARI on shared skills is at least
+**0.6**, a bar set before seeing the results. Role clusters are reported as
+ARI and as the overlap of each role's three nearest neighbours. It also
+compares each role's nearest neighbours under community-profile cosine with
+cosine over individual skills. `skill_level_baseline.csv` lists the roles
+where the two disagree most first.
 
 ## Outputs
 

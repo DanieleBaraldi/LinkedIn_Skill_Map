@@ -1,12 +1,12 @@
 {
-  "input_rows": 1263626,
-  "eligible_rows": 1263591,
-  "unclassified_rows": 516,
+  "input_rows": 1251534,
+  "eligible_rows": 1251534,
+  "unclassified_rows": 412,
   "input": "C:\\Users\\danba\\Desktop\\Comp. Tools 4DS\\Project_github\\LinkedIn_Skill_Map\\data\\processed\\linkedin_jobs_classified.csv",
   "mode": "sample",
   "postings_used": 10000,
   "pcy_min_count": 25,
-  "frequent_skill_pairs": 2166,
+  "frequent_skill_pairs": 2171,
   "settings": {
     "sample_size": 10000,
     "full": false,
@@ -25,8 +25,8 @@
     "neighbors": 3,
     "family": null
   },
-  "skill_communities_full": 26,
-  "skill_communities_specialized": 23,
-  "roles_in_map": 139,
+  "skill_communities_full": 30,
+  "skill_communities_specialized": 25,
+  "roles_in_map": 140,
   "role_clusters": 12
 }
