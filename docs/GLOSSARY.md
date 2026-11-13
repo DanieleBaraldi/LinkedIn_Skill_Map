@@ -7,7 +7,7 @@
 | Non-skill term | A term excluded from the skill vocabulary because it names a benefit (`dental insurance`), an education requirement (`bachelor's degree`) or an occupation (`registered nurse`, `physician`). Occupations are excluded because they would repeat the role label. |
 | Standardized role | Canonical occupation assigned from the posting title by the existing classification notebook. |
 | Role family | A broad occupational area (e.g. healthcare, finance) that groups standardized roles in the title taxonomy. Fixed by the taxonomy, not discovered from skills. |
-| Classification similarity | How closely a posting's title matches its standardized role. Postings below 0.4 are treated as unclassified and excluded from role profiles. |
+| Classification similarity | How closely a posting's title matches its standardized role. Postings below 0.45 are treated as unclassified and excluded from role profiles. |
 | Skill community | A set of skills grouped by Louvain on the specialized skill graph. Community IDs identify groups within a particular partition. |
 | Role profile | One prevalence value per community. A community's value is the share of a role's pilot postings with at least one mapped skill in that community. A posting can contribute to multiple communities. |
 | Coverage | Share of a role's pilot postings with at least one skill in the selected partition. |

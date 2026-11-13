@@ -35,7 +35,7 @@ def _clean_skills(value):
     ))
 
 
-def load_postings(path, *, sample_size=10_000, seed=42, min_title_similarity=0.4):
+def load_postings(path, *, sample_size=10_000, seed=42, min_title_similarity=0.45):
     """Read just the required columns and select rows with nonempty baskets.
 
     Pass sample_size=None to keep every eligible row. Sampling happens after

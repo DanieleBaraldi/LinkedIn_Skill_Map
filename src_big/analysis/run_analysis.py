@@ -36,7 +36,7 @@ def parse_args():
     parser.add_argument("--skill-resolution", type=float, default=3.0)
     parser.add_argument("--role-resolution", type=float, default=1.5)
     parser.add_argument(
-        "--min-title-similarity", type=float, default=0.4,
+        "--min-title-similarity", type=float, default=0.45,
         help="Postings whose title matched its role below this similarity are left out of role profiles.",
     )
     parser.add_argument("--min-role-postings", type=int, default=20)

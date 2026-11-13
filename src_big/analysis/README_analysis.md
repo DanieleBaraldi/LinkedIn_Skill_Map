@@ -7,7 +7,7 @@ classified CSV from preprocessing, with `job_link`, `standardized_role`,
 
 | File | Responsibility |
 | --- | --- |
-| `pcy.py` | Clean and sample postings, run the two PCY passes and calculate pair metrics. Removes the non-skill terms in `src_common/skill_vocabulary.py` and drops the role of postings whose title similarity is below 0.4. |
+| `pcy.py` | Clean and sample postings, run the two PCY passes and calculate pair metrics. Removes the non-skill terms in `src_common/skill_vocabulary.py` and drops the role of postings whose title similarity is below 0.45. |
 | `skill_communities.py` | Build the full and specialized skill graphs and detect their Louvain communities. |
 | `role_similarity.py` | Calculate the existing role profiles and cosine similarity edges. |
 | `role_clusters.py` | Group the role graph into role clusters and summarize each one. |
@@ -46,7 +46,7 @@ python src_big/analysis/run_analysis.py --full --stage skills
 Use `--help` to see the parameter overrides. Skill-graph edges are filtered
 by PCY's minimum support and by `--min-lift` (1.2). Both are shares, so they
 mean the same thing at any sample size (`docs/adr/0002`). There is no edge cap.
-`--min-title-similarity` (0.4) leaves poorly classified postings out of the
+`--min-title-similarity` (0.45) leaves poorly classified postings out of the
 role profiles while keeping their skills (`docs/adr/0003`). Role clusters use
 `--role-resolution` 1.5 by default.
 
