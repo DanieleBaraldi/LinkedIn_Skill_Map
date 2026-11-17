@@ -1,0 +1,15 @@
+community,n_roles,n_internal_edges,internal_weight_share,top_roles,top_shared_skills
+0,28,55,0.8498744215822647,industrial designer | construction project manager | project manager | mechanical engineer | environmental engineer,project management | autocad | data analysis | engineering | interpersonal skills
+1,21,40,0.868751152358556,quality inspector | field service technician | maintenance technician | assembly technician | electrical technician,troubleshooting | driver's license | quality control | valid driver's license | quality assurance
+2,21,39,0.7392921952079553,operations manager | maintenance manager | logistics manager | security supervisor | maintenance supervisor,training | project management | organizational skills | scheduling | excel
+3,20,35,0.7350741390471388,server | human resources coordinator | line cook | office manager | front desk agent,multitasking | food safety | data entry | organizational skills | flexibility
+4,20,46,0.9609643751873361,respiratory therapist | surgeon | physical therapist | nurse practitioner | radiologic technologist,patient care | cpr | bls | interpersonal skills | critical thinking
+5,18,37,0.8262961075837677,outside sales representative | sales development representative | account executive | sales manager | sales consultant,sales | negotiation | business development | presentation skills | marketing
+6,16,27,0.6579639368796062,risk analyst | business analyst | cybersecurity analyst | research scientist | business intelligence analyst,data analysis | project management | analytical skills | collaboration | excel
+7,16,28,0.6555198342694424,procurement manager | marketing manager | strategy consultant | portfolio manager | procurement specialist,project management | excel | data analysis | analytical skills | collaboration
+8,15,26,0.8663295104827969,instructor | learning and development specialist | special education teacher | academic advisor | school counselor,collaboration | teaching | interpersonal skills | organizational skills | curriculum development
+9,15,24,0.6350733668263459,underwriter | insurance underwriter | banker | claims adjuster | property manager,organizational skills | excel | multitasking | data analysis | sales
+10,13,25,0.8103134688465314,financial analyst | accounting manager | staff accountant | controller | assistant controller,excel | accounting | analytical skills | data analysis | financial reporting
+11,11,20,0.9115252387206197,devops engineer | data engineer | software engineer | machine learning scientist | backend developer,python | aws | java | sql | linux
+12,10,17,0.7420781251254677,assistant store manager | retail supervisor | store manager | merchandising manager | general manager,inventory management | merchandising | sales | training | retail experience
+13,9,16,0.6320641450962335,administrative coordinator | administrative assistant | executive assistant | paralegal | legal assistant,organizational skills | interpersonal skills | excel | multitasking | legal research

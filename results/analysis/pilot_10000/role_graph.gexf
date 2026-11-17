@@ -1,0 +1,3487 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-08">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="cosine_similarity" type="double" />
+      <attribute id="4" title="top_community_ids" type="string" />
+      <attribute id="5" title="shared_skills" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="n_postings" type="long" />
+      <attribute id="1" title="coverage" type="double" />
+      <attribute id="2" title="community" type="long" />
+    </attributes>
+    <nodes>
+      <node id="ct technologist" label="ct technologist">
+        <attvalues>
+          <attvalue for="0" value="157" />
+          <attvalue for="1" value="0.7452229299363057" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="radiologic technologist" label="radiologic technologist">
+        <attvalues>
+          <attvalue for="0" value="99" />
+          <attvalue for="1" value="0.8282828282828283" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="licensed practical nurse" label="licensed practical nurse">
+        <attvalues>
+          <attvalue for="0" value="97" />
+          <attvalue for="1" value="0.9484536082474226" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="registered nurse" label="registered nurse">
+        <attvalues>
+          <attvalue for="0" value="792" />
+          <attvalue for="1" value="0.9090909090909091" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="surgeon" label="surgeon">
+        <attvalues>
+          <attvalue for="0" value="139" />
+          <attvalue for="1" value="0.6258992805755396" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="construction estimator" label="construction estimator">
+        <attvalues>
+          <attvalue for="0" value="35" />
+          <attvalue for="1" value="0.9428571428571428" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="construction project manager" label="construction project manager">
+        <attvalues>
+          <attvalue for="0" value="68" />
+          <attvalue for="1" value="0.9558823529411765" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="account manager" label="account manager">
+        <attvalues>
+          <attvalue for="0" value="99" />
+          <attvalue for="1" value="0.9292929292929293" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="business development manager" label="business development manager">
+        <attvalues>
+          <attvalue for="0" value="34" />
+          <attvalue for="1" value="0.9705882352941176" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="accounting manager" label="accounting manager">
+        <attvalues>
+          <attvalue for="0" value="46" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="staff accountant" label="staff accountant">
+        <attvalues>
+          <attvalue for="0" value="49" />
+          <attvalue for="1" value="0.9591836734693877" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="project engineer" label="project engineer">
+        <attvalues>
+          <attvalue for="0" value="60" />
+          <attvalue for="1" value="0.9" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="construction manager" label="construction manager">
+        <attvalues>
+          <attvalue for="0" value="43" />
+          <attvalue for="1" value="0.9302325581395349" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="nurse practitioner" label="nurse practitioner">
+        <attvalues>
+          <attvalue for="0" value="192" />
+          <attvalue for="1" value="0.8385416666666666" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="power systems engineer" label="power systems engineer">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="0.896551724137931" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="it manager" label="it manager">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.9047619047619048" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="project manager" label="project manager">
+        <attvalues>
+          <attvalue for="0" value="58" />
+          <attvalue for="1" value="0.9655172413793104" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="outside sales representative" label="outside sales representative">
+        <attvalues>
+          <attvalue for="0" value="32" />
+          <attvalue for="1" value="0.96875" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="chef" label="chef">
+        <attvalues>
+          <attvalue for="0" value="110" />
+          <attvalue for="1" value="0.8636363636363636" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="restaurant manager" label="restaurant manager">
+        <attvalues>
+          <attvalue for="0" value="217" />
+          <attvalue for="1" value="0.9585253456221198" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="electrical engineer" label="electrical engineer">
+        <attvalues>
+          <attvalue for="0" value="57" />
+          <attvalue for="1" value="0.8245614035087719" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="security supervisor" label="security supervisor">
+        <attvalues>
+          <attvalue for="0" value="35" />
+          <attvalue for="1" value="0.9714285714285714" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="warehouse supervisor" label="warehouse supervisor">
+        <attvalues>
+          <attvalue for="0" value="35" />
+          <attvalue for="1" value="0.9428571428571428" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="financial analyst" label="financial analyst">
+        <attvalues>
+          <attvalue for="0" value="56" />
+          <attvalue for="1" value="0.9464285714285714" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="mechanical engineer" label="mechanical engineer">
+        <attvalues>
+          <attvalue for="0" value="48" />
+          <attvalue for="1" value="0.8333333333333334" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="construction superintendent" label="construction superintendent">
+        <attvalues>
+          <attvalue for="0" value="96" />
+          <attvalue for="1" value="0.8854166666666666" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="quality engineer" label="quality engineer">
+        <attvalues>
+          <attvalue for="0" value="48" />
+          <attvalue for="1" value="0.8541666666666666" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="civil engineer" label="civil engineer">
+        <attvalues>
+          <attvalue for="0" value="84" />
+          <attvalue for="1" value="0.9404761904761905" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="civil engineering technician" label="civil engineering technician">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="0.8620689655172413" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="hotel manager" label="hotel manager">
+        <attvalues>
+          <attvalue for="0" value="33" />
+          <attvalue for="1" value="0.8181818181818182" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="warehouse manager" label="warehouse manager">
+        <attvalues>
+          <attvalue for="0" value="33" />
+          <attvalue for="1" value="0.9393939393939394" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="nurse manager" label="nurse manager">
+        <attvalues>
+          <attvalue for="0" value="162" />
+          <attvalue for="1" value="0.9197530864197531" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="physical therapist" label="physical therapist">
+        <attvalues>
+          <attvalue for="0" value="74" />
+          <attvalue for="1" value="0.7027027027027027" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="account executive" label="account executive">
+        <attvalues>
+          <attvalue for="0" value="101" />
+          <attvalue for="1" value="0.9504950495049505" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="program manager" label="program manager">
+        <attvalues>
+          <attvalue for="0" value="37" />
+          <attvalue for="1" value="0.9459459459459459" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="auditor" label="auditor">
+        <attvalues>
+          <attvalue for="0" value="41" />
+          <attvalue for="1" value="0.8780487804878049" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="patient care technician" label="patient care technician">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.9545454545454546" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="cook" label="cook">
+        <attvalues>
+          <attvalue for="0" value="28" />
+          <attvalue for="1" value="0.9642857142857143" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="respiratory therapist" label="respiratory therapist">
+        <attvalues>
+          <attvalue for="0" value="38" />
+          <attvalue for="1" value="0.6578947368421053" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="manufacturing engineer" label="manufacturing engineer">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="0.9583333333333334" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="occupational therapist" label="occupational therapist">
+        <attvalues>
+          <attvalue for="0" value="38" />
+          <attvalue for="1" value="0.7105263157894737" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="project coordinator" label="project coordinator">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.9523809523809523" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="production manager" label="production manager">
+        <attvalues>
+          <attvalue for="0" value="44" />
+          <attvalue for="1" value="0.9318181818181818" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="production supervisor" label="production supervisor">
+        <attvalues>
+          <attvalue for="0" value="87" />
+          <attvalue for="1" value="0.9310344827586207" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="case manager" label="case manager">
+        <attvalues>
+          <attvalue for="0" value="95" />
+          <attvalue for="1" value="0.9052631578947369" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="accountant" label="accountant">
+        <attvalues>
+          <attvalue for="0" value="32" />
+          <attvalue for="1" value="0.9375" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="design engineer" label="design engineer">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="dental hygienist" label="dental hygienist">
+        <attvalues>
+          <attvalue for="0" value="65" />
+          <attvalue for="1" value="0.6923076923076923" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="qa engineer" label="qa engineer">
+        <attvalues>
+          <attvalue for="0" value="32" />
+          <attvalue for="1" value="0.8125" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="general manager" label="general manager">
+        <attvalues>
+          <attvalue for="0" value="153" />
+          <attvalue for="1" value="0.9607843137254902" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="retail supervisor" label="retail supervisor">
+        <attvalues>
+          <attvalue for="0" value="197" />
+          <attvalue for="1" value="0.949238578680203" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="store manager" label="store manager">
+        <attvalues>
+          <attvalue for="0" value="131" />
+          <attvalue for="1" value="0.9847328244274809" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="maintenance manager" label="maintenance manager">
+        <attvalues>
+          <attvalue for="0" value="34" />
+          <attvalue for="1" value="0.9411764705882353" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="maintenance supervisor" label="maintenance supervisor">
+        <attvalues>
+          <attvalue for="0" value="59" />
+          <attvalue for="1" value="0.8983050847457628" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="environmental engineer" label="environmental engineer">
+        <attvalues>
+          <attvalue for="0" value="47" />
+          <attvalue for="1" value="0.7872340425531915" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="physician" label="physician">
+        <attvalues>
+          <attvalue for="0" value="326" />
+          <attvalue for="1" value="0.48773006134969327" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="real estate agent" label="real estate agent">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.8095238095238095" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="biologist" label="biologist">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.9047619047619048" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="compliance manager" label="compliance manager">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.9523809523809523" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="interior designer" label="interior designer">
+        <attvalues>
+          <attvalue for="0" value="23" />
+          <attvalue for="1" value="0.8260869565217391" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="assistant store manager" label="assistant store manager">
+        <attvalues>
+          <attvalue for="0" value="84" />
+          <attvalue for="1" value="0.9642857142857143" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="merchandising manager" label="merchandising manager">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.9523809523809523" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="physician assistant" label="physician assistant">
+        <attvalues>
+          <attvalue for="0" value="63" />
+          <attvalue for="1" value="0.6190476190476191" />
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </node>
+      <node id="mortgage loan officer" label="mortgage loan officer">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.7272727272727273" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="procurement manager" label="procurement manager">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="0.8888888888888888" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="supply chain manager" label="supply chain manager">
+        <attvalues>
+          <attvalue for="0" value="26" />
+          <attvalue for="1" value="0.9230769230769231" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="operations manager" label="operations manager">
+        <attvalues>
+          <attvalue for="0" value="57" />
+          <attvalue for="1" value="0.8771929824561403" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="logistics manager" label="logistics manager">
+        <attvalues>
+          <attvalue for="0" value="31" />
+          <attvalue for="1" value="0.9032258064516129" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="insurance agent" label="insurance agent">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="0.875" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="line cook" label="line cook">
+        <attvalues>
+          <attvalue for="0" value="37" />
+          <attvalue for="1" value="0.7837837837837838" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="process engineer" label="process engineer">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.9545454545454546" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="embedded software engineer" label="embedded software engineer">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="0.8333333333333334" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="software engineer" label="software engineer">
+        <attvalues>
+          <attvalue for="0" value="97" />
+          <attvalue for="1" value="0.8762886597938144" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="recruiter" label="recruiter">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="0.8148148148148148" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="chemist" label="chemist">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.8571428571428571" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="warehouse associate" label="warehouse associate">
+        <attvalues>
+          <attvalue for="0" value="25" />
+          <attvalue for="1" value="0.6" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="server" label="server">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="0.8666666666666667" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="sales consultant" label="sales consultant">
+        <attvalues>
+          <attvalue for="0" value="83" />
+          <attvalue for="1" value="0.9156626506024096" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="sales representative" label="sales representative">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="business analyst" label="business analyst">
+        <attvalues>
+          <attvalue for="0" value="37" />
+          <attvalue for="1" value="0.7837837837837838" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="certified nursing assistant" label="certified nursing assistant">
+        <attvalues>
+          <attvalue for="0" value="54" />
+          <attvalue for="1" value="0.8148148148148148" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="medical assistant" label="medical assistant">
+        <attvalues>
+          <attvalue for="0" value="39" />
+          <attvalue for="1" value="0.8717948717948718" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="assistant operations manager" label="assistant operations manager">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="0.9259259259259259" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="human resources manager" label="human resources manager">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="0.9666666666666667" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="buyer" label="buyer">
+        <attvalues>
+          <attvalue for="0" value="25" />
+          <attvalue for="1" value="0.88" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="quality inspector" label="quality inspector">
+        <attvalues>
+          <attvalue for="0" value="57" />
+          <attvalue for="1" value="0.8421052631578947" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="host" label="host">
+        <attvalues>
+          <attvalue for="0" value="76" />
+          <attvalue for="1" value="0.868421052631579" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="customer success manager" label="customer success manager">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.9090909090909091" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="sales manager" label="sales manager">
+        <attvalues>
+          <attvalue for="0" value="73" />
+          <attvalue for="1" value="0.9726027397260274" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="data analyst" label="data analyst">
+        <attvalues>
+          <attvalue for="0" value="31" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="research associate" label="research associate">
+        <attvalues>
+          <attvalue for="0" value="23" />
+          <attvalue for="1" value="0.9130434782608695" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="inside sales representative" label="inside sales representative">
+        <attvalues>
+          <attvalue for="0" value="48" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="site supervisor" label="site supervisor">
+        <attvalues>
+          <attvalue for="0" value="55" />
+          <attvalue for="1" value="0.9636363636363636" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="tax manager" label="tax manager">
+        <attvalues>
+          <attvalue for="0" value="53" />
+          <attvalue for="1" value="0.9245283018867925" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="business intelligence analyst" label="business intelligence analyst">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="customer service representative" label="customer service representative">
+        <attvalues>
+          <attvalue for="0" value="143" />
+          <attvalue for="1" value="0.951048951048951" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="front desk agent" label="front desk agent">
+        <attvalues>
+          <attvalue for="0" value="44" />
+          <attvalue for="1" value="0.9545454545454546" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="licensed therapist" label="licensed therapist">
+        <attvalues>
+          <attvalue for="0" value="162" />
+          <attvalue for="1" value="0.8703703703703703" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="school counselor" label="school counselor">
+        <attvalues>
+          <attvalue for="0" value="38" />
+          <attvalue for="1" value="0.868421052631579" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="financial advisor" label="financial advisor">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="0.8275862068965517" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="research scientist" label="research scientist">
+        <attvalues>
+          <attvalue for="0" value="32" />
+          <attvalue for="1" value="0.875" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="controls engineer" label="controls engineer">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="0.7916666666666666" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="full stack developer" label="full stack developer">
+        <attvalues>
+          <attvalue for="0" value="25" />
+          <attvalue for="1" value="0.84" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="claims adjuster" label="claims adjuster">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="0.6666666666666666" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="executive assistant" label="executive assistant">
+        <attvalues>
+          <attvalue for="0" value="36" />
+          <attvalue for="1" value="0.9166666666666666" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="professor" label="professor">
+        <attvalues>
+          <attvalue for="0" value="87" />
+          <attvalue for="1" value="0.8505747126436781" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="teacher" label="teacher">
+        <attvalues>
+          <attvalue for="0" value="28" />
+          <attvalue for="1" value="0.5357142857142857" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="instructor" label="instructor">
+        <attvalues>
+          <attvalue for="0" value="31" />
+          <attvalue for="1" value="0.7096774193548387" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="learning and development specialist" label="learning and development specialist">
+        <attvalues>
+          <attvalue for="0" value="42" />
+          <attvalue for="1" value="0.7857142857142857" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="bartender" label="bartender">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="1.0" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="solutions architect" label="solutions architect">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </node>
+      <node id="medical director" label="medical director">
+        <attvalues>
+          <attvalue for="0" value="23" />
+          <attvalue for="1" value="0.782608695652174" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="accounts receivable specialist" label="accounts receivable specialist">
+        <attvalues>
+          <attvalue for="0" value="24" />
+          <attvalue for="1" value="0.875" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="administrative coordinator" label="administrative coordinator">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.9523809523809523" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="fitness instructor" label="fitness instructor">
+        <attvalues>
+          <attvalue for="0" value="94" />
+          <attvalue for="1" value="0.7659574468085106" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="pharmacist" label="pharmacist">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="0.75" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="automotive technician" label="automotive technician">
+        <attvalues>
+          <attvalue for="0" value="34" />
+          <attvalue for="1" value="0.8529411764705882" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="it support specialist" label="it support specialist">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="0.8666666666666667" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="academic advisor" label="academic advisor">
+        <attvalues>
+          <attvalue for="0" value="39" />
+          <attvalue for="1" value="0.7948717948717948" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="special education teacher" label="special education teacher">
+        <attvalues>
+          <attvalue for="0" value="64" />
+          <attvalue for="1" value="0.734375" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="administrative assistant" label="administrative assistant">
+        <attvalues>
+          <attvalue for="0" value="32" />
+          <attvalue for="1" value="0.9375" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="human resources generalist" label="human resources generalist">
+        <attvalues>
+          <attvalue for="0" value="26" />
+          <attvalue for="1" value="0.9230769230769231" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="data engineer" label="data engineer">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="0.9259259259259259" />
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </node>
+      <node id="human resources business partner" label="human resources business partner">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.9090909090909091" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="network engineer" label="network engineer">
+        <attvalues>
+          <attvalue for="0" value="34" />
+          <attvalue for="1" value="0.7647058823529411" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="systems administrator" label="systems administrator">
+        <attvalues>
+          <attvalue for="0" value="42" />
+          <attvalue for="1" value="0.7619047619047619" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="property manager" label="property manager">
+        <attvalues>
+          <attvalue for="0" value="46" />
+          <attvalue for="1" value="0.8913043478260869" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="teaching assistant" label="teaching assistant">
+        <attvalues>
+          <attvalue for="0" value="49" />
+          <attvalue for="1" value="0.6326530612244898" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="machinist" label="machinist">
+        <attvalues>
+          <attvalue for="0" value="23" />
+          <attvalue for="1" value="0.8260869565217391" />
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </node>
+      <node id="hvac technician" label="hvac technician">
+        <attvalues>
+          <attvalue for="0" value="38" />
+          <attvalue for="1" value="0.9473684210526315" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="maintenance technician" label="maintenance technician">
+        <attvalues>
+          <attvalue for="0" value="42" />
+          <attvalue for="1" value="0.8809523809523809" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="healthcare administrator" label="healthcare administrator">
+        <attvalues>
+          <attvalue for="0" value="25" />
+          <attvalue for="1" value="0.72" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="office manager" label="office manager">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.8181818181818182" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="security officer" label="security officer">
+        <attvalues>
+          <attvalue for="0" value="36" />
+          <attvalue for="1" value="0.8055555555555556" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="receptionist" label="receptionist">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="0.7586206896551724" />
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </node>
+      <node id="program coordinator" label="program coordinator">
+        <attvalues>
+          <attvalue for="0" value="31" />
+          <attvalue for="1" value="0.7419354838709677" />
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </node>
+      <node id="leasing consultant" label="leasing consultant">
+        <attvalues>
+          <attvalue for="0" value="22" />
+          <attvalue for="1" value="0.8636363636363636" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="production worker" label="production worker">
+        <attvalues>
+          <attvalue for="0" value="27" />
+          <attvalue for="1" value="0.7777777777777778" />
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </node>
+      <node id="social worker" label="social worker">
+        <attvalues>
+          <attvalue for="0" value="23" />
+          <attvalue for="1" value="0.8260869565217391" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="banker" label="banker">
+        <attvalues>
+          <attvalue for="0" value="36" />
+          <attvalue for="1" value="0.9166666666666666" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="field service technician" label="field service technician">
+        <attvalues>
+          <attvalue for="0" value="30" />
+          <attvalue for="1" value="0.9666666666666667" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="logistics coordinator" label="logistics coordinator">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="0.8" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="truck driver" label="truck driver">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.5714285714285714" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="clinical research coordinator" label="clinical research coordinator">
+        <attvalues>
+          <attvalue for="0" value="20" />
+          <attvalue for="1" value="0.95" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="service technician" label="service technician">
+        <attvalues>
+          <attvalue for="0" value="21" />
+          <attvalue for="1" value="0.8571428571428571" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="attorney" label="attorney">
+        <attvalues>
+          <attvalue for="0" value="84" />
+          <attvalue for="1" value="0.7619047619047619" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="legal counsel" label="legal counsel">
+        <attvalues>
+          <attvalue for="0" value="28" />
+          <attvalue for="1" value="0.8571428571428571" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="mechanic" label="mechanic">
+        <attvalues>
+          <attvalue for="0" value="23" />
+          <attvalue for="1" value="0.782608695652174" />
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </node>
+      <node id="housekeeper" label="housekeeper">
+        <attvalues>
+          <attvalue for="0" value="35" />
+          <attvalue for="1" value="0.8571428571428571" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="tax accountant" label="tax accountant">
+        <attvalues>
+          <attvalue for="0" value="53" />
+          <attvalue for="1" value="0.8679245283018868" />
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </node>
+      <node id="medical technologist" label="medical technologist">
+        <attvalues>
+          <attvalue for="0" value="74" />
+          <attvalue for="1" value="0.7297297297297297" />
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </node>
+      <node id="electrician" label="electrician">
+        <attvalues>
+          <attvalue for="0" value="29" />
+          <attvalue for="1" value="0.7931034482758621" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="retail sales associate" label="retail sales associate">
+        <attvalues>
+          <attvalue for="0" value="172" />
+          <attvalue for="1" value="0.9941860465116279" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+      <node id="hair stylist" label="hair stylist">
+        <attvalues>
+          <attvalue for="0" value="93" />
+          <attvalue for="1" value="0.9032258064516129" />
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="ct technologist" target="radiologic technologist" id="0" weight="0.9917729271114244">
+        <attvalues>
+          <attvalue for="3" value="0.9917729271114244" />
+          <attvalue for="4" value="0 | 6 | 1" />
+          <attvalue for="5" value="patient care | radiology | bls | medical imaging | travel" />
+        </attvalues>
+      </edge>
+      <edge source="ct technologist" target="licensed practical nurse" id="1" weight="0.9624644083708036">
+        <attvalues>
+          <attvalue for="3" value="0.9624644083708036" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | bls | cpr | acls | medical terminology" />
+        </attvalues>
+      </edge>
+      <edge source="ct technologist" target="surgeon" id="2" weight="0.9565322476304067">
+        <attvalues>
+          <attvalue for="3" value="0.9565322476304067" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | bls | cpr | radiology | continuing education" />
+        </attvalues>
+      </edge>
+      <edge source="radiologic technologist" target="licensed practical nurse" id="3" weight="0.972933826781903">
+        <attvalues>
+          <attvalue for="3" value="0.972933826781903" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | bls | medical terminology | cpr | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="radiologic technologist" target="nurse practitioner" id="4" weight="0.967264067605301">
+        <attvalues>
+          <attvalue for="3" value="0.967264067605301" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | bls | cpr | critical thinking | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="licensed practical nurse" target="registered nurse" id="5" weight="0.9903742116395505">
+        <attvalues>
+          <attvalue for="3" value="0.9903742116395505" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="nursing | patient care | bls | cpr | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="licensed practical nurse" target="surgeon" id="6" weight="0.9899287334438392">
+        <attvalues>
+          <attvalue for="3" value="0.9899287334438392" />
+          <attvalue for="4" value="0 | 10 | 12" />
+          <attvalue for="5" value="patient care | bls | cpr | collaboration | infection control" />
+        </attvalues>
+      </edge>
+      <edge source="licensed practical nurse" target="nurse practitioner" id="7" weight="0.9796159361967623">
+        <attvalues>
+          <attvalue for="3" value="0.9796159361967623" />
+          <attvalue for="4" value="0 | 6 | 10" />
+          <attvalue for="5" value="nursing | patient care | bls | patient education | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="licensed practical nurse" target="patient care technician" id="8" weight="0.9677139554729376">
+        <attvalues>
+          <attvalue for="3" value="0.9677139554729376" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="patient care | cpr | bls | nursing | patient education" />
+        </attvalues>
+      </edge>
+      <edge source="licensed practical nurse" target="dental hygienist" id="9" weight="0.964059183382315">
+        <attvalues>
+          <attvalue for="3" value="0.964059183382315" />
+          <attvalue for="4" value="0 | 10 | 2" />
+          <attvalue for="5" value="patient care | cpr | patient education | bls | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="registered nurse" target="surgeon" id="10" weight="0.9849586403455484">
+        <attvalues>
+          <attvalue for="3" value="0.9849586403455484" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="patient care | bls | cpr | collaboration | infection control" />
+        </attvalues>
+      </edge>
+      <edge source="registered nurse" target="nurse practitioner" id="11" weight="0.9801056504164011">
+        <attvalues>
+          <attvalue for="3" value="0.9801056504164011" />
+          <attvalue for="4" value="0 | 10 | 12" />
+          <attvalue for="5" value="nursing | patient care | bls | documentation | patient education" />
+        </attvalues>
+      </edge>
+      <edge source="registered nurse" target="dental hygienist" id="12" weight="0.964764923414478">
+        <attvalues>
+          <attvalue for="3" value="0.964764923414478" />
+          <attvalue for="4" value="0 | 10 | 12" />
+          <attvalue for="5" value="patient care | cpr | patient education | bls | professionalism" />
+        </attvalues>
+      </edge>
+      <edge source="registered nurse" target="respiratory therapist" id="13" weight="0.9629790518950645">
+        <attvalues>
+          <attvalue for="3" value="0.9629790518950645" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="bls | patient care | critical thinking | cpr | acls" />
+        </attvalues>
+      </edge>
+      <edge source="registered nurse" target="patient care technician" id="14" weight="0.9624737869770617">
+        <attvalues>
+          <attvalue for="3" value="0.9624737869770617" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="patient care | bls | cpr | nursing | patient education" />
+        </attvalues>
+      </edge>
+      <edge source="surgeon" target="nurse practitioner" id="15" weight="0.9766626548147677">
+        <attvalues>
+          <attvalue for="3" value="0.9766626548147677" />
+          <attvalue for="4" value="0 | 10 | 6" />
+          <attvalue for="5" value="patient care | bls | cpr | collaboration | continuing education" />
+        </attvalues>
+      </edge>
+      <edge source="surgeon" target="patient care technician" id="16" weight="0.9663079853972288">
+        <attvalues>
+          <attvalue for="3" value="0.9663079853972288" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="patient care | bls | cpr | adaptability | infection control" />
+        </attvalues>
+      </edge>
+      <edge source="surgeon" target="respiratory therapist" id="17" weight="0.9662512396892109">
+        <attvalues>
+          <attvalue for="3" value="0.9662512396892109" />
+          <attvalue for="4" value="0 | 12 | 10" />
+          <attvalue for="5" value="patient care | bls | cpr | adaptability | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="surgeon" target="dental hygienist" id="18" weight="0.9626199182538663">
+        <attvalues>
+          <attvalue for="3" value="0.9626199182538663" />
+          <attvalue for="4" value="0 | 10 | 12" />
+          <attvalue for="5" value="patient care | cpr | bls | continuing education | professionalism" />
+        </attvalues>
+      </edge>
+      <edge source="surgeon" target="physician" id="19" weight="0.9559824643272047">
+        <attvalues>
+          <attvalue for="3" value="0.9559824643272047" />
+          <attvalue for="4" value="0 | 10 | 6" />
+          <attvalue for="5" value="patient care | continuing education | research | collaboration | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="surgeon" target="physician assistant" id="20" weight="0.9490867447156587">
+        <attvalues>
+          <attvalue for="3" value="0.9490867447156587" />
+          <attvalue for="4" value="0 | 10 | 12" />
+          <attvalue for="5" value="patient care | 401k | collaboration | nursing | professionalism" />
+        </attvalues>
+      </edge>
+      <edge source="construction estimator" target="construction project manager" id="21" weight="0.9837262510126131">
+        <attvalues>
+          <attvalue for="3" value="0.9837262510126131" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | construction management | engineering | risk management | estimating" />
+        </attvalues>
+      </edge>
+      <edge source="construction estimator" target="electrical engineer" id="22" weight="0.9746459989432091">
+        <attvalues>
+          <attvalue for="3" value="0.9746459989432091" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="project management | data analysis | technical writing | engineering | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="construction estimator" target="civil engineer" id="23" weight="0.9622443323073656">
+        <attvalues>
+          <attvalue for="3" value="0.9622443323073656" />
+          <attvalue for="4" value="1 | 6 | 3" />
+          <attvalue for="5" value="project management | business development | excel | engineering | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="project engineer" id="24" weight="0.9803535758292253">
+        <attvalues>
+          <attvalue for="3" value="0.9803535758292253" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | civil engineering | autocad | engineering | construction management" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="construction manager" id="25" weight="0.9803309175364296">
+        <attvalues>
+          <attvalue for="3" value="0.9803309175364296" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | construction management | scheduling | budgeting | quality control" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="electrical engineer" id="26" weight="0.976351211149965">
+        <attvalues>
+          <attvalue for="3" value="0.976351211149965" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="project management | autocad | revit | mechanical engineering | presentation skills" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="quality engineer" id="27" weight="0.9740902127446001">
+        <attvalues>
+          <attvalue for="3" value="0.9740902127446001" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | risk management | quality control | engineering | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="construction superintendent" id="28" weight="0.9598920566209087">
+        <attvalues>
+          <attvalue for="3" value="0.9598920566209087" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | construction management | scheduling | quality control | construction" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="environmental engineer" id="29" weight="0.9580722790449181">
+        <attvalues>
+          <attvalue for="3" value="0.9580722790449181" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | autocad | civil engineering | engineering | planning" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="program manager" id="30" weight="0.9563482195612134">
+        <attvalues>
+          <attvalue for="3" value="0.9563482195612134" />
+          <attvalue for="4" value="1 | 4 | 2" />
+          <attvalue for="5" value="project management | risk management | quality assurance | reporting | budget management" />
+        </attvalues>
+      </edge>
+      <edge source="construction project manager" target="project coordinator" id="31" weight="0.9504505902486206">
+        <attvalues>
+          <attvalue for="3" value="0.9504505902486206" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | construction management | scheduling | civil engineering | risk management" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="business development manager" id="32" weight="0.9836333366907021">
+        <attvalues>
+          <attvalue for="3" value="0.9836333366907021" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="sales | negotiation | account management | business development | customer relationship management" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="outside sales representative" id="33" weight="0.977514907219424">
+        <attvalues>
+          <attvalue for="3" value="0.977514907219424" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="sales | negotiation | account management | business development | relationship building" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="account executive" id="34" weight="0.971800218045911">
+        <attvalues>
+          <attvalue for="3" value="0.971800218045911" />
+          <attvalue for="4" value="3 | 6 | 4" />
+          <attvalue for="5" value="sales | account management | negotiation | business development | presentation skills" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="real estate agent" id="35" weight="0.9572950239011176">
+        <attvalues>
+          <attvalue for="3" value="0.9572950239011176" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="sales | negotiation | organizational skills | data analysis | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="mortgage loan officer" id="36" weight="0.9541167210089219">
+        <attvalues>
+          <attvalue for="3" value="0.9541167210089219" />
+          <attvalue for="4" value="3 | 4 | 6" />
+          <attvalue for="5" value="sales | business development | adaptability | crm | networking" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="recruiter" id="37" weight="0.9466438872045506">
+        <attvalues>
+          <attvalue for="3" value="0.9466438872045506" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | business development | negotiation | relationship building | account management" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="sales manager" id="38" weight="0.939046699637349">
+        <attvalues>
+          <attvalue for="3" value="0.939046699637349" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="sales | negotiation | business development | presentation skills | relationship building" />
+        </attvalues>
+      </edge>
+      <edge source="account manager" target="financial advisor" id="39" weight="0.9089812099498853">
+        <attvalues>
+          <attvalue for="3" value="0.9089812099498853" />
+          <attvalue for="4" value="3 | 6 | 4" />
+          <attvalue for="5" value="sales | business development | presentation skills | organizational skills | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="business development manager" target="outside sales representative" id="40" weight="0.973000516145245">
+        <attvalues>
+          <attvalue for="3" value="0.973000516145245" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="sales | negotiation | presentation skills | account management | business development" />
+        </attvalues>
+      </edge>
+      <edge source="business development manager" target="real estate agent" id="41" weight="0.9469502329002002">
+        <attvalues>
+          <attvalue for="3" value="0.9469502329002002" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="sales | negotiation | marketing | data analysis | networking" />
+        </attvalues>
+      </edge>
+      <edge source="business development manager" target="recruiter" id="42" weight="0.9381431038925506">
+        <attvalues>
+          <attvalue for="3" value="0.9381431038925506" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="sales | business development | negotiation | relationship building | account management" />
+        </attvalues>
+      </edge>
+      <edge source="business development manager" target="banker" id="43" weight="0.8327977669693021">
+        <attvalues>
+          <attvalue for="3" value="0.8327977669693021" />
+          <attvalue for="4" value="3 | 1 | 6" />
+          <attvalue for="5" value="sales | relationship building | adaptability | data analysis | integrity" />
+        </attvalues>
+      </edge>
+      <edge source="accounting manager" target="staff accountant" id="44" weight="0.9805056370811063">
+        <attvalues>
+          <attvalue for="3" value="0.9805056370811063" />
+          <attvalue for="4" value="4 | 14 | 6" />
+          <attvalue for="5" value="accounting | excel | financial reporting | budgeting | financial analysis" />
+        </attvalues>
+      </edge>
+      <edge source="accounting manager" target="financial analyst" id="45" weight="0.9687268249539333">
+        <attvalues>
+          <attvalue for="3" value="0.9687268249539333" />
+          <attvalue for="4" value="4 | 14 | 6" />
+          <attvalue for="5" value="accounting | excel | budgeting | finance | financial reporting" />
+        </attvalues>
+      </edge>
+      <edge source="accounting manager" target="auditor" id="46" weight="0.968591147879519">
+        <attvalues>
+          <attvalue for="3" value="0.968591147879519" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="accounting | cpa | excel | financial reporting | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="accounting manager" target="accountant" id="47" weight="0.9648619493148737">
+        <attvalues>
+          <attvalue for="3" value="0.9648619493148737" />
+          <attvalue for="4" value="4 | 6 | 14" />
+          <attvalue for="5" value="accounting | financial reporting | excel | budgeting | financial analysis" />
+        </attvalues>
+      </edge>
+      <edge source="staff accountant" target="financial analyst" id="48" weight="0.9747613145507047">
+        <attvalues>
+          <attvalue for="3" value="0.9747613145507047" />
+          <attvalue for="4" value="4 | 14 | 6" />
+          <attvalue for="5" value="accounting | budgeting | excel | financial analysis | financial reporting" />
+        </attvalues>
+      </edge>
+      <edge source="staff accountant" target="auditor" id="49" weight="0.9359865745880763">
+        <attvalues>
+          <attvalue for="3" value="0.9359865745880763" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="accounting | cpa | auditing | excel | financial reporting" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="power systems engineer" id="50" weight="0.9779331806340983">
+        <attvalues>
+          <attvalue for="3" value="0.9779331806340983" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | mechanical engineering | autocad | engineering | electrical engineering" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="electrical engineer" id="51" weight="0.976054022455197">
+        <attvalues>
+          <attvalue for="3" value="0.976054022455197" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | autocad | electrical engineering | mechanical engineering | revit" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="construction superintendent" id="52" weight="0.9743082424695114">
+        <attvalues>
+          <attvalue for="3" value="0.9743082424695114" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | construction management | scheduling | safety | budget management" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="quality engineer" id="53" weight="0.9728539357402765">
+        <attvalues>
+          <attvalue for="3" value="0.9728539357402765" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="project management | electrical engineering | engineering | risk management | autocad" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="construction manager" id="54" weight="0.9723143772516453">
+        <attvalues>
+          <attvalue for="3" value="0.9723143772516453" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | construction management | project planning | scheduling | engineering" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="mechanical engineer" id="55" weight="0.9651129043736754">
+        <attvalues>
+          <attvalue for="3" value="0.9651129043736754" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | mechanical engineering | autocad | analytical skills | design" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="manufacturing engineer" id="56" weight="0.9599281721590006">
+        <attvalues>
+          <attvalue for="3" value="0.9599281721590006" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="project management | autocad | engineering | mechanical engineering | team leadership" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="civil engineering technician" id="57" weight="0.956877483130706">
+        <attvalues>
+          <attvalue for="3" value="0.956877483130706" />
+          <attvalue for="4" value="1 | 6 | 3" />
+          <attvalue for="5" value="civil engineering | autocad | project management | organizational skills | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="qa engineer" id="58" weight="0.9470900429492739">
+        <attvalues>
+          <attvalue for="3" value="0.9470900429492739" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="engineering | analytical skills | project management | excel | java" />
+        </attvalues>
+      </edge>
+      <edge source="project engineer" target="controls engineer" id="59" weight="0.927098538679029">
+        <attvalues>
+          <attvalue for="3" value="0.927098538679029" />
+          <attvalue for="4" value="1 | 2 | 4" />
+          <attvalue for="5" value="project management | autocad | mechanical engineering | electrical engineering | scheduling" />
+        </attvalues>
+      </edge>
+      <edge source="construction manager" target="construction superintendent" id="60" weight="0.9733037321750179">
+        <attvalues>
+          <attvalue for="3" value="0.9733037321750179" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | construction management | scheduling | construction | quality control" />
+        </attvalues>
+      </edge>
+      <edge source="construction manager" target="project coordinator" id="61" weight="0.9657730753645948">
+        <attvalues>
+          <attvalue for="3" value="0.9657730753645948" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | scheduling | construction management | excel | project planning" />
+        </attvalues>
+      </edge>
+      <edge source="construction manager" target="quality inspector" id="62" weight="0.9413231026961634">
+        <attvalues>
+          <attvalue for="3" value="0.9413231026961634" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="quality control | quality assurance | driver's license | excel | construction management" />
+        </attvalues>
+      </edge>
+      <edge source="nurse practitioner" target="case manager" id="63" weight="0.9649576307835926">
+        <attvalues>
+          <attvalue for="3" value="0.9649576307835926" />
+          <attvalue for="4" value="0 | 6 | 10" />
+          <attvalue for="5" value="nursing | patient care | documentation | collaboration | cpr" />
+        </attvalues>
+      </edge>
+      <edge source="nurse practitioner" target="physician" id="64" weight="0.9573394081575032">
+        <attvalues>
+          <attvalue for="3" value="0.9573394081575032" />
+          <attvalue for="4" value="0 | 10 | 6" />
+          <attvalue for="5" value="patient care | research | continuing education | interpersonal skills | patient education" />
+        </attvalues>
+      </edge>
+      <edge source="nurse practitioner" target="respiratory therapist" id="65" weight="0.9559266490890796">
+        <attvalues>
+          <attvalue for="3" value="0.9559266490890796" />
+          <attvalue for="4" value="0 | 12 | 6" />
+          <attvalue for="5" value="bls | patient care | nursing | critical thinking | cpr" />
+        </attvalues>
+      </edge>
+      <edge source="nurse practitioner" target="physician assistant" id="66" weight="0.9475301335380572">
+        <attvalues>
+          <attvalue for="3" value="0.9475301335380572" />
+          <attvalue for="4" value="0 | 10 | 6" />
+          <attvalue for="5" value="patient care | collaboration | documentation | nursing | education" />
+        </attvalues>
+      </edge>
+      <edge source="power systems engineer" target="construction superintendent" id="67" weight="0.9534562307827428">
+        <attvalues>
+          <attvalue for="3" value="0.9534562307827428" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | quality control | construction management | safety | scheduling" />
+        </attvalues>
+      </edge>
+      <edge source="power systems engineer" target="civil engineering technician" id="68" weight="0.9531069308584422">
+        <attvalues>
+          <attvalue for="3" value="0.9531069308584422" />
+          <attvalue for="4" value="1 | 6 | 3" />
+          <attvalue for="5" value="autocad | project management | civil engineering | organizational skills | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="it manager" target="project manager" id="69" weight="0.977907504776293">
+        <attvalues>
+          <attvalue for="3" value="0.977907504776293" />
+          <attvalue for="4" value="1 | 4 | 3" />
+          <attvalue for="5" value="project management | interpersonal skills | change management | team leadership | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="it manager" target="program manager" id="70" weight="0.9698920854713002">
+        <attvalues>
+          <attvalue for="3" value="0.9698920854713002" />
+          <attvalue for="4" value="1 | 4 | 3" />
+          <attvalue for="5" value="project management | data analysis | change management | reporting | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="it manager" target="environmental engineer" id="71" weight="0.9551242023984552">
+        <attvalues>
+          <attvalue for="3" value="0.9551242023984552" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | collaboration | data analysis | data management | mentoring" />
+        </attvalues>
+      </edge>
+      <edge source="it manager" target="qa engineer" id="72" weight="0.9460767362250502">
+        <attvalues>
+          <attvalue for="3" value="0.9460767362250502" />
+          <attvalue for="4" value="1 | 4 | 2" />
+          <attvalue for="5" value="data analysis | continuous improvement | interpersonal skills | collaboration | development" />
+        </attvalues>
+      </edge>
+      <edge source="it manager" target="business analyst" id="73" weight="0.9145945223947188">
+        <attvalues>
+          <attvalue for="3" value="0.9145945223947188" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | change management | interpersonal skills | troubleshooting | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="it manager" target="solutions architect" id="74" weight="0.8922475622488879">
+        <attvalues>
+          <attvalue for="3" value="0.8922475622488879" />
+          <attvalue for="4" value="1 | 3 | 4" />
+          <attvalue for="5" value="project management | collaboration | data analysis | team leadership | linux" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="qa engineer" id="75" weight="0.9644746349700036">
+        <attvalues>
+          <attvalue for="3" value="0.9644746349700036" />
+          <attvalue for="4" value="1 | 2 | 4" />
+          <attvalue for="5" value="engineering | data analysis | excel | interpersonal skills | quality control" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="project coordinator" id="76" weight="0.9641091408541889">
+        <attvalues>
+          <attvalue for="3" value="0.9641091408541889" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | construction management | risk management | excel | scheduling" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="program manager" id="77" weight="0.9611007442889549">
+        <attvalues>
+          <attvalue for="3" value="0.9611007442889549" />
+          <attvalue for="4" value="1 | 4 | 3" />
+          <attvalue for="5" value="project management | risk management | data analysis | change management | reporting" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="environmental engineer" id="78" weight="0.9609632578220505">
+        <attvalues>
+          <attvalue for="3" value="0.9609632578220505" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | engineering | collaboration | data analysis | planning" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="supply chain manager" id="79" weight="0.9478612780156858">
+        <attvalues>
+          <attvalue for="3" value="0.9478612780156858" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | excel | data analysis | multitasking | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="logistics manager" id="80" weight="0.9415974207642839">
+        <attvalues>
+          <attvalue for="3" value="0.9415974207642839" />
+          <attvalue for="4" value="1 | 2 | 4" />
+          <attvalue for="5" value="project management | excel | negotiation | data analysis | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="procurement manager" id="81" weight="0.9409473206420156">
+        <attvalues>
+          <attvalue for="3" value="0.9409473206420156" />
+          <attvalue for="4" value="1 | 4 | 3" />
+          <attvalue for="5" value="project management | risk management | contract management | excel | negotiation" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="solutions architect" id="82" weight="0.895340458831072">
+        <attvalues>
+          <attvalue for="3" value="0.895340458831072" />
+          <attvalue for="4" value="1 | 3 | 2" />
+          <attvalue for="5" value="project management | client relations | collaboration | data analysis | team leadership" />
+        </attvalues>
+      </edge>
+      <edge source="project manager" target="program coordinator" id="83" weight="0.8672561628929398">
+        <attvalues>
+          <attvalue for="3" value="0.8672561628929398" />
+          <attvalue for="4" value="1 | 6 | 10" />
+          <attvalue for="5" value="project management | collaboration | excel | conflict resolution | change management" />
+        </attvalues>
+      </edge>
+      <edge source="outside sales representative" target="account executive" id="84" weight="0.9536826354041121">
+        <attvalues>
+          <attvalue for="3" value="0.9536826354041121" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | negotiation | account management | presentation skills | business development" />
+        </attvalues>
+      </edge>
+      <edge source="outside sales representative" target="recruiter" id="85" weight="0.9514570175913646">
+        <attvalues>
+          <attvalue for="3" value="0.9514570175913646" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | negotiation | business development | relationship building | account management" />
+        </attvalues>
+      </edge>
+      <edge source="outside sales representative" target="insurance agent" id="86" weight="0.9297669512542731">
+        <attvalues>
+          <attvalue for="3" value="0.9297669512542731" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | lead generation | networking | flexibility | crm" />
+        </attvalues>
+      </edge>
+      <edge source="outside sales representative" target="sales consultant" id="87" weight="0.9287182803261851">
+        <attvalues>
+          <attvalue for="3" value="0.9287182803261851" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | negotiation | adaptability | crm | self motivation" />
+        </attvalues>
+      </edge>
+      <edge source="outside sales representative" target="leasing consultant" id="88" weight="0.8597559917190483">
+        <attvalues>
+          <attvalue for="3" value="0.8597559917190483" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="sales | marketing | organizational skills | computer skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="chef" target="restaurant manager" id="89" weight="0.9773871272180843">
+        <attvalues>
+          <attvalue for="3" value="0.9773871272180843" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="food safety | inventory management | food preparation | training | sanitation" />
+        </attvalues>
+      </edge>
+      <edge source="chef" target="cook" id="90" weight="0.9668284659764935">
+        <attvalues>
+          <attvalue for="3" value="0.9668284659764935" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="food preparation | food safety | sanitation | cooking | food handling" />
+        </attvalues>
+      </edge>
+      <edge source="chef" target="server" id="91" weight="0.9511734265335092">
+        <attvalues>
+          <attvalue for="3" value="0.9511734265335092" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="food safety | food preparation | sanitation | hospitality | food handling" />
+        </attvalues>
+      </edge>
+      <edge source="chef" target="line cook" id="92" weight="0.9502297287220565">
+        <attvalues>
+          <attvalue for="3" value="0.9502297287220565" />
+          <attvalue for="4" value="2 | 9 | 6" />
+          <attvalue for="5" value="food preparation | food safety | sanitation | cooking | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="chef" target="warehouse associate" id="93" weight="0.9085265582877595">
+        <attvalues>
+          <attvalue for="3" value="0.9085265582877595" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="inventory management | food safety | lifting | bending | inventory control" />
+        </attvalues>
+      </edge>
+      <edge source="restaurant manager" target="server" id="94" weight="0.9391876980045635">
+        <attvalues>
+          <attvalue for="3" value="0.9391876980045635" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="food safety | food preparation | hospitality | sanitation | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="restaurant manager" target="general manager" id="95" weight="0.9377314479912539">
+        <attvalues>
+          <attvalue for="3" value="0.9377314479912539" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="training | inventory management | scheduling | team management | food safety" />
+        </attvalues>
+      </edge>
+      <edge source="restaurant manager" target="cook" id="96" weight="0.920669315896245">
+        <attvalues>
+          <attvalue for="3" value="0.920669315896245" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="food safety | food preparation | sanitation | hospitality | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="mechanical engineer" id="97" weight="0.9744532518172301">
+        <attvalues>
+          <attvalue for="3" value="0.9744532518172301" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="project management | autocad | revit | data analysis | electrical engineering" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="civil engineer" id="98" weight="0.96663234234437">
+        <attvalues>
+          <attvalue for="3" value="0.96663234234437" />
+          <attvalue for="4" value="1 | 6 | 3" />
+          <attvalue for="5" value="project management | autocad | revit | technical writing | presentation skills" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="design engineer" id="99" weight="0.9647654479079583">
+        <attvalues>
+          <attvalue for="3" value="0.9647654479079583" />
+          <attvalue for="4" value="1 | 6 | 8" />
+          <attvalue for="5" value="electrical engineering | project management | autocad | mechanical engineering | troubleshooting" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="quality engineer" id="100" weight="0.9627510643250556">
+        <attvalues>
+          <attvalue for="3" value="0.9627510643250556" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="project management | electrical engineering | data analysis | autocad | mechanical engineering" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="manufacturing engineer" id="101" weight="0.9514408197516914">
+        <attvalues>
+          <attvalue for="3" value="0.9514408197516914" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="project management | autocad | mechanical engineering | technical writing | troubleshooting" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="interior designer" id="102" weight="0.9375086229427738">
+        <attvalues>
+          <attvalue for="3" value="0.9375086229427738" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | autocad | revit | computer skills | management" />
+        </attvalues>
+      </edge>
+      <edge source="electrical engineer" target="controls engineer" id="103" weight="0.9342016513103009">
+        <attvalues>
+          <attvalue for="3" value="0.9342016513103009" />
+          <attvalue for="4" value="1 | 4 | 16" />
+          <attvalue for="5" value="electrical engineering | project management | autocad | data analysis | mechanical engineering" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="warehouse supervisor" id="104" weight="0.9748754363815055">
+        <attvalues>
+          <attvalue for="3" value="0.9748754363815055" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="training | supervision | decision making | scheduling | conflict resolution" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="hotel manager" id="105" weight="0.944309701690219">
+        <attvalues>
+          <attvalue for="3" value="0.944309701690219" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="training | conflict resolution | flexibility | scheduling | supervision" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="general manager" id="106" weight="0.9399814141858668">
+        <attvalues>
+          <attvalue for="3" value="0.9399814141858668" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="training | management | interpersonal skills | decision making | conflict resolution" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="site supervisor" id="107" weight="0.938151767322866">
+        <attvalues>
+          <attvalue for="3" value="0.938151767322866" />
+          <attvalue for="4" value="6 | 2 | 1" />
+          <attvalue for="5" value="interpersonal skills | training | scheduling | supervision | decision making" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="administrative coordinator" id="108" weight="0.9163682186772164">
+        <attvalues>
+          <attvalue for="3" value="0.9163682186772164" />
+          <attvalue for="4" value="6 | 2 | 15" />
+          <attvalue for="5" value="interpersonal skills | scheduling | decision making | analytical skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="office manager" id="109" weight="0.8983712845901486">
+        <attvalues>
+          <attvalue for="3" value="0.8983712845901486" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="interpersonal skills | training | flexibility | scheduling | decision making" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="security officer" id="110" weight="0.8617413943680473">
+        <attvalues>
+          <attvalue for="3" value="0.8617413943680473" />
+          <attvalue for="4" value="6 | 2 | 9" />
+          <attvalue for="5" value="computer skills | driver's license | flexibility | adaptability | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="security supervisor" target="logistics coordinator" id="111" weight="0.8589918416244181">
+        <attvalues>
+          <attvalue for="3" value="0.8589918416244181" />
+          <attvalue for="4" value="6 | 2 | 4" />
+          <attvalue for="5" value="interpersonal skills | data analysis | excel | organization | compliance" />
+        </attvalues>
+      </edge>
+      <edge source="warehouse supervisor" target="site supervisor" id="112" weight="0.9351890916225569">
+        <attvalues>
+          <attvalue for="3" value="0.9351890916225569" />
+          <attvalue for="4" value="2 | 6 | 1" />
+          <attvalue for="5" value="training | organizational skills | scheduling | project management | quality control" />
+        </attvalues>
+      </edge>
+      <edge source="warehouse supervisor" target="hotel manager" id="113" weight="0.9339442619461348">
+        <attvalues>
+          <attvalue for="3" value="0.9339442619461348" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="training | adaptability | scheduling | inventory management | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="warehouse supervisor" target="office manager" id="114" weight="0.8877739090739416">
+        <attvalues>
+          <attvalue for="3" value="0.8877739090739416" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="organizational skills | scheduling | adaptability | excel | training" />
+        </attvalues>
+      </edge>
+      <edge source="financial analyst" target="accountant" id="115" weight="0.9539660086146408">
+        <attvalues>
+          <attvalue for="3" value="0.9539660086146408" />
+          <attvalue for="4" value="4 | 6 | 14" />
+          <attvalue for="5" value="accounting | excel | financial analysis | analytical skills | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="financial analyst" target="business intelligence analyst" id="116" weight="0.8548370843347681">
+        <attvalues>
+          <attvalue for="3" value="0.8548370843347681" />
+          <attvalue for="4" value="4 | 6 | 14" />
+          <attvalue for="5" value="data analysis | excel | analytical skills | project management | data visualization" />
+        </attvalues>
+      </edge>
+      <edge source="mechanical engineer" target="manufacturing engineer" id="117" weight="0.9662150716603629">
+        <attvalues>
+          <attvalue for="3" value="0.9662150716603629" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="mechanical engineering | project management | autocad | analytical skills | manufacturing" />
+        </attvalues>
+      </edge>
+      <edge source="mechanical engineer" target="civil engineer" id="118" weight="0.9646664517152806">
+        <attvalues>
+          <attvalue for="3" value="0.9646664517152806" />
+          <attvalue for="4" value="1 | 6 | 10" />
+          <attvalue for="5" value="project management | autocad | design | written communication | revit" />
+        </attvalues>
+      </edge>
+      <edge source="mechanical engineer" target="design engineer" id="119" weight="0.961229514556793">
+        <attvalues>
+          <attvalue for="3" value="0.961229514556793" />
+          <attvalue for="4" value="1 | 6 | 10" />
+          <attvalue for="5" value="mechanical engineering | project management | manufacturing | autocad | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="mechanical engineer" target="civil engineering technician" id="120" weight="0.956357801452339">
+        <attvalues>
+          <attvalue for="3" value="0.956357801452339" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="project management | autocad | organizational skills | data analysis | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="mechanical engineer" target="controls engineer" id="121" weight="0.919920852332559">
+        <attvalues>
+          <attvalue for="3" value="0.919920852332559" />
+          <attvalue for="4" value="1 | 16 | 4" />
+          <attvalue for="5" value="project management | mechanical engineering | autocad | troubleshooting | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="construction superintendent" target="production manager" id="122" weight="0.9514387752365294">
+        <attvalues>
+          <attvalue for="3" value="0.9514387752365294" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="project management | quality control | safety | budgeting | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="construction superintendent" target="production supervisor" id="123" weight="0.9326914982580858">
+        <attvalues>
+          <attvalue for="3" value="0.9326914982580858" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="quality control | scheduling | safety | interpersonal skills | quality assurance" />
+        </attvalues>
+      </edge>
+      <edge source="construction superintendent" target="machinist" id="124" weight="0.9001745902899553">
+        <attvalues>
+          <attvalue for="3" value="0.9001745902899553" />
+          <attvalue for="4" value="1 | 2 | 16" />
+          <attvalue for="5" value="quality control | project management | safety | interpersonal skills | engineering" />
+        </attvalues>
+      </edge>
+      <edge source="quality engineer" target="environmental engineer" id="125" weight="0.9566264776985856">
+        <attvalues>
+          <attvalue for="3" value="0.9566264776985856" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | data analysis | engineering | quality assurance | risk management" />
+        </attvalues>
+      </edge>
+      <edge source="quality engineer" target="process engineer" id="126" weight="0.9516122616049184">
+        <attvalues>
+          <attvalue for="3" value="0.9516122616049184" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="project management | data analysis | manufacturing | process improvement | quality assurance" />
+        </attvalues>
+      </edge>
+      <edge source="quality engineer" target="production manager" id="127" weight="0.9457750635839064">
+        <attvalues>
+          <attvalue for="3" value="0.9457750635839064" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="project management | continuous improvement | quality assurance | quality control | manufacturing" />
+        </attvalues>
+      </edge>
+      <edge source="civil engineer" target="civil engineering technician" id="128" weight="0.9734364221830447">
+        <attvalues>
+          <attvalue for="3" value="0.9734364221830447" />
+          <attvalue for="4" value="1 | 6 | 3" />
+          <attvalue for="5" value="autocad | civil engineering | project management | interpersonal skills | business development" />
+        </attvalues>
+      </edge>
+      <edge source="civil engineer" target="interior designer" id="129" weight="0.9559820436703625">
+        <attvalues>
+          <attvalue for="3" value="0.9559820436703625" />
+          <attvalue for="4" value="1 | 10 | 6" />
+          <attvalue for="5" value="project management | autocad | excel | collaboration | design" />
+        </attvalues>
+      </edge>
+      <edge source="civil engineering technician" target="quality inspector" id="130" weight="0.9341038829276513">
+        <attvalues>
+          <attvalue for="3" value="0.9341038829276513" />
+          <attvalue for="4" value="1 | 6 | 3" />
+          <attvalue for="5" value="project management | civil engineering | data analysis | interpersonal skills | travel" />
+        </attvalues>
+      </edge>
+      <edge source="hotel manager" target="warehouse manager" id="131" weight="0.9728395857323557">
+        <attvalues>
+          <attvalue for="3" value="0.9728395857323557" />
+          <attvalue for="4" value="2 | 4 | 6" />
+          <attvalue for="5" value="budgeting | adaptability | inventory management | sales | scheduling" />
+        </attvalues>
+      </edge>
+      <edge source="hotel manager" target="general manager" id="132" weight="0.950333935252473">
+        <attvalues>
+          <attvalue for="3" value="0.950333935252473" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="training | scheduling | adaptability | conflict resolution | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="hotel manager" target="customer success manager" id="133" weight="0.9394361017668441">
+        <attvalues>
+          <attvalue for="3" value="0.9394361017668441" />
+          <attvalue for="4" value="2 | 6 | 3" />
+          <attvalue for="5" value="adaptability | flexibility | inventory management | multitasking | project management" />
+        </attvalues>
+      </edge>
+      <edge source="hotel manager" target="office manager" id="134" weight="0.886582923412108">
+        <attvalues>
+          <attvalue for="3" value="0.886582923412108" />
+          <attvalue for="4" value="2 | 4 | 9" />
+          <attvalue for="5" value="scheduling | adaptability | training | budgeting | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="warehouse manager" target="general manager" id="135" weight="0.9489637702676246">
+        <attvalues>
+          <attvalue for="3" value="0.9489637702676246" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="inventory management | team management | budgeting | adaptability | management" />
+        </attvalues>
+      </edge>
+      <edge source="warehouse manager" target="operations manager" id="136" weight="0.9391663458989791">
+        <attvalues>
+          <attvalue for="3" value="0.9391663458989791" />
+          <attvalue for="4" value="2 | 6 | 1" />
+          <attvalue for="5" value="inventory management | management | scheduling | training | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="nurse manager" target="physical therapist" id="137" weight="0.9723395614297214">
+        <attvalues>
+          <attvalue for="3" value="0.9723395614297214" />
+          <attvalue for="4" value="0 | 2 | 10" />
+          <attvalue for="5" value="patient care | cpr | documentation | patient education | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="nurse manager" target="dental hygienist" id="138" weight="0.9457876760129126">
+        <attvalues>
+          <attvalue for="3" value="0.9457876760129126" />
+          <attvalue for="4" value="0 | 2 | 10" />
+          <attvalue for="5" value="patient care | scheduling | cpr | interpersonal skills | patient education" />
+        </attvalues>
+      </edge>
+      <edge source="nurse manager" target="case manager" id="139" weight="0.9430684057395115">
+        <attvalues>
+          <attvalue for="3" value="0.9430684057395115" />
+          <attvalue for="4" value="0 | 6 | 10" />
+          <attvalue for="5" value="nursing | patient care | collaboration | cpr | rn license" />
+        </attvalues>
+      </edge>
+      <edge source="physical therapist" target="occupational therapist" id="140" weight="0.9659715395992682">
+        <attvalues>
+          <attvalue for="3" value="0.9659715395992682" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | documentation | interpersonal skills | continuing education | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="physical therapist" target="case manager" id="141" weight="0.9611081401475914">
+        <attvalues>
+          <attvalue for="3" value="0.9611081401475914" />
+          <attvalue for="4" value="0 | 6 | 10" />
+          <attvalue for="5" value="patient care | documentation | cpr | interpersonal skills | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="physical therapist" target="certified nursing assistant" id="142" weight="0.9383425936300557">
+        <attvalues>
+          <attvalue for="3" value="0.9383425936300557" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | cpr | documentation | interpersonal skills | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="physical therapist" target="fitness instructor" id="143" weight="0.9000892073472965">
+        <attvalues>
+          <attvalue for="3" value="0.9000892073472965" />
+          <attvalue for="4" value="0 | 2 | 6" />
+          <attvalue for="5" value="cpr | interpersonal skills | scheduling | supervision | evaluation" />
+        </attvalues>
+      </edge>
+      <edge source="physical therapist" target="medical assistant" id="144" weight="0.8634677591432854">
+        <attvalues>
+          <attvalue for="3" value="0.8634677591432854" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | cpr | interpersonal skills | critical thinking | scheduling" />
+        </attvalues>
+      </edge>
+      <edge source="physical therapist" target="medical technologist" id="145" weight="0.8321710039714149">
+        <attvalues>
+          <attvalue for="3" value="0.8321710039714149" />
+          <attvalue for="4" value="0 | 6 | 2" />
+          <attvalue for="5" value="patient care | cpr | interpersonal skills | bls | continuing education" />
+        </attvalues>
+      </edge>
+      <edge source="account executive" target="mortgage loan officer" id="146" weight="0.9531462827671424">
+        <attvalues>
+          <attvalue for="3" value="0.9531462827671424" />
+          <attvalue for="4" value="3 | 4 | 6" />
+          <attvalue for="5" value="sales | adaptability | business development | crm | lead generation" />
+        </attvalues>
+      </edge>
+      <edge source="account executive" target="insurance agent" id="147" weight="0.952599101294321">
+        <attvalues>
+          <attvalue for="3" value="0.952599101294321" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | networking | crm | marketing | adaptability" />
+        </attvalues>
+      </edge>
+      <edge source="auditor" target="biologist" id="148" weight="0.946648385544192">
+        <attvalues>
+          <attvalue for="3" value="0.946648385544192" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="data analysis | project management | business development | excel | initiative" />
+        </attvalues>
+      </edge>
+      <edge source="auditor" target="tax manager" id="149" weight="0.9303311112253865">
+        <attvalues>
+          <attvalue for="3" value="0.9303311112253865" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="accounting | cpa | project management | analytical skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="cook" target="line cook" id="150" weight="0.9519275625966309">
+        <attvalues>
+          <attvalue for="3" value="0.9519275625966309" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="food preparation | sanitation | food safety | food handling | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="respiratory therapist" target="occupational therapist" id="151" weight="0.9544125951584963">
+        <attvalues>
+          <attvalue for="3" value="0.9544125951584963" />
+          <attvalue for="4" value="0 | 12 | 6" />
+          <attvalue for="5" value="patient care | bls | interpersonal communication | nursing | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="manufacturing engineer" target="process engineer" id="152" weight="0.9383197142217317">
+        <attvalues>
+          <attvalue for="3" value="0.9383197142217317" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="mechanical engineering | project management | troubleshooting | interpersonal skills | quality" />
+        </attvalues>
+      </edge>
+      <edge source="manufacturing engineer" target="quality inspector" id="153" weight="0.9363595810247322">
+        <attvalues>
+          <attvalue for="3" value="0.9363595810247322" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="manufacturing | quality control | excel | troubleshooting | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="occupational therapist" target="case manager" id="154" weight="0.9560057929398564">
+        <attvalues>
+          <attvalue for="3" value="0.9560057929398564" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="documentation | patient care | nursing | interpersonal skills | assessment" />
+        </attvalues>
+      </edge>
+      <edge source="occupational therapist" target="certified nursing assistant" id="155" weight="0.9493691488957028">
+        <attvalues>
+          <attvalue for="3" value="0.9493691488957028" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | interpersonal skills | bls | nursing | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="occupational therapist" target="school counselor" id="156" weight="0.8653808750005193">
+        <attvalues>
+          <attvalue for="3" value="0.8653808750005193" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="documentation | interpersonal skills | safety | 401k | compassion" />
+        </attvalues>
+      </edge>
+      <edge source="production manager" target="production supervisor" id="157" weight="0.9651109414714052">
+        <attvalues>
+          <attvalue for="3" value="0.9651109414714052" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="quality control | continuous improvement | manufacturing | safety | decision making" />
+        </attvalues>
+      </edge>
+      <edge source="production manager" target="human resources manager" id="158" weight="0.943661320966268">
+        <attvalues>
+          <attvalue for="3" value="0.943661320966268" />
+          <attvalue for="4" value="1 | 2 | 4" />
+          <attvalue for="5" value="project management | collaboration | interpersonal skills | training and development | safety" />
+        </attvalues>
+      </edge>
+      <edge source="production manager" target="machinist" id="159" weight="0.8665450215121003">
+        <attvalues>
+          <attvalue for="3" value="0.8665450215121003" />
+          <attvalue for="4" value="1 | 2 | 16" />
+          <attvalue for="5" value="manufacturing | quality control | engineering | food safety | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="production supervisor" target="operations manager" id="160" weight="0.9529979355357134">
+        <attvalues>
+          <attvalue for="3" value="0.9529979355357134" />
+          <attvalue for="4" value="2 | 1 | 6" />
+          <attvalue for="5" value="training | scheduling | supervision | safety | inventory management" />
+        </attvalues>
+      </edge>
+      <edge source="production supervisor" target="maintenance manager" id="161" weight="0.9268827601018406">
+        <attvalues>
+          <attvalue for="3" value="0.9268827601018406" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="scheduling | training | decision making | organization | inventory management" />
+        </attvalues>
+      </edge>
+      <edge source="production supervisor" target="maintenance supervisor" id="162" weight="0.9213981439953957">
+        <attvalues>
+          <attvalue for="3" value="0.9213981439953957" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="training | supervision | quality control | interpersonal skills | safety" />
+        </attvalues>
+      </edge>
+      <edge source="production supervisor" target="human resources generalist" id="163" weight="0.8704723282810193">
+        <attvalues>
+          <attvalue for="3" value="0.8704723282810193" />
+          <attvalue for="4" value="2 | 1 | 15" />
+          <attvalue for="5" value="training | decision making | interpersonal skills | conflict resolution | performance management" />
+        </attvalues>
+      </edge>
+      <edge source="production supervisor" target="production worker" id="164" weight="0.8660256995380918">
+        <attvalues>
+          <attvalue for="3" value="0.8660256995380918" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="manufacturing | inventory management | organization | quality control | safety" />
+        </attvalues>
+      </edge>
+      <edge source="case manager" target="licensed therapist" id="165" weight="0.9032123577251158">
+        <attvalues>
+          <attvalue for="3" value="0.9032123577251158" />
+          <attvalue for="4" value="0 | 6 | 20" />
+          <attvalue for="5" value="social work | documentation | collaboration | case management | counseling" />
+        </attvalues>
+      </edge>
+      <edge source="case manager" target="school counselor" id="166" weight="0.8927994707636417">
+        <attvalues>
+          <attvalue for="3" value="0.8927994707636417" />
+          <attvalue for="4" value="0 | 6 | 20" />
+          <attvalue for="5" value="documentation | case management | driver's license | counseling | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="case manager" target="social worker" id="167" weight="0.6745844301410238">
+        <attvalues>
+          <attvalue for="3" value="0.6745844301410238" />
+          <attvalue for="4" value="0 | 20 | 10" />
+          <attvalue for="5" value="social work | case management | collaboration | documentation | counseling" />
+        </attvalues>
+      </edge>
+      <edge source="accountant" target="chemist" id="168" weight="0.9351501669371358">
+        <attvalues>
+          <attvalue for="3" value="0.9351501669371358" />
+          <attvalue for="4" value="4 | 6 | 1" />
+          <attvalue for="5" value="organizational skills | data analysis | analytical skills | excel | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="accountant" target="logistics coordinator" id="169" weight="0.8737145946946613">
+        <attvalues>
+          <attvalue for="3" value="0.8737145946946613" />
+          <attvalue for="4" value="6 | 4 | 2" />
+          <attvalue for="5" value="accounting | data analysis | excel | interpersonal skills | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="accountant" target="accounts receivable specialist" id="170" weight="0.85847762497737">
+        <attvalues>
+          <attvalue for="3" value="0.85847762497737" />
+          <attvalue for="4" value="4 | 6 | 14" />
+          <attvalue for="5" value="accounting | excel | organizational skills | analytical skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="design engineer" target="interior designer" id="171" weight="0.9549328937766565">
+        <attvalues>
+          <attvalue for="3" value="0.9549328937766565" />
+          <attvalue for="4" value="1 | 10 | 2" />
+          <attvalue for="5" value="project management | autocad | architecture | excel | manufacturing" />
+        </attvalues>
+      </edge>
+      <edge source="dental hygienist" target="physician" id="172" weight="0.9565895922019709">
+        <attvalues>
+          <attvalue for="3" value="0.9565895922019709" />
+          <attvalue for="4" value="0 | 10 | 2" />
+          <attvalue for="5" value="patient care | continuing education | interpersonal skills | patient education | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="qa engineer" target="business analyst" id="173" weight="0.9252133019595787">
+        <attvalues>
+          <attvalue for="3" value="0.9252133019595787" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="data analysis | analytical skills | excel | interpersonal skills | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="qa engineer" target="solutions architect" id="174" weight="0.9185972002249574">
+        <attvalues>
+          <attvalue for="3" value="0.9185972002249574" />
+          <attvalue for="4" value="1 | 8 | 2" />
+          <attvalue for="5" value="analytical skills | mentoring | data analysis | collaboration | linux" />
+        </attvalues>
+      </edge>
+      <edge source="general manager" target="retail supervisor" id="175" weight="0.9627391342043157">
+        <attvalues>
+          <attvalue for="3" value="0.9627391342043157" />
+          <attvalue for="4" value="2 | 11 | 6" />
+          <attvalue for="5" value="inventory management | training | sales | decision making | adaptability" />
+        </attvalues>
+      </edge>
+      <edge source="general manager" target="merchandising manager" id="176" weight="0.934487175490335">
+        <attvalues>
+          <attvalue for="3" value="0.934487175490335" />
+          <attvalue for="4" value="2 | 6 | 11" />
+          <attvalue for="5" value="training | inventory management | management | scheduling | sales" />
+        </attvalues>
+      </edge>
+      <edge source="general manager" target="front desk agent" id="177" weight="0.8825976896058039">
+        <attvalues>
+          <attvalue for="3" value="0.8825976896058039" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="sales | adaptability | decision making | multitasking | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="retail supervisor" target="store manager" id="178" weight="0.9626672788797102">
+        <attvalues>
+          <attvalue for="3" value="0.9626672788797102" />
+          <attvalue for="4" value="2 | 11 | 6" />
+          <attvalue for="5" value="inventory management | merchandising | training | sales | retail experience" />
+        </attvalues>
+      </edge>
+      <edge source="retail supervisor" target="warehouse associate" id="179" weight="0.9511947290919104">
+        <attvalues>
+          <attvalue for="3" value="0.9511947290919104" />
+          <attvalue for="4" value="2 | 11 | 6" />
+          <attvalue for="5" value="inventory management | organizational skills | decision making | merchandising | ability to work in a fastpaced environment" />
+        </attvalues>
+      </edge>
+      <edge source="store manager" target="assistant store manager" id="180" weight="0.9467564019689727">
+        <attvalues>
+          <attvalue for="3" value="0.9467564019689727" />
+          <attvalue for="4" value="2 | 11 | 6" />
+          <attvalue for="5" value="merchandising | sales | retail experience | inventory management | retail management" />
+        </attvalues>
+      </edge>
+      <edge source="store manager" target="assistant operations manager" id="181" weight="0.9405126032112673">
+        <attvalues>
+          <attvalue for="3" value="0.9405126032112673" />
+          <attvalue for="4" value="11 | 2 | 6" />
+          <attvalue for="5" value="inventory management | merchandising | sales | interpersonal skills | retail experience" />
+        </attvalues>
+      </edge>
+      <edge source="store manager" target="warehouse associate" id="182" weight="0.9054086578037455">
+        <attvalues>
+          <attvalue for="3" value="0.9054086578037455" />
+          <attvalue for="4" value="2 | 11 | 6" />
+          <attvalue for="5" value="inventory management | organizational skills | ability to work in a fastpaced environment | inventory control | lifting" />
+        </attvalues>
+      </edge>
+      <edge source="store manager" target="electrician" id="183" weight="0.824793309746825">
+        <attvalues>
+          <attvalue for="3" value="0.824793309746825" />
+          <attvalue for="4" value="11 | 2 | 7" />
+          <attvalue for="5" value="cash handling | lifting | fastpaced environment | organization | retail" />
+        </attvalues>
+      </edge>
+      <edge source="store manager" target="retail sales associate" id="184" weight="0.8115108981977782">
+        <attvalues>
+          <attvalue for="3" value="0.8115108981977782" />
+          <attvalue for="4" value="11 | 7 | 2" />
+          <attvalue for="5" value="merchandising | cash handling | inventory management | store management | retail experience" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance manager" target="maintenance supervisor" id="185" weight="0.9621409427180864">
+        <attvalues>
+          <attvalue for="3" value="0.9621409427180864" />
+          <attvalue for="4" value="2 | 1 | 6" />
+          <attvalue for="5" value="plumbing | hvac | supervisory experience | maintenance | training" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance manager" target="operations manager" id="186" weight="0.9281655447777377">
+        <attvalues>
+          <attvalue for="3" value="0.9281655447777377" />
+          <attvalue for="4" value="2 | 1 | 6" />
+          <attvalue for="5" value="project management | scheduling | training | inventory management | supervision" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance manager" target="hvac technician" id="187" weight="0.7758606132598664">
+        <attvalues>
+          <attvalue for="3" value="0.7758606132598664" />
+          <attvalue for="4" value="2 | 23 | 16" />
+          <attvalue for="5" value="hvac | decision making | plumbing | maintenance | training" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance supervisor" target="operations manager" id="188" weight="0.9048746967212271">
+        <attvalues>
+          <attvalue for="3" value="0.9048746967212271" />
+          <attvalue for="4" value="2 | 1 | 6" />
+          <attvalue for="5" value="training | supervision | interpersonal skills | organizational skills | supervisory experience" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance supervisor" target="production worker" id="189" weight="0.8901889623706616">
+        <attvalues>
+          <attvalue for="3" value="0.8901889623706616" />
+          <attvalue for="4" value="1 | 6 | 2" />
+          <attvalue for="5" value="maintenance | multitasking | quality control | safety | troubleshooting" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance supervisor" target="machinist" id="190" weight="0.8619524547730116">
+        <attvalues>
+          <attvalue for="3" value="0.8619524547730116" />
+          <attvalue for="4" value="1 | 2 | 16" />
+          <attvalue for="5" value="quality control | interpersonal skills | troubleshooting | safety | project management" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance supervisor" target="hvac technician" id="191" weight="0.8019223437314679">
+        <attvalues>
+          <attvalue for="3" value="0.8019223437314679" />
+          <attvalue for="4" value="2 | 16 | 23" />
+          <attvalue for="5" value="maintenance | training | plumbing | hvac | troubleshooting" />
+        </attvalues>
+      </edge>
+      <edge source="environmental engineer" target="process engineer" id="192" weight="0.9442812752792499">
+        <attvalues>
+          <attvalue for="3" value="0.9442812752792499" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | analytical skills | collaboration | data analysis | quality assurance" />
+        </attvalues>
+      </edge>
+      <edge source="physician" target="physician assistant" id="193" weight="0.9547657350042466">
+        <attvalues>
+          <attvalue for="3" value="0.9547657350042466" />
+          <attvalue for="4" value="0 | 10 | 6" />
+          <attvalue for="5" value="patient care | interpersonal skills | patient education | pto | research" />
+        </attvalues>
+      </edge>
+      <edge source="real estate agent" target="mortgage loan officer" id="194" weight="0.9475872112484016">
+        <attvalues>
+          <attvalue for="3" value="0.9475872112484016" />
+          <attvalue for="4" value="3 | 2 | 6" />
+          <attvalue for="5" value="lead generation | sales | coaching | financial analysis | networking" />
+        </attvalues>
+      </edge>
+      <edge source="real estate agent" target="tax accountant" id="195" weight="0.8266940379132839">
+        <attvalues>
+          <attvalue for="3" value="0.8266940379132839" />
+          <attvalue for="4" value="3 | 2 | 10" />
+          <attvalue for="5" value="sales | marketing | coaching | analytical skills | excel" />
+        </attvalues>
+      </edge>
+      <edge source="biologist" target="compliance manager" id="196" weight="0.9566776613393221">
+        <attvalues>
+          <attvalue for="3" value="0.9566776613393221" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="data analysis | project management | multitasking | quality assurance | ability to meet deadlines" />
+        </attvalues>
+      </edge>
+      <edge source="biologist" target="tax manager" id="197" weight="0.9381124817837462">
+        <attvalues>
+          <attvalue for="3" value="0.9381124817837462" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="project management | research | data analysis | technical writing | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="biologist" target="clinical research coordinator" id="198" weight="0.8681642694865161">
+        <attvalues>
+          <attvalue for="3" value="0.8681642694865161" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="data analysis | multitasking | quality assurance | research | project management" />
+        </attvalues>
+      </edge>
+      <edge source="compliance manager" target="chemist" id="199" weight="0.9514396599551654">
+        <attvalues>
+          <attvalue for="3" value="0.9514396599551654" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="data analysis | analytical skills | collaboration | interpersonal skills | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="compliance manager" target="business analyst" id="200" weight="0.9507673670997732">
+        <attvalues>
+          <attvalue for="3" value="0.9507673670997732" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="analytical skills | data analysis | project management | collaboration | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="compliance manager" target="research scientist" id="201" weight="0.8891154775574055">
+        <attvalues>
+          <attvalue for="3" value="0.8891154775574055" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="analytical skills | collaboration | data analysis | project management | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="assistant store manager" target="merchandising manager" id="202" weight="0.9550612030917036">
+        <attvalues>
+          <attvalue for="3" value="0.9550612030917036" />
+          <attvalue for="4" value="2 | 11 | 3" />
+          <attvalue for="5" value="merchandising | sales | inventory management | training | adaptability" />
+        </attvalues>
+      </edge>
+      <edge source="assistant store manager" target="assistant operations manager" id="203" weight="0.9457903953095912">
+        <attvalues>
+          <attvalue for="3" value="0.9457903953095912" />
+          <attvalue for="4" value="11 | 2 | 6" />
+          <attvalue for="5" value="merchandising | sales | retail experience | inventory management | training" />
+        </attvalues>
+      </edge>
+      <edge source="assistant store manager" target="inside sales representative" id="204" weight="0.9386661169686153">
+        <attvalues>
+          <attvalue for="3" value="0.9386661169686153" />
+          <attvalue for="4" value="11 | 2 | 3" />
+          <attvalue for="5" value="sales | merchandising | inventory management | retail experience | computer skills" />
+        </attvalues>
+      </edge>
+      <edge source="assistant store manager" target="customer service representative" id="205" weight="0.9362589968226583">
+        <attvalues>
+          <attvalue for="3" value="0.9362589968226583" />
+          <attvalue for="4" value="6 | 11 | 2" />
+          <attvalue for="5" value="retail experience | sales | inventory management | merchandising | retail" />
+        </attvalues>
+      </edge>
+      <edge source="merchandising manager" target="customer service representative" id="206" weight="0.9348346732560995">
+        <attvalues>
+          <attvalue for="3" value="0.9348346732560995" />
+          <attvalue for="4" value="6 | 11 | 2" />
+          <attvalue for="5" value="sales | decision making | inventory management | merchandising | retail" />
+        </attvalues>
+      </edge>
+      <edge source="merchandising manager" target="inside sales representative" id="207" weight="0.8964159462546477">
+        <attvalues>
+          <attvalue for="3" value="0.8964159462546477" />
+          <attvalue for="4" value="11 | 3 | 2" />
+          <attvalue for="5" value="inventory management | sales | product knowledge | merchandising | standing" />
+        </attvalues>
+      </edge>
+      <edge source="mortgage loan officer" target="tax accountant" id="208" weight="0.8313543168801293">
+        <attvalues>
+          <attvalue for="3" value="0.8313543168801293" />
+          <attvalue for="4" value="3 | 4 | 2" />
+          <attvalue for="5" value="sales | tax preparation | accounting | coaching | cpa" />
+        </attvalues>
+      </edge>
+      <edge source="procurement manager" target="supply chain manager" id="209" weight="0.9534672183632648">
+        <attvalues>
+          <attvalue for="3" value="0.9534672183632648" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | data analysis | analytical skills | excel | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="procurement manager" target="chemist" id="210" weight="0.9404716268677619">
+        <attvalues>
+          <attvalue for="3" value="0.9404716268677619" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="data analysis | analytical skills | excel | written communication | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="procurement manager" target="buyer" id="211" weight="0.9211625710347885">
+        <attvalues>
+          <attvalue for="3" value="0.9211625710347885" />
+          <attvalue for="4" value="1 | 3 | 6" />
+          <attvalue for="5" value="negotiation | excel | analytical skills | contract management | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="supply chain manager" target="logistics manager" id="212" weight="0.9528120960884008">
+        <attvalues>
+          <attvalue for="3" value="0.9528120960884008" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="analytical skills | data analysis | excel | project management | inventory management" />
+        </attvalues>
+      </edge>
+      <edge source="supply chain manager" target="buyer" id="213" weight="0.941789262672706">
+        <attvalues>
+          <attvalue for="3" value="0.941789262672706" />
+          <attvalue for="4" value="1 | 2 | 6" />
+          <attvalue for="5" value="excel | inventory management | analytical skills | organizational skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="supply chain manager" target="healthcare administrator" id="214" weight="0.8839638066575503">
+        <attvalues>
+          <attvalue for="3" value="0.8839638066575503" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="analytical skills | excel | strategic planning | scheduling | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="operations manager" target="logistics manager" id="215" weight="0.9394338782636295">
+        <attvalues>
+          <attvalue for="3" value="0.9394338782636295" />
+          <attvalue for="4" value="2 | 1 | 6" />
+          <attvalue for="5" value="project management | analytical skills | supervision | inventory management | coaching" />
+        </attvalues>
+      </edge>
+      <edge source="operations manager" target="site supervisor" id="216" weight="0.9355551454325869">
+        <attvalues>
+          <attvalue for="3" value="0.9355551454325869" />
+          <attvalue for="4" value="2 | 6 | 1" />
+          <attvalue for="5" value="project management | training | scheduling | supervision | decision making" />
+        </attvalues>
+      </edge>
+      <edge source="operations manager" target="human resources manager" id="217" weight="0.9328363414261063">
+        <attvalues>
+          <attvalue for="3" value="0.9328363414261063" />
+          <attvalue for="4" value="2 | 1 | 6" />
+          <attvalue for="5" value="project management | training | management | safety | coaching" />
+        </attvalues>
+      </edge>
+      <edge source="operations manager" target="property manager" id="218" weight="0.8962787933194932">
+        <attvalues>
+          <attvalue for="3" value="0.8962787933194932" />
+          <attvalue for="4" value="2 | 6 | 1" />
+          <attvalue for="5" value="supervision | interpersonal skills | sales | coaching | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="logistics manager" target="human resources manager" id="219" weight="0.9343493926153696">
+        <attvalues>
+          <attvalue for="3" value="0.9343493926153696" />
+          <attvalue for="4" value="2 | 1 | 4" />
+          <attvalue for="5" value="coaching | data analysis | excel | project management | continuous improvement" />
+        </attvalues>
+      </edge>
+      <edge source="logistics manager" target="buyer" id="220" weight="0.9316230195364142">
+        <attvalues>
+          <attvalue for="3" value="0.9316230195364142" />
+          <attvalue for="4" value="1 | 2 | 3" />
+          <attvalue for="5" value="negotiation | excel | analytical skills | inventory management | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="logistics manager" target="property manager" id="221" weight="0.8963355505882312">
+        <attvalues>
+          <attvalue for="3" value="0.8963355505882312" />
+          <attvalue for="4" value="2 | 6 | 3" />
+          <attvalue for="5" value="excel | supervision | coaching | data analysis | project management" />
+        </attvalues>
+      </edge>
+      <edge source="insurance agent" target="recruiter" id="222" weight="0.9223855913043011">
+        <attvalues>
+          <attvalue for="3" value="0.9223855913043011" />
+          <attvalue for="4" value="3 | 6 | 9" />
+          <attvalue for="5" value="sales | adaptability | motivation | relationship building | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="line cook" target="host" id="223" weight="0.9397941146544742">
+        <attvalues>
+          <attvalue for="3" value="0.9397941146544742" />
+          <attvalue for="4" value="2 | 6 | 9" />
+          <attvalue for="5" value="multitasking | flexibility | food safety | sanitation | food handling" />
+        </attvalues>
+      </edge>
+      <edge source="line cook" target="server" id="224" weight="0.9276782484214302">
+        <attvalues>
+          <attvalue for="3" value="0.9276782484214302" />
+          <attvalue for="4" value="2 | 9 | 6" />
+          <attvalue for="5" value="food safety | food preparation | food handling | sanitation | cleaning" />
+        </attvalues>
+      </edge>
+      <edge source="embedded software engineer" target="software engineer" id="225" weight="0.95152996638561">
+        <attvalues>
+          <attvalue for="3" value="0.95152996638561" />
+          <attvalue for="4" value="8 | 1 | 10" />
+          <attvalue for="5" value="linux | python | c++ | aws | devops" />
+        </attvalues>
+      </edge>
+      <edge source="embedded software engineer" target="data engineer" id="226" weight="0.8502866638637189">
+        <attvalues>
+          <attvalue for="3" value="0.8502866638637189" />
+          <attvalue for="4" value="8 | 1 | 10" />
+          <attvalue for="5" value="python | aws | troubleshooting | devops | linux" />
+        </attvalues>
+      </edge>
+      <edge source="embedded software engineer" target="full stack developer" id="227" weight="0.843851243851426">
+        <attvalues>
+          <attvalue for="3" value="0.843851243851426" />
+          <attvalue for="4" value="8 | 1 | 16" />
+          <attvalue for="5" value="python | linux | aws | troubleshooting | devops" />
+        </attvalues>
+      </edge>
+      <edge source="software engineer" target="full stack developer" id="228" weight="0.9339442619461349">
+        <attvalues>
+          <attvalue for="3" value="0.9339442619461349" />
+          <attvalue for="4" value="8 | 1 | 18" />
+          <attvalue for="5" value="java | sql | javascript | aws | python" />
+        </attvalues>
+      </edge>
+      <edge source="software engineer" target="data engineer" id="229" weight="0.902626167086907">
+        <attvalues>
+          <attvalue for="3" value="0.902626167086907" />
+          <attvalue for="4" value="8 | 1 | 10" />
+          <attvalue for="5" value="java | sql | aws | python | project management" />
+        </attvalues>
+      </edge>
+      <edge source="recruiter" target="sales manager" id="230" weight="0.9337800628093295">
+        <attvalues>
+          <attvalue for="3" value="0.9337800628093295" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="sales | negotiation | business development | relationship building | account management" />
+        </attvalues>
+      </edge>
+      <edge source="recruiter" target="banker" id="231" weight="0.8794387998997282">
+        <attvalues>
+          <attvalue for="3" value="0.8794387998997282" />
+          <attvalue for="4" value="3 | 1 | 6" />
+          <attvalue for="5" value="sales | relationship building | adaptability | collaboration | coaching" />
+        </attvalues>
+      </edge>
+      <edge source="recruiter" target="tax accountant" id="232" weight="0.8515972915064963">
+        <attvalues>
+          <attvalue for="3" value="0.8515972915064963" />
+          <attvalue for="4" value="3 | 7 | 10" />
+          <attvalue for="5" value="sales | collaboration | fastpaced environment | coaching | excel" />
+        </attvalues>
+      </edge>
+      <edge source="chemist" target="healthcare administrator" id="233" weight="0.8758487326046206">
+        <attvalues>
+          <attvalue for="3" value="0.8758487326046206" />
+          <attvalue for="4" value="6 | 4 | 1" />
+          <attvalue for="5" value="analytical skills | excel | adaptability | flexibility | outlook" />
+        </attvalues>
+      </edge>
+      <edge source="chemist" target="administrative assistant" id="234" weight="0.8698210844017373">
+        <attvalues>
+          <attvalue for="3" value="0.8698210844017373" />
+          <attvalue for="4" value="6 | 1 | 4" />
+          <attvalue for="5" value="organizational skills | excel | interpersonal skills | analytical skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="chemist" target="logistics coordinator" id="235" weight="0.8599573128142549">
+        <attvalues>
+          <attvalue for="3" value="0.8599573128142549" />
+          <attvalue for="4" value="6 | 4 | 2" />
+          <attvalue for="5" value="data analysis | excel | interpersonal skills | organizational skills | written communication" />
+        </attvalues>
+      </edge>
+      <edge source="chemist" target="clinical research coordinator" id="236" weight="0.8354563412243804">
+        <attvalues>
+          <attvalue for="3" value="0.8354563412243804" />
+          <attvalue for="4" value="4 | 6 | 1" />
+          <attvalue for="5" value="data analysis | organizational skills | analytical skills | interpersonal skills | travel" />
+        </attvalues>
+      </edge>
+      <edge source="warehouse associate" target="host" id="237" weight="0.8829779870105089">
+        <attvalues>
+          <attvalue for="3" value="0.8829779870105089" />
+          <attvalue for="4" value="2 | 6 | 7" />
+          <attvalue for="5" value="food safety | ability to work in a fastpaced environment | lifting | organizational skills | bending" />
+        </attvalues>
+      </edge>
+      <edge source="server" target="host" id="238" weight="0.8765682546416568">
+        <attvalues>
+          <attvalue for="3" value="0.8765682546416568" />
+          <attvalue for="4" value="2 | 7 | 6" />
+          <attvalue for="5" value="hospitality | food safety | sanitation | food handling | ability to work in a fastpaced environment" />
+        </attvalues>
+      </edge>
+      <edge source="sales consultant" target="sales representative" id="239" weight="0.9509138947545823">
+        <attvalues>
+          <attvalue for="3" value="0.9509138947545823" />
+          <attvalue for="4" value="3 | 11 | 6" />
+          <attvalue for="5" value="sales | negotiation | product knowledge | driver's license | merchandising" />
+        </attvalues>
+      </edge>
+      <edge source="sales consultant" target="sales manager" id="240" weight="0.9363976969039831">
+        <attvalues>
+          <attvalue for="3" value="0.9363976969039831" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="sales | negotiation | adaptability | crm | product knowledge" />
+        </attvalues>
+      </edge>
+      <edge source="sales representative" target="sales manager" id="241" weight="0.913462486058012">
+        <attvalues>
+          <attvalue for="3" value="0.913462486058012" />
+          <attvalue for="4" value="3 | 2 | 6" />
+          <attvalue for="5" value="sales | negotiation | business development | presentation skills | relationship building" />
+        </attvalues>
+      </edge>
+      <edge source="sales representative" target="inside sales representative" id="242" weight="0.8878345689612329">
+        <attvalues>
+          <attvalue for="3" value="0.8878345689612329" />
+          <attvalue for="4" value="3 | 11 | 2" />
+          <attvalue for="5" value="sales | retail experience | merchandising | product knowledge | inventory management" />
+        </attvalues>
+      </edge>
+      <edge source="business analyst" target="data analyst" id="243" weight="0.9055276930075209">
+        <attvalues>
+          <attvalue for="3" value="0.9055276930075209" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | data analysis | sql | collaboration | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="business analyst" target="healthcare administrator" id="244" weight="0.8989542170318378">
+        <attvalues>
+          <attvalue for="3" value="0.8989542170318378" />
+          <attvalue for="4" value="1 | 6 | 4" />
+          <attvalue for="5" value="analytical skills | excel | outlook | data analysis | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="business analyst" target="research scientist" id="245" weight="0.8953800992734153">
+        <attvalues>
+          <attvalue for="3" value="0.8953800992734153" />
+          <attvalue for="4" value="4 | 1 | 6" />
+          <attvalue for="5" value="data analysis | analytical skills | collaboration | troubleshooting | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="business analyst" target="business intelligence analyst" id="246" weight="0.8615481083698318">
+        <attvalues>
+          <attvalue for="3" value="0.8615481083698318" />
+          <attvalue for="4" value="1 | 4 | 6" />
+          <attvalue for="5" value="project management | data analysis | analytical skills | sql | excel" />
+        </attvalues>
+      </edge>
+      <edge source="business analyst" target="network engineer" id="247" weight="0.8309416911927421">
+        <attvalues>
+          <attvalue for="3" value="0.8309416911927421" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="troubleshooting | interpersonal skills | project management | analytical skills | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="business analyst" target="systems administrator" id="248" weight="0.8117090271010347">
+        <attvalues>
+          <attvalue for="3" value="0.8117090271010347" />
+          <attvalue for="4" value="1 | 16 | 8" />
+          <attvalue for="5" value="troubleshooting | change management | project management | presentation skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="certified nursing assistant" target="medical assistant" id="249" weight="0.9492272183743946">
+        <attvalues>
+          <attvalue for="3" value="0.9492272183743946" />
+          <attvalue for="4" value="0 | 6 | 12" />
+          <attvalue for="5" value="patient care | interpersonal skills | cpr | organizational skills | bls" />
+        </attvalues>
+      </edge>
+      <edge source="medical assistant" target="receptionist" id="250" weight="0.8614405009708757">
+        <attvalues>
+          <attvalue for="3" value="0.8614405009708757" />
+          <attvalue for="4" value="6 | 12 | 0" />
+          <attvalue for="5" value="scheduling | data entry | patient care | organizational skills | medical terminology" />
+        </attvalues>
+      </edge>
+      <edge source="assistant operations manager" target="customer service representative" id="251" weight="0.9314057781652814">
+        <attvalues>
+          <attvalue for="3" value="0.9314057781652814" />
+          <attvalue for="4" value="6 | 11 | 2" />
+          <attvalue for="5" value="retail experience | sales | cash handling | inventory management | merchandising" />
+        </attvalues>
+      </edge>
+      <edge source="human resources manager" target="human resources generalist" id="252" weight="0.9047765759995906">
+        <attvalues>
+          <attvalue for="3" value="0.9047765759995906" />
+          <attvalue for="4" value="2 | 15 | 1" />
+          <attvalue for="5" value="performance management | training | project management | compliance | conflict resolution" />
+        </attvalues>
+      </edge>
+      <edge source="human resources manager" target="human resources business partner" id="253" weight="0.8813033376727096">
+        <attvalues>
+          <attvalue for="3" value="0.8813033376727096" />
+          <attvalue for="4" value="15 | 1 | 2" />
+          <attvalue for="5" value="project management | performance management | data analysis | collaboration | coaching" />
+        </attvalues>
+      </edge>
+      <edge source="human resources manager" target="medical director" id="254" weight="0.8425578014075258">
+        <attvalues>
+          <attvalue for="3" value="0.8425578014075258" />
+          <attvalue for="4" value="2 | 1 | 10" />
+          <attvalue for="5" value="collaboration | data analysis | management | conflict resolution | development" />
+        </attvalues>
+      </edge>
+      <edge source="quality inspector" target="production worker" id="255" weight="0.862800895882022">
+        <attvalues>
+          <attvalue for="3" value="0.862800895882022" />
+          <attvalue for="4" value="1 | 6 | 16" />
+          <attvalue for="5" value="manufacturing | quality control | troubleshooting | organization | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="quality inspector" target="claims adjuster" id="256" weight="0.8455844666187251">
+        <attvalues>
+          <attvalue for="3" value="0.8455844666187251" />
+          <attvalue for="4" value="6 | 1 | 3" />
+          <attvalue for="5" value="analytical skills | microsoft word | documentation | driver's license | excel" />
+        </attvalues>
+      </edge>
+      <edge source="quality inspector" target="medical technologist" id="257" weight="0.8325963614977888">
+        <attvalues>
+          <attvalue for="3" value="0.8325963614977888" />
+          <attvalue for="4" value="1 | 6 | 0" />
+          <attvalue for="5" value="quality control | quality assurance | troubleshooting | computer skills | organization" />
+        </attvalues>
+      </edge>
+      <edge source="host" target="housekeeper" id="258" weight="0.8524739357931692">
+        <attvalues>
+          <attvalue for="3" value="0.8524739357931692" />
+          <attvalue for="4" value="7 | 2 | 6" />
+          <attvalue for="5" value="multitasking | physical stamina | cleaning | sanitation | lifting" />
+        </attvalues>
+      </edge>
+      <edge source="host" target="hair stylist" id="259" weight="0.690489896046118">
+        <attvalues>
+          <attvalue for="3" value="0.690489896046118" />
+          <attvalue for="4" value="9 | 6 | 2" />
+          <attvalue for="5" value="flexibility | organization | organizational skills | ability to work in a fastpaced environment | professionalism" />
+        </attvalues>
+      </edge>
+      <edge source="customer success manager" target="financial advisor" id="260" weight="0.9350022607919948">
+        <attvalues>
+          <attvalue for="3" value="0.9350022607919948" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="interpersonal skills | multitasking | presentation skills | collaboration | product knowledge" />
+        </attvalues>
+      </edge>
+      <edge source="customer success manager" target="sales manager" id="261" weight="0.914822649056637">
+        <attvalues>
+          <attvalue for="3" value="0.914822649056637" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="data analysis | adaptability | flexibility | multitasking | presentation skills" />
+        </attvalues>
+      </edge>
+      <edge source="customer success manager" target="human resources business partner" id="262" weight="0.9021672908844337">
+        <attvalues>
+          <attvalue for="3" value="0.9021672908844337" />
+          <attvalue for="4" value="15 | 1 | 6" />
+          <attvalue for="5" value="project management | adaptability | data analysis | collaboration | performance management" />
+        </attvalues>
+      </edge>
+      <edge source="customer success manager" target="legal counsel" id="263" weight="0.8355931226465452">
+        <attvalues>
+          <attvalue for="3" value="0.8355931226465452" />
+          <attvalue for="4" value="3 | 6 | 1" />
+          <attvalue for="5" value="collaboration | adaptability | interpersonal skills | analytical skills | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="sales manager" target="financial advisor" id="264" weight="0.9277683401716256">
+        <attvalues>
+          <attvalue for="3" value="0.9277683401716256" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="sales | business development | presentation skills | marketing | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="sales manager" target="banker" id="265" weight="0.8551722203838343">
+        <attvalues>
+          <attvalue for="3" value="0.8551722203838343" />
+          <attvalue for="4" value="3 | 6 | 2" />
+          <attvalue for="5" value="sales | relationship building | adaptability | coaching | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="data analyst" target="research associate" id="266" weight="0.9388231176666471">
+        <attvalues>
+          <attvalue for="3" value="0.9388231176666471" />
+          <attvalue for="4" value="4 | 1 | 10" />
+          <attvalue for="5" value="data analysis | r | collaboration | project management | python" />
+        </attvalues>
+      </edge>
+      <edge source="data analyst" target="business intelligence analyst" id="267" weight="0.937834847591542">
+        <attvalues>
+          <attvalue for="3" value="0.937834847591542" />
+          <attvalue for="4" value="4 | 1 | 8" />
+          <attvalue for="5" value="data analysis | data visualization | sql | project management | excel" />
+        </attvalues>
+      </edge>
+      <edge source="research associate" target="research scientist" id="268" weight="0.9349081667116566">
+        <attvalues>
+          <attvalue for="3" value="0.9349081667116566" />
+          <attvalue for="4" value="4 | 1 | 10" />
+          <attvalue for="5" value="data analysis | collaboration | troubleshooting | statistics | project management" />
+        </attvalues>
+      </edge>
+      <edge source="research associate" target="tax manager" id="269" weight="0.9204166787959047">
+        <attvalues>
+          <attvalue for="3" value="0.9204166787959047" />
+          <attvalue for="4" value="4 | 1 | 10" />
+          <attvalue for="5" value="research | project management | data analysis | analytical skills | budgeting" />
+        </attvalues>
+      </edge>
+      <edge source="site supervisor" target="pharmacist" id="270" weight="0.9108898592869626">
+        <attvalues>
+          <attvalue for="3" value="0.9108898592869626" />
+          <attvalue for="4" value="2 | 6 | 0" />
+          <attvalue for="5" value="interpersonal skills | supervision | training | inventory management | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="site supervisor" target="receptionist" id="271" weight="0.8788638108839263">
+        <attvalues>
+          <attvalue for="3" value="0.8788638108839263" />
+          <attvalue for="4" value="6 | 2 | 0" />
+          <attvalue for="5" value="organizational skills | scheduling | data entry | multitasking | inventory management" />
+        </attvalues>
+      </edge>
+      <edge source="tax manager" target="clinical research coordinator" id="272" weight="0.8356818871164201">
+        <attvalues>
+          <attvalue for="3" value="0.8356818871164201" />
+          <attvalue for="4" value="4 | 6 | 1" />
+          <attvalue for="5" value="analytical skills | research | data analysis | interpersonal skills | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="customer service representative" target="front desk agent" id="273" weight="0.9357120243502021">
+        <attvalues>
+          <attvalue for="3" value="0.9357120243502021" />
+          <attvalue for="4" value="6 | 9 | 2" />
+          <attvalue for="5" value="sales | multitasking | decision making | cash handling | merchandising" />
+        </attvalues>
+      </edge>
+      <edge source="customer service representative" target="truck driver" id="274" weight="0.8709325844391337">
+        <attvalues>
+          <attvalue for="3" value="0.8709325844391337" />
+          <attvalue for="4" value="6 | 9 | 3" />
+          <attvalue for="5" value="lifting | cleaning | interpersonal skills | organizational skills | physical strength" />
+        </attvalues>
+      </edge>
+      <edge source="customer service representative" target="bartender" id="275" weight="0.8471302438948372">
+        <attvalues>
+          <attvalue for="3" value="0.8471302438948372" />
+          <attvalue for="4" value="9 | 6 | 7" />
+          <attvalue for="5" value="sales | multitasking | decision making | cash handling | merchandising" />
+        </attvalues>
+      </edge>
+      <edge source="front desk agent" target="bartender" id="276" weight="0.9246677167950396">
+        <attvalues>
+          <attvalue for="3" value="0.9246677167950396" />
+          <attvalue for="4" value="9 | 7 | 15" />
+          <attvalue for="5" value="adaptability | decision making | cash handling | multitasking | sales" />
+        </attvalues>
+      </edge>
+      <edge source="front desk agent" target="truck driver" id="277" weight="0.8415690937597382">
+        <attvalues>
+          <attvalue for="3" value="0.8415690937597382" />
+          <attvalue for="4" value="6 | 9 | 7" />
+          <attvalue for="5" value="adaptability | lifting | flexibility | interpersonal skills | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="licensed therapist" target="school counselor" id="278" weight="0.9356097583301748">
+        <attvalues>
+          <attvalue for="3" value="0.9356097583301748" />
+          <attvalue for="4" value="0 | 20 | 6" />
+          <attvalue for="5" value="counseling | documentation | case management | empathy | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="licensed therapist" target="social worker" id="279" weight="0.881171947920314">
+        <attvalues>
+          <attvalue for="3" value="0.881171947920314" />
+          <attvalue for="4" value="20 | 0 | 10" />
+          <attvalue for="5" value="social work | psychology | collaboration | case management | counseling" />
+        </attvalues>
+      </edge>
+      <edge source="school counselor" target="social worker" id="280" weight="0.7927796743435361">
+        <attvalues>
+          <attvalue for="3" value="0.7927796743435361" />
+          <attvalue for="4" value="20 | 0 | 6" />
+          <attvalue for="5" value="case management | counseling | documentation | collaboration | psychology" />
+        </attvalues>
+      </edge>
+      <edge source="financial advisor" target="property manager" id="281" weight="0.9008558613756962">
+        <attvalues>
+          <attvalue for="3" value="0.9008558613756962" />
+          <attvalue for="4" value="6 | 3 | 2" />
+          <attvalue for="5" value="sales | interpersonal skills | marketing | multitasking | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="financial advisor" target="leasing consultant" id="282" weight="0.890846347261332">
+        <attvalues>
+          <attvalue for="3" value="0.890846347261332" />
+          <attvalue for="4" value="6 | 3 | 2" />
+          <attvalue for="5" value="sales | organizational skills | marketing | multitasking | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="financial advisor" target="legal counsel" id="283" weight="0.8467066109578009">
+        <attvalues>
+          <attvalue for="3" value="0.8467066109578009" />
+          <attvalue for="4" value="3 | 6 | 4" />
+          <attvalue for="5" value="interpersonal skills | organizational skills | risk management | collaboration | regulatory compliance" />
+        </attvalues>
+      </edge>
+      <edge source="financial advisor" target="attorney" id="284" weight="0.6830134905171072">
+        <attvalues>
+          <attvalue for="3" value="0.6830134905171072" />
+          <attvalue for="4" value="6 | 3 | 10" />
+          <attvalue for="5" value="organizational skills | interpersonal skills | collaboration | written communication | business development" />
+        </attvalues>
+      </edge>
+      <edge source="full stack developer" target="data engineer" id="285" weight="0.8632945494199441">
+        <attvalues>
+          <attvalue for="3" value="0.8632945494199441" />
+          <attvalue for="4" value="8 | 4 | 1" />
+          <attvalue for="5" value="python | sql | java | aws | troubleshooting" />
+        </attvalues>
+      </edge>
+      <edge source="claims adjuster" target="executive assistant" id="286" weight="0.9333441247487626">
+        <attvalues>
+          <attvalue for="3" value="0.9333441247487626" />
+          <attvalue for="4" value="6 | 1 | 14" />
+          <attvalue for="5" value="organizational skills | multitasking | written communication | analytical skills | data analysis" />
+        </attvalues>
+      </edge>
+      <edge source="claims adjuster" target="administrative assistant" id="287" weight="0.8335147786930465">
+        <attvalues>
+          <attvalue for="3" value="0.8335147786930465" />
+          <attvalue for="4" value="6 | 1 | 14" />
+          <attvalue for="5" value="organizational skills | multitasking | analytical skills | microsoft word | written communication" />
+        </attvalues>
+      </edge>
+      <edge source="executive assistant" target="administrative assistant" id="288" weight="0.8870616357187737">
+        <attvalues>
+          <attvalue for="3" value="0.8870616357187737" />
+          <attvalue for="4" value="6 | 1 | 14" />
+          <attvalue for="5" value="organizational skills | excel | interpersonal skills | project management | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="executive assistant" target="administrative coordinator" id="289" weight="0.8838956334276061">
+        <attvalues>
+          <attvalue for="3" value="0.8838956334276061" />
+          <attvalue for="4" value="6 | 1 | 14" />
+          <attvalue for="5" value="organizational skills | interpersonal skills | excel | adaptability | powerpoint" />
+        </attvalues>
+      </edge>
+      <edge source="professor" target="teacher" id="290" weight="0.9326139201414752">
+        <attvalues>
+          <attvalue for="3" value="0.9326139201414752" />
+          <attvalue for="4" value="10 | 6 | 12" />
+          <attvalue for="5" value="curriculum development | collaboration | teaching | diversity | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="professor" target="special education teacher" id="291" weight="0.901261697741051">
+        <attvalues>
+          <attvalue for="3" value="0.901261697741051" />
+          <attvalue for="4" value="10 | 6 | 4" />
+          <attvalue for="5" value="collaboration | curriculum development | teaching | data analysis | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="professor" target="academic advisor" id="292" weight="0.890515434539147">
+        <attvalues>
+          <attvalue for="3" value="0.890515434539147" />
+          <attvalue for="4" value="10 | 6 | 12" />
+          <attvalue for="5" value="collaboration | teaching | mentoring | education | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="professor" target="teaching assistant" id="293" weight="0.8868701720569659">
+        <attvalues>
+          <attvalue for="3" value="0.8868701720569659" />
+          <attvalue for="4" value="10 | 12 | 0" />
+          <attvalue for="5" value="mentoring | collaboration | education | teaching | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="teacher" target="special education teacher" id="294" weight="0.8997112283312386">
+        <attvalues>
+          <attvalue for="3" value="0.8997112283312386" />
+          <attvalue for="4" value="10 | 6 | 17" />
+          <attvalue for="5" value="curriculum development | collaboration | teaching | assessment | empathy" />
+        </attvalues>
+      </edge>
+      <edge source="teacher" target="academic advisor" id="295" weight="0.8774206647718983">
+        <attvalues>
+          <attvalue for="3" value="0.8774206647718983" />
+          <attvalue for="4" value="10 | 6 | 12" />
+          <attvalue for="5" value="collaboration | teaching | curriculum development | diversity | empathy" />
+        </attvalues>
+      </edge>
+      <edge source="instructor" target="learning and development specialist" id="296" weight="0.9258692490540372">
+        <attvalues>
+          <attvalue for="3" value="0.9258692490540372" />
+          <attvalue for="4" value="10 | 6 | 2" />
+          <attvalue for="5" value="curriculum development | organizational skills | conflict resolution | safety | teaching" />
+        </attvalues>
+      </edge>
+      <edge source="instructor" target="fitness instructor" id="297" weight="0.8931273873339355">
+        <attvalues>
+          <attvalue for="3" value="0.8931273873339355" />
+          <attvalue for="4" value="6 | 2 | 10" />
+          <attvalue for="5" value="interpersonal skills | safety | teaching | conflict resolution | adaptability" />
+        </attvalues>
+      </edge>
+      <edge source="instructor" target="academic advisor" id="298" weight="0.8650058026149992">
+        <attvalues>
+          <attvalue for="3" value="0.8650058026149992" />
+          <attvalue for="4" value="10 | 6 | 2" />
+          <attvalue for="5" value="interpersonal skills | teaching | curriculum development | organizational skills | project management" />
+        </attvalues>
+      </edge>
+      <edge source="learning and development specialist" target="medical director" id="299" weight="0.917726235643259">
+        <attvalues>
+          <attvalue for="3" value="0.917726235643259" />
+          <attvalue for="4" value="10 | 2 | 1" />
+          <attvalue for="5" value="collaboration | conflict resolution | data analysis | decision making | quality assurance" />
+        </attvalues>
+      </edge>
+      <edge source="learning and development specialist" target="academic advisor" id="300" weight="0.9058587403221312">
+        <attvalues>
+          <attvalue for="3" value="0.9058587403221312" />
+          <attvalue for="4" value="10 | 6 | 2" />
+          <attvalue for="5" value="collaboration | project management | curriculum development | organizational skills | critical thinking" />
+        </attvalues>
+      </edge>
+      <edge source="learning and development specialist" target="program coordinator" id="301" weight="0.8766536630824832">
+        <attvalues>
+          <attvalue for="3" value="0.8766536630824832" />
+          <attvalue for="4" value="10 | 1 | 6" />
+          <attvalue for="5" value="project management | collaboration | conflict resolution | excel | written communication" />
+        </attvalues>
+      </edge>
+      <edge source="bartender" target="electrician" id="302" weight="0.8259895118305851">
+        <attvalues>
+          <attvalue for="3" value="0.8259895118305851" />
+          <attvalue for="4" value="7 | 15 | 11" />
+          <attvalue for="5" value="cash handling | decision making | product knowledge | lifting | safety" />
+        </attvalues>
+      </edge>
+      <edge source="bartender" target="truck driver" id="303" weight="0.8190152298267468">
+        <attvalues>
+          <attvalue for="3" value="0.8190152298267468" />
+          <attvalue for="4" value="9 | 7 | 6" />
+          <attvalue for="5" value="adaptability | flexibility | lifting | product knowledge | scheduling" />
+        </attvalues>
+      </edge>
+      <edge source="bartender" target="housekeeper" id="304" weight="0.7946795761774588">
+        <attvalues>
+          <attvalue for="3" value="0.7946795761774588" />
+          <attvalue for="4" value="7 | 9 | 6" />
+          <attvalue for="5" value="multitasking | lifting | ability to work independently | flexibility | safety" />
+        </attvalues>
+      </edge>
+      <edge source="bartender" target="retail sales associate" id="305" weight="0.7872563209946358">
+        <attvalues>
+          <attvalue for="3" value="0.7872563209946358" />
+          <attvalue for="4" value="7 | 11 | 9" />
+          <attvalue for="5" value="cash handling | merchandising | sales | fastpaced environment | lifting" />
+        </attvalues>
+      </edge>
+      <edge source="medical director" target="program coordinator" id="306" weight="0.8910891416949476">
+        <attvalues>
+          <attvalue for="3" value="0.8910891416949476" />
+          <attvalue for="4" value="1 | 10 | 2" />
+          <attvalue for="5" value="collaboration | education | conflict resolution | data analysis | research" />
+        </attvalues>
+      </edge>
+      <edge source="accounts receivable specialist" target="administrative coordinator" id="307" weight="0.9167196639012191">
+        <attvalues>
+          <attvalue for="3" value="0.9167196639012191" />
+          <attvalue for="4" value="6 | 12 | 2" />
+          <attvalue for="5" value="excel | medical terminology | organizational skills | adaptability | analytical skills" />
+        </attvalues>
+      </edge>
+      <edge source="accounts receivable specialist" target="healthcare administrator" id="308" weight="0.8756894378522753">
+        <attvalues>
+          <attvalue for="3" value="0.8756894378522753" />
+          <attvalue for="4" value="6 | 4 | 12" />
+          <attvalue for="5" value="medical terminology | data entry | adaptability | analytical skills | excel" />
+        </attvalues>
+      </edge>
+      <edge source="administrative coordinator" target="administrative assistant" id="309" weight="0.910899447169828">
+        <attvalues>
+          <attvalue for="3" value="0.910899447169828" />
+          <attvalue for="4" value="6 | 14 | 2" />
+          <attvalue for="5" value="excel | organizational skills | interpersonal skills | scheduling | project management" />
+        </attvalues>
+      </edge>
+      <edge source="administrative coordinator" target="security officer" id="310" weight="0.8721275019278472">
+        <attvalues>
+          <attvalue for="3" value="0.8721275019278472" />
+          <attvalue for="4" value="6 | 9 | 2" />
+          <attvalue for="5" value="adaptability | lifting | professionalism | analytical skills | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="fitness instructor" target="pharmacist" id="311" weight="0.9162958517811894">
+        <attvalues>
+          <attvalue for="3" value="0.9162958517811894" />
+          <attvalue for="4" value="2 | 6 | 0" />
+          <attvalue for="5" value="interpersonal skills | supervision | coaching | conflict resolution | mentoring" />
+        </attvalues>
+      </edge>
+      <edge source="fitness instructor" target="security officer" id="312" weight="0.8982623488013124">
+        <attvalues>
+          <attvalue for="3" value="0.8982623488013124" />
+          <attvalue for="4" value="6 | 0 | 9" />
+          <attvalue for="5" value="first aid | cpr | safety | adaptability | conflict resolution" />
+        </attvalues>
+      </edge>
+      <edge source="pharmacist" target="receptionist" id="313" weight="0.8967653066149135">
+        <attvalues>
+          <attvalue for="3" value="0.8967653066149135" />
+          <attvalue for="4" value="6 | 2 | 0" />
+          <attvalue for="5" value="patient care | inventory management | supervision | organizational skills | professionalism" />
+        </attvalues>
+      </edge>
+      <edge source="automotive technician" target="it support specialist" id="314" weight="0.9121817098024457">
+        <attvalues>
+          <attvalue for="3" value="0.9121817098024457" />
+          <attvalue for="4" value="16 | 6 | 3" />
+          <attvalue for="5" value="troubleshooting | driver's license | training | account management | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="automotive technician" target="service technician" id="315" weight="0.8625391677723809">
+        <attvalues>
+          <attvalue for="3" value="0.8625391677723809" />
+          <attvalue for="4" value="16 | 3 | 6" />
+          <attvalue for="5" value="driver's license | valid driver's license | troubleshooting | maintenance | motivation" />
+        </attvalues>
+      </edge>
+      <edge source="automotive technician" target="field service technician" id="316" weight="0.8416989730820337">
+        <attvalues>
+          <attvalue for="3" value="0.8416989730820337" />
+          <attvalue for="4" value="16 | 3 | 2" />
+          <attvalue for="5" value="valid driver's license | maintenance | troubleshooting | driver's license | sales" />
+        </attvalues>
+      </edge>
+      <edge source="automotive technician" target="maintenance technician" id="317" weight="0.8155260397084286">
+        <attvalues>
+          <attvalue for="3" value="0.8155260397084286" />
+          <attvalue for="4" value="16 | 6 | 3" />
+          <attvalue for="5" value="maintenance | valid driver's license | troubleshooting | driver's license | safety" />
+        </attvalues>
+      </edge>
+      <edge source="it support specialist" target="field service technician" id="318" weight="0.8770601945474351">
+        <attvalues>
+          <attvalue for="3" value="0.8770601945474351" />
+          <attvalue for="4" value="16 | 3 | 6" />
+          <attvalue for="5" value="troubleshooting | driver's license | project management | training | written communication" />
+        </attvalues>
+      </edge>
+      <edge source="it support specialist" target="mechanic" id="319" weight="0.855631403995019">
+        <attvalues>
+          <attvalue for="3" value="0.855631403995019" />
+          <attvalue for="4" value="16 | 6 | 1" />
+          <attvalue for="5" value="troubleshooting | driver's license | interpersonal skills | documentation | inventory control" />
+        </attvalues>
+      </edge>
+      <edge source="it support specialist" target="service technician" id="320" weight="0.85">
+        <attvalues>
+          <attvalue for="3" value="0.85" />
+          <attvalue for="4" value="16 | 3 | 6" />
+          <attvalue for="5" value="troubleshooting | driver's license | adaptability | interpersonal skills | oral communication" />
+        </attvalues>
+      </edge>
+      <edge source="it support specialist" target="network engineer" id="321" weight="0.8499729839720955">
+        <attvalues>
+          <attvalue for="3" value="0.8499729839720955" />
+          <attvalue for="4" value="16 | 6 | 3" />
+          <attvalue for="5" value="troubleshooting | networking | interpersonal skills | project management | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="it support specialist" target="maintenance technician" id="322" weight="0.8474988556598927">
+        <attvalues>
+          <attvalue for="3" value="0.8474988556598927" />
+          <attvalue for="4" value="16 | 6 | 3" />
+          <attvalue for="5" value="troubleshooting | driver's license | interpersonal skills | prioritization | written communication" />
+        </attvalues>
+      </edge>
+      <edge source="academic advisor" target="special education teacher" id="323" weight="0.911597806356152">
+        <attvalues>
+          <attvalue for="3" value="0.911597806356152" />
+          <attvalue for="4" value="10 | 6 | 2" />
+          <attvalue for="5" value="collaboration | interpersonal skills | teaching | curriculum development | organizational skills" />
+        </attvalues>
+      </edge>
+      <edge source="academic advisor" target="teaching assistant" id="324" weight="0.8858308843357261">
+        <attvalues>
+          <attvalue for="3" value="0.8858308843357261" />
+          <attvalue for="4" value="10 | 12 | 6" />
+          <attvalue for="5" value="mentoring | collaboration | education | teaching | interpersonal skills" />
+        </attvalues>
+      </edge>
+      <edge source="special education teacher" target="teaching assistant" id="325" weight="0.9006548164055426">
+        <attvalues>
+          <attvalue for="3" value="0.9006548164055426" />
+          <attvalue for="4" value="10 | 6 | 2" />
+          <attvalue for="5" value="collaboration | teaching | interpersonal skills | education | empathy" />
+        </attvalues>
+      </edge>
+      <edge source="human resources generalist" target="human resources business partner" id="326" weight="0.8895090082248461">
+        <attvalues>
+          <attvalue for="3" value="0.8895090082248461" />
+          <attvalue for="4" value="15 | 2 | 1" />
+          <attvalue for="5" value="performance management | conflict resolution | interpersonal skills | project management | decision making" />
+        </attvalues>
+      </edge>
+      <edge source="network engineer" target="systems administrator" id="327" weight="0.9009507474950726">
+        <attvalues>
+          <attvalue for="3" value="0.9009507474950726" />
+          <attvalue for="4" value="16 | 8 | 1" />
+          <attvalue for="5" value="troubleshooting | networking | python | project management | documentation" />
+        </attvalues>
+      </edge>
+      <edge source="systems administrator" target="field service technician" id="328" weight="0.8272632444229991">
+        <attvalues>
+          <attvalue for="3" value="0.8272632444229991" />
+          <attvalue for="4" value="16 | 3 | 1" />
+          <attvalue for="5" value="troubleshooting | project management | documentation | verbal communication | written communication" />
+        </attvalues>
+      </edge>
+      <edge source="property manager" target="leasing consultant" id="329" weight="0.8852120989473085">
+        <attvalues>
+          <attvalue for="3" value="0.8852120989473085" />
+          <attvalue for="4" value="6 | 3 | 2" />
+          <attvalue for="5" value="sales | marketing | computer skills | driver's license | multitasking" />
+        </attvalues>
+      </edge>
+      <edge source="hvac technician" target="maintenance technician" id="330" weight="0.8994922272988488">
+        <attvalues>
+          <attvalue for="3" value="0.8994922272988488" />
+          <attvalue for="4" value="23 | 16 | 6" />
+          <attvalue for="5" value="troubleshooting | hvac | maintenance | plumbing | valid driver's license" />
+        </attvalues>
+      </edge>
+      <edge source="maintenance technician" target="mechanic" id="331" weight="0.8103078300877434">
+        <attvalues>
+          <attvalue for="3" value="0.8103078300877434" />
+          <attvalue for="4" value="16 | 6 | 9" />
+          <attvalue for="5" value="troubleshooting | maintenance | quality control | driver's license | driving" />
+        </attvalues>
+      </edge>
+      <edge source="security officer" target="medical technologist" id="332" weight="0.8378145870742636">
+        <attvalues>
+          <attvalue for="3" value="0.8378145870742636" />
+          <attvalue for="4" value="6 | 0 | 1" />
+          <attvalue for="5" value="computer skills | cpr | interpersonal skills | excel | training" />
+        </attvalues>
+      </edge>
+      <edge source="security officer" target="hair stylist" id="333" weight="0.7244554121011418">
+        <attvalues>
+          <attvalue for="3" value="0.7244554121011418" />
+          <attvalue for="4" value="9 | 6 | 2" />
+          <attvalue for="5" value="flexibility | collaboration | professionalism | scheduling | technical skills" />
+        </attvalues>
+      </edge>
+      <edge source="leasing consultant" target="attorney" id="334" weight="0.6777067235064329">
+        <attvalues>
+          <attvalue for="3" value="0.6777067235064329" />
+          <attvalue for="4" value="6 | 3 | 10" />
+          <attvalue for="5" value="organizational skills | collaboration | interpersonal skills | negotiation | research" />
+        </attvalues>
+      </edge>
+      <edge source="field service technician" target="service technician" id="335" weight="0.8460854310747131">
+        <attvalues>
+          <attvalue for="3" value="0.8460854310747131" />
+          <attvalue for="4" value="3 | 16 | 6" />
+          <attvalue for="5" value="troubleshooting | valid driver's license | driver's license | maintenance | travel" />
+        </attvalues>
+      </edge>
+      <edge source="field service technician" target="mechanic" id="336" weight="0.8059493939906083">
+        <attvalues>
+          <attvalue for="3" value="0.8059493939906083" />
+          <attvalue for="4" value="16 | 1 | 2" />
+          <attvalue for="5" value="troubleshooting | maintenance | documentation | decision making | driver's license" />
+        </attvalues>
+      </edge>
+      <edge source="truck driver" target="hair stylist" id="337" weight="0.7594325608934834">
+        <attvalues>
+          <attvalue for="3" value="0.7594325608934834" />
+          <attvalue for="4" value="9 | 6 | 2" />
+          <attvalue for="5" value="flexibility | organizational skills | scheduling | adaptability | product knowledge" />
+        </attvalues>
+      </edge>
+      <edge source="attorney" target="legal counsel" id="338" weight="0.8613610333119875">
+        <attvalues>
+          <attvalue for="3" value="0.8613610333119875" />
+          <attvalue for="4" value="22 | 6 | 3" />
+          <attvalue for="5" value="legal research | legal writing | negotiation | organizational skills | collaboration" />
+        </attvalues>
+      </edge>
+      <edge source="housekeeper" target="electrician" id="339" weight="0.8074067371021344">
+        <attvalues>
+          <attvalue for="3" value="0.8074067371021344" />
+          <attvalue for="4" value="7 | 16 | 6" />
+          <attvalue for="5" value="lifting | physical strength | safety | bending | flexibility" />
+        </attvalues>
+      </edge>
+      <edge source="electrician" target="retail sales associate" id="340" weight="0.8338606041300846">
+        <attvalues>
+          <attvalue for="3" value="0.8338606041300846" />
+          <attvalue for="4" value="7 | 11 | 2" />
+          <attvalue for="5" value="cash handling | driving | safety | lifting | fastpaced environment" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
