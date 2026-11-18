@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 import networkx as nx
 import pandas as pd
 
+from community_labels import load_labels
 from pcy import load_postings, run_pcy
 from role_clusters import cluster_roles
 from role_similarity import build_role_map
@@ -180,6 +181,8 @@ def main():
 
     if args.output:
         write_results(args.output, tables, graphs, manifest, family_figure)
+        if args.stage == "roles":
+            load_labels(args.output).to_csv(args.output / "community_labels.csv", index=False)
         print(f"Results saved to {args.output.resolve()}")
 
 

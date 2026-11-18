@@ -1,0 +1,42 @@
+kind,id,size,label,top_members,named
+skill_community,0,27,patient care · nursing,bls · nursing · patient care,False
+skill_community,1,21,project management · engineering,budget management · engineering · project management,False
+skill_community,2,17,python · sql,java · python · sql,False
+skill_community,3,16,interpersonal skills · organizational skills,interpersonal skills · multitasking · organizational skills,False
+skill_community,4,16,sales · negotiation,negotiation · sales · travel,False
+skill_community,5,14,inventory management · scheduling,food safety · inventory management · scheduling,False
+skill_community,6,14,training · decision making,conflict resolution · decision making · training,False
+skill_community,7,12,lifting · standing,bending · lifting · standing,False
+skill_community,8,11,collaboration · critical thinking,collaboration · critical thinking · research,False
+skill_community,9,9,budgeting · accounting,accounting · budgeting · team leadership,False
+skill_community,10,9,merchandising · retail experience,merchandising · physical stamina · retail experience,False
+skill_community,11,8,cash handling · supervisory experience,cash handling · fastpaced environment · supervisory experience,False
+skill_community,12,8,data analysis · reporting,data analysis · reporting · risk management,False
+skill_community,13,7,documentation · cpr,cpr · documentation · patient education,False
+skill_community,14,6,excel · powerpoint,excel · microsoft word · powerpoint,False
+skill_community,15,5,ability to work in a fastpaced environment · ability to work independently,ability to work in a fastpaced environment · ability to work independently · ability to work under pressure,False
+skill_community,16,5,safety · troubleshooting,quality control · safety · troubleshooting,False
+skill_community,17,4,case management · counseling,case management · counseling · social work,False
+skill_community,18,4,planning · assessment,assessment · evaluation · planning,False
+skill_community,19,3,hvac · plumbing,electrical · hvac · plumbing,False
+skill_community,20,3,diversity · inclusion,diversity · equity · inclusion,False
+skill_community,21,2,barber license · cosmetology license,barber license · cosmetology license,False
+skill_community,22,2,cashier · stocker,cashier · stocker,False
+role_cluster,0,28,construction superintendent · project manager,construction project manager · construction superintendent · project manager,False
+role_cluster,1,26,program manager · legal counsel,legal counsel · marketing manager · program manager,False
+role_cluster,2,25,account executive · account manager,account executive · account manager · sales manager,False
+role_cluster,3,21,software engineer · embedded software engineer,cloud engineer · embedded software engineer · software engineer,False
+role_cluster,4,20,business analyst · systems administrator,business analyst · network engineer · systems administrator,False
+role_cluster,5,20,registered nurse · physician,nurse practitioner · physician · registered nurse,False
+role_cluster,6,20,medical technologist · quality inspector,maintenance technician · medical technologist · quality inspector,False
+role_cluster,7,19,attorney · professor,attorney · professor · sports coach,False
+role_cluster,8,18,hair stylist · executive assistant,executive assistant · hair stylist · office manager,False
+role_cluster,9,15,chef · host,chef · host · line cook,False
+role_cluster,10,14,restaurant manager · general manager,general manager · production supervisor · restaurant manager,False
+role_cluster,11,12,research scientist · compliance manager,compliance manager · research associate · research scientist,False
+role_cluster,12,10,customer service representative · retail supervisor,customer service representative · retail supervisor · store manager,False
+role_cluster,13,10,licensed therapist · case manager,case manager · licensed therapist · psychologist,False
+role_cluster,14,9,financial analyst · staff accountant,auditor · financial analyst · staff accountant,False
+role_cluster,15,9,civil engineer · electrical engineer,civil engineer · electrical engineer · mechanical engineer,False
+role_cluster,16,8,accounts receivable specialist · accounts payable specialist,accounts payable specialist · accounts receivable specialist · payroll specialist,False
+role_cluster,17,7,full stack developer · data engineer,backend developer · data engineer · full stack developer,False

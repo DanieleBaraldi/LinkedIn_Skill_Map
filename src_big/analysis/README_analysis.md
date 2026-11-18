@@ -14,6 +14,7 @@ classified CSV from preprocessing, with `job_link`, `standardized_role`,
 | `role_family_analysis.py` | Compare canonical role families and the roles within them. |
 | `run_analysis.py` | Configure and run the stages, then optionally export the results. |
 | `validation.py` | Check that the results hold across samples and against a skill-level baseline. |
+| `community_labels.py` | Label skill communities and role clusters from their top members, using the team's names in `docs/community_names.csv` only where they still match. |
 | `tuning.py` | Compare skill-graph parameter combinations on the validation samples and apply the agreed selection rule. |
 
 Use the Python environment from the notebooks. The core command uses NumPy,
@@ -91,7 +92,16 @@ Omit `--output` for a console summary. With `--output`, supply a new
 directory for the CSV tables, GEXF graphs and `run.json` manifest. The
 manifest records the sample, cutoffs and seeds. `skill_prevalence.csv.gz`
 lists every skill seen in the data and is compressed to stay under GitHub's
-file size limit; `pd.read_csv` reads it directly. Add
+file size limit; `pd.read_csv` reads it directly.
+
+Louvain numbers communities differently in every run, so never name a group by
+its number. `community_labels.csv` labels each group from its top members. To
+give a group a name, copy its `kind` and `top_members` into
+`docs/community_names.csv` and add a `name`. The name is used only while the
+group keeps the same top members, and a warning lists names that no longer
+match. Notebooks read labels with `community_labels.load_labels(results_dir)`.
+
+Add
 `--family "data & analytics"` to include that family's comparison tables and
 figure. Choose a different output directory for each run.
 

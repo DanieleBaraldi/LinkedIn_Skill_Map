@@ -1,0 +1,19 @@
+role_cluster,label,n_roles,roles_with_salary,postings,median_salary,p25_salary,p75_salary
+0,construction superintendent · project manager,28,28,3129,95295.0,71757.5,110418.75
+1,program manager · legal counsel,26,26,2501,115000.0,76527.0,132859.25
+2,account executive · account manager,25,25,3777,75000.0,60000.0,90000.0
+3,software engineer · embedded software engineer,21,20,1588,140762.5,132500.0,157275.0
+4,business analyst · systems administrator,20,19,1976,114400.0,101185.0,131000.0
+5,registered nurse · physician,20,20,3054,80236.0,48328.8,106037.5
+6,medical technologist · quality inspector,20,20,2349,62140.0,52642.2,66350.0
+7,attorney · professor,19,19,1969,62500.0,47060.0,75375.0
+8,hair stylist · executive assistant,18,18,2045,49960.0,45110.0,58927.5
+9,chef · host,15,15,1429,39291.2,36816.0,41849.6
+10,restaurant manager · general manager,14,14,1284,75000.0,63936.725,91563.75
+11,research scientist · compliance manager,12,12,1029,81689.3,74804.5,98668.75
+12,customer service representative · retail supervisor,10,10,1407,41600.0,39962.0,58039.8
+13,licensed therapist · case manager,10,10,1002,80074.0,63507.600000000006,109715.0
+14,financial analyst · staff accountant,9,9,1977,98800.0,80000.0,130000.0
+15,civil engineer · electrical engineer,9,9,971,104500.0,87500.0,109600.0
+16,accounts receivable specialist · accounts payable specialist,8,8,909,96077.5,66250.0,102678.75
+17,full stack developer · data engineer,7,7,745,140400.0,140000.0,155825.0

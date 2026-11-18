@@ -1,234 +1,292 @@
-role,community,postings,median_salary,share_of_community
-automation engineer,0,48.0,110425.0,0.017738359201773836
-civil engineer,0,84.0,106688.0,0.031042128603104215
-civil engineering technician,0,12.0,67095.5,0.004434589800443459
-construction estimator,0,34.0,106250.0,0.012564671101256468
-construction manager,0,59.0,112500.0,0.02180339985218034
-construction project manager,0,88.0,112500.0,0.032520325203252036
-construction superintendent,0,69.0,115000.0,0.025498891352549888
-controls engineer,0,59.0,100000.0,0.02180339985218034
-design engineer,0,73.0,102500.0,0.02697708795269771
-electrical engineer,0,168.0,115000.0,0.06208425720620843
-environmental engineer,0,36.0,72165.5,0.013303769401330377
-industrial designer,0,60.0,86180.0,0.022172949002217297
-interior designer,0,16.0,78750.0,0.005912786400591279
-it manager,0,37.0,125000.0,0.013673318551367332
-manufacturing engineer,0,124.0,100000.0,0.04582409460458241
-mechanical engineer,0,179.0,107650.0,0.06614929785661493
-network engineer,0,84.0,118450.0,0.031042128603104215
-power systems engineer,0,20.0,131250.0,0.007390983000739098
-process engineer,0,74.0,101250.0,0.027346637102734665
-program manager,0,193.0,141000.0,0.0713229859571323
-project coordinator,0,75.0,72000.0,0.02771618625277162
-project engineer,0,152.0,100440.0,0.05617147080561715
-project manager,0,531.0,115000.0,0.19623059866962306
-qa engineer,0,25.0,100000.0,0.009238728750923873
-quality engineer,0,156.0,93050.0,0.057649667405764965
-site reliability engineer,0,43.0,148450.0,0.015890613451589063
-solutions architect,0,78.0,149000.0,0.028824833702882482
-systems administrator,0,129.0,100000.0,0.04767184035476718
-assembly technician,1,12.0,57805.6,0.011627906976744186
-carpenter,1,5.0,49920.0,0.0048449612403100775
-clinical research associate,1,16.0,105500.0,0.015503875968992248
-clinical research coordinator,1,85.0,57200.0,0.08236434108527131
-construction worker,1,6.0,47418.8,0.005813953488372093
-electrical technician,1,60.0,64480.0,0.05813953488372093
-field engineer,1,30.0,81000.0,0.029069767441860465
-field service technician,1,103.0,58100.0,0.0998062015503876
-healthcare administrator,1,10.0,93902.5,0.009689922480620155
-hvac technician,1,35.0,72500.0,0.03391472868217054
-it support specialist,1,25.0,56543.5,0.02422480620155039
-laboratory manager,1,53.0,96000.0,0.05135658914728682
-laboratory technician,1,109.0,49920.0,0.10562015503875968
-machine operator,1,35.0,45500.0,0.03391472868217054
-maintenance technician,1,195.0,60320.0,0.18895348837209303
-manufacturing technician,1,90.0,52000.0,0.0872093023255814
-mechanic,1,42.0,59640.0,0.040697674418604654
-medical technologist,1,47.0,76960.0,0.045542635658914726
-pharmacist,1,32.0,130504.4,0.031007751937984496
-plumber,1,10.0,57709.6,0.009689922480620155
-quality inspector,1,32.0,62920.0,0.031007751937984496
-buyer,2,16.0,70000.0,0.0128
-chemist,2,21.0,64480.0,0.0168
-compliance specialist,2,71.0,85280.0,0.0568
-hotel manager,2,7.0,77500.0,0.0056
-human resources business partner,2,42.0,106810.0,0.0336
-human resources generalist,2,71.0,74000.0,0.0568
-human resources manager,2,165.0,100000.0,0.132
-logistics manager,2,38.0,85375.0,0.0304
-machinist,2,27.0,60000.0,0.0216
-maintenance manager,2,78.0,94640.0,0.0624
-maintenance supervisor,2,48.0,80961.5,0.0384
-operations manager,2,172.0,85000.0,0.1376
-production manager,2,45.0,80000.0,0.036
-production supervisor,2,85.0,70000.0,0.068
-production worker,2,18.0,40549.6,0.0144
-security supervisor,2,18.0,80000.0,0.0144
-site supervisor,2,26.0,48750.0,0.0208
-technical support specialist,2,152.0,57350.0,0.1216
-utility technician,2,12.0,66980.0,0.0096
-warehouse manager,2,60.0,44527.6,0.048
-warehouse supervisor,2,78.0,42296.8,0.0624
-accounts receivable specialist,3,74.0,55850.4,0.06260575296108291
-barista,3,10.0,36920.0,0.008460236886632826
-bartender,3,14.0,38781.600000000006,0.011844331641285956
-chef,3,39.0,77500.0,0.03299492385786802
-cook,3,43.0,37440.0,0.03637901861252115
-front desk agent,3,39.0,42000.0,0.03299492385786802
-hair stylist,3,7.0,52000.0,0.005922165820642978
-host,3,1.0,43680.0,0.0008460236886632825
-housekeeper,3,67.0,45760.0,0.05668358714043993
-human resources coordinator,3,48.0,57500.0,0.04060913705583756
-inventory specialist,3,73.0,47216.0,0.06175972927241963
-line cook,3,14.0,41080.0,0.011844331641285956
-logistics coordinator,3,34.0,52000.0,0.028764805414551606
-material handler,3,64.0,40980.0,0.05414551607445008
-office manager,3,77.0,59980.3,0.06514382402707276
-pharmacy technician,3,45.0,43160.0,0.03807106598984772
-receptionist,3,70.0,43160.0,0.05922165820642978
-retail sales associate,3,345.0,34840.0,0.2918781725888325
-server,3,8.0,41600.0,0.00676818950930626
-warehouse associate,3,110.0,42640.0,0.09306260575296109
-certified nursing assistant,4,104.0,47008.0,0.070892978868439
-ct technologist,4,40.0,70050.0,0.027266530334014997
-dental assistant,4,59.0,46800.0,0.04021813224267212
-dental hygienist,4,58.0,114400.0,0.03953646898432175
-fitness instructor,4,13.0,75920.0,0.008861622358554875
-licensed practical nurse,4,111.0,67277.59999999999,0.07566462167689161
-medical assistant,4,88.0,47465.6,0.05998636673483299
-nurse manager,4,86.0,104830.8,0.05862304021813224
-nurse practitioner,4,64.0,130000.0,0.043626448534423996
-occupational therapist,4,47.0,96179.19999999998,0.032038173142467624
-patient care technician,4,59.0,49920.0,0.04021813224267212
-personal trainer,4,13.0,57720.0,0.008861622358554875
-phlebotomist,4,45.0,43274.4,0.03067484662576687
-physical therapist,4,129.0,95000.0,0.08793456032719836
-physician,4,63.0,220000.0,0.04294478527607362
-physician assistant,4,39.0,141729.12,0.026584867075664622
-radiologic technologist,4,54.0,85826.0,0.03680981595092025
-registered nurse,4,371.0,95680.0,0.25289706884798907
-respiratory therapist,4,17.0,87526.4,0.011588275391956374
-surgeon,4,7.0,225000.0,0.004771642808452625
-account executive,5,290.0,90565.0,0.14091350826044705
-account manager,5,248.0,80000.0,0.12050534499514091
-automotive technician,5,57.0,55868.8,0.027696793002915453
-beautician,5,0.0,,0.0
-brand manager,5,38.0,85250.0,0.0184645286686103
-business development manager,5,226.0,90000.0,0.1098153547133139
-installer,5,4.0,42120.0,0.001943634596695821
-insurance agent,5,37.0,65000.0,0.017978620019436346
-mortgage loan officer,5,28.0,58750.0,0.013605442176870748
-outside sales representative,5,80.0,75000.0,0.038872691933916424
-real estate agent,5,31.0,150000.0,0.015063168124392614
-recruiter,5,85.0,62400.0,0.0413022351797862
-sales consultant,5,119.0,75000.0,0.05782312925170068
-sales development representative,5,92.0,60780.0,0.04470359572400389
-sales manager,5,300.0,97000.0,0.1457725947521866
-sales representative,5,215.0,72120.0,0.10447035957240039
-service technician,5,146.0,57200.0,0.07094266277939747
-tax accountant,5,62.0,87500.0,0.03012633624878523
-actuary,6,8.0,171000.0,0.008205128205128205
-biologist,6,9.0,83200.0,0.009230769230769232
-business analyst,6,252.0,98800.0,0.25846153846153846
-business intelligence analyst,6,40.0,112150.0,0.041025641025641026
-compliance manager,6,41.0,120000.0,0.04205128205128205
-cybersecurity analyst,6,61.0,112000.0,0.06256410256410257
-data analyst,6,139.0,98800.0,0.14256410256410257
-editor,6,16.0,78125.0,0.01641025641025641
-journalist,6,7.0,62431.2,0.0071794871794871795
-product manager,6,218.0,156025.0,0.2235897435897436
-public policy analyst,6,11.0,76788.0,0.011282051282051283
-research assistant,6,24.0,48807.200000000004,0.024615384615384615
-research scientist,6,61.0,117500.0,0.06256410256410257
-risk analyst,6,43.0,120598.5,0.0441025641025641
-social media specialist,6,40.0,63200.0,0.041025641025641026
-software tester,6,5.0,67600.0,0.005128205128205128
-business operations manager,7,42.0,95550.0,0.05630026809651475
-communications manager,7,70.0,75834.0,0.0938337801608579
-content writer,7,17.0,78000.0,0.022788203753351208
-credit analyst,7,45.0,72800.0,0.06032171581769437
-information security manager,7,27.0,136017.0,0.036193029490616625
-management consultant,7,74.0,124500.0,0.09919571045576407
-marketing manager,7,213.0,109200.0,0.2855227882037534
-portfolio manager,7,35.0,122000.0,0.04691689008042895
-procurement manager,7,33.0,120000.0,0.04423592493297587
-procurement specialist,7,50.0,70000.0,0.06702412868632708
-renewable energy engineer,7,12.0,90000.0,0.0160857908847185
-security architect,7,18.0,163750.0,0.024128686327077747
-strategy consultant,7,11.0,139742.5,0.014745308310991957
-supply chain analyst,7,18.0,81250.0,0.024128686327077747
-supply chain manager,7,49.0,100000.0,0.06568364611260054
-technology consultant,7,32.0,120075.0,0.04289544235924933
-academic advisor,8,9.0,98000.0,0.014423076923076924
-behavior analyst,8,51.0,82500.0,0.08173076923076923
-case manager,8,43.0,63440.0,0.06891025641025642
-graphic designer,8,50.0,74210.0,0.08012820512820513
-instructor,8,23.0,72800.0,0.03685897435897436
-learning and development specialist,8,39.0,89620.0,0.0625
-licensed therapist,8,89.0,118600.0,0.14262820512820512
-medical director,8,70.0,198742.5,0.11217948717948718
-professor,8,2.0,71151.5,0.003205128205128205
-program coordinator,8,60.0,55611.25,0.09615384615384616
-school counselor,8,20.0,57080.0,0.03205128205128205
-social worker,8,65.0,79327.5,0.10416666666666667
-special education teacher,8,31.0,80000.0,0.049679487179487176
-teacher,8,56.0,63200.0,0.08974358974358974
-teaching assistant,8,16.0,41600.0,0.02564102564102564
-banker,9,97.0,48357.5,0.11492890995260663
-claims adjuster,9,22.0,57352.0,0.026066350710900472
-creative director,9,32.0,140000.0,0.037914691943127965
-customer success manager,9,68.0,95000.0,0.08056872037914692
-digital marketing specialist,9,81.0,75000.0,0.09597156398104266
-electrician,9,46.0,67464.8,0.054502369668246446
-financial advisor,9,137.0,110000.0,0.1623222748815166
-financial consultant,9,47.0,104000.0,0.05568720379146919
-insurance underwriter,9,1.0,200000.0,0.001184834123222749
-leasing consultant,9,38.0,45240.0,0.045023696682464455
-property manager,9,41.0,80000.0,0.0485781990521327
-security officer,9,122.0,43960.8,0.14454976303317535
-talent acquisition specialist,9,34.0,89050.0,0.04028436018957346
-truck driver,9,63.0,61776.0,0.07464454976303317
-underwriter,9,15.0,110000.0,0.017772511848341232
-accountant,10,398.0,85000.0,0.2446220036877689
-accounting manager,10,233.0,100000.0,0.1432083589428396
-assistant controller,10,30.0,124900.0,0.01843884449907806
-auditor,10,83.0,97500.0,0.051014136447449294
-compensation and benefits specialist,10,32.0,92010.0,0.019668100799016593
-controller,10,104.0,135000.0,0.06392132759680394
-financial analyst,10,204.0,95175.0,0.1253841425937308
-investment analyst,10,34.0,108750.0,0.02089735709895513
-operations analyst,10,56.0,77287.5,0.034419176398279044
-payroll specialist,10,118.0,65000.0,0.0725261216963737
-research associate,10,55.0,74000.0,0.03380454824830977
-staff accountant,10,161.0,70000.0,0.09895513214505225
-tax manager,10,119.0,140000.0,0.07314074984634296
-backend developer,11,42.0,125000.0,0.04065827686350436
-cloud architect,11,21.0,156000.0,0.02032913843175218
-cloud engineer,11,44.0,137000.0,0.04259438528557599
-data engineer,11,155.0,138800.0,0.15004840271055178
-devops engineer,11,62.0,139450.0,0.060019361084220714
-embedded software engineer,11,22.0,137500.0,0.021297192642787996
-full stack developer,11,82.0,140400.0,0.07938044530493708
-machine learning scientist,11,22.0,177855.0,0.021297192642787996
-mobile developer,11,30.0,119600.0,0.02904162633107454
-security engineer,11,94.0,140400.0,0.0909970958373669
-software engineer,11,459.0,152500.0,0.4443368828654405
-assistant operations manager,12,156.0,44720.0,0.1368421052631579
-assistant store manager,12,113.0,44064.8,0.09912280701754386
-customer service representative,12,300.0,43680.0,0.2631578947368421
-general manager,12,200.0,127500.0,0.17543859649122806
-inside sales representative,12,88.0,52642.0,0.07719298245614035
-merchandising manager,12,7.0,72500.0,0.0061403508771929825
-merchandising specialist,12,3.0,75000.0,0.002631578947368421
-restaurant manager,12,90.0,62732.299999999996,0.07894736842105263
-retail supervisor,12,70.0,41080.0,0.06140350877192982
-store manager,12,113.0,70000.0,0.09912280701754386
-accounts payable specialist,13,114.0,55640.0,0.08450704225352113
-administrative assistant,13,277.0,49920.0,0.20533728687916974
-administrative coordinator,13,177.0,52000.0,0.13120830244625648
-attorney,13,185.0,137500.0,0.13713862120088954
-executive assistant,13,228.0,82500.0,0.16901408450704225
-legal assistant,13,95.0,64480.0,0.07042253521126761
-legal counsel,13,33.0,165000.0,0.02446256486286138
-marketing coordinator,13,104.0,54350.0,0.0770941438102298
-paralegal,13,136.0,72500.0,0.10081541882876205
+role,postings,median_salary,p25_salary,p75_salary,mean_salary,role_family,reliable
+academic advisor,79,62500.0,47500.0,83000.0,73434.09544303798,education,True
+account executive,375,90000.0,64750.0,133750.0,106987.41062666666,sales & business development,True
+account manager,401,80705.0,62500.0,111700.0,94961.7182543641,sales & business development,True
+accountant,206,69756.8,56847.5,85280.0,72734.76844660194,accounting,True
+accounting manager,230,122500.0,98125.0,150000.0,131534.68676086955,accounting,True
+accounts payable specialist,173,55000.0,46800.0,65000.0,59820.40260115607,accounting,True
+accounts receivable specialist,215,50960.0,42123.0,62400.0,56398.734418604654,accounting,True
+actuary,45,135000.0,101360.0,178750.0,143106.34222222224,insurance,True
+administrative assistant,323,49920.0,41600.0,62455.200000000004,55758.391609907114,administration,True
+administrative coordinator,114,49960.0,41719.770000000004,57875.0,54386.132894736846,administration,True
+ai engineer,40,176800.0,143850.0,204431.25,179841.334375,artificial intelligence,True
+ai researcher,15,170900.0,118100.0,212500.0,182180.65333333332,artificial intelligence,True
+allied health professional,104,43706.0,28212.0,73511.1,58266.457067307696,healthcare - clinical,True
+analytics engineer,24,147800.0,126525.0,172450.0,167181.33333333334,data & analytics,True
+assembly technician,112,41246.4,37440.0,47840.0,46076.294642857145,manufacturing & production,True
+assistant controller,58,130000.0,106562.5,151875.0,131443.81508620692,accounting,True
+assistant operations manager,27,63440.0,52000.0,82500.0,66754.02222222222,operations & management,True
+assistant store manager,109,41839.2,37440.0,55484.0,47013.6119266055,retail,True
+attorney,398,146550.0,114134.125,175000.0,156728.7337437186,legal,True
+auditor,156,98182.5,82416.0,120000.0,104397.37243589743,accounting,True
+automation engineer,60,119800.0,104000.0,146842.5,126006.5,engineering,True
+automotive technician,97,49504.0,39520.0,72500.0,59008.25855670103,maintenance & technical,True
+backend developer,76,150000.0,129375.0,173125.0,152067.3105263158,software development,True
+banker,234,48880.0,43160.0,57200.0,55705.697927350426,finance,True
+barista,36,34660.0,29666.000000000004,41225.600000000006,34945.26666666667,hospitality & food service,True
+bartender,21,36608.0,33280.0,41548.0,40219.885714285716,hospitality & food service,True
+beautician,40,39520.0,35051.5,44200.0,44614.29,personal services,True
+behavior analyst,134,54080.0,41665.0,82500.0,62904.54063432836,healthcare - clinical,True
+biologist,34,75456.0,56355.0,95035.20000000001,82297.5,science & research,True
+bookkeeper,54,59640.0,52125.0,66170.0,62626.8212962963,accounting,True
+brand manager,59,92500.0,73825.0,136000.0,113234.15381355933,marketing,True
+business analyst,218,109200.0,86580.0,132060.0,113137.18864678899,data & analytics,True
+business consultant,45,115600.0,86985.0,150800.0,124539.59555555556,consulting,True
+business development manager,252,124075.0,90000.0,162912.5,129618.94003968254,sales & business development,True
+business development representative,88,65000.0,55000.0,84636.625,77585.16772727272,sales & business development,True
+business intelligence analyst,120,120320.0,94650.0,140000.0,119586.02533333332,data & analytics,True
+business operations manager,86,133579.0,94900.0,167611.5,137313.14122093024,operations & management,True
+buyer,64,71750.0,58835.0,87125.0,75033.790625,supply chain & logistics,True
+caregiver,32,38235.0,32760.0,46800.0,44602.9375,personal services,True
+carpenter,27,65520.0,41600.0,77042.8,64608.31851851852,skilled trades,True
+case manager,155,59716.8,45125.0,80193.25,67742.921,public sector & social services,True
+cashier,100,34320.0,29510.0,41353.0,38377.279,retail,True
+certified nursing assistant,205,44720.0,37440.0,52124.8,46609.71658536586,healthcare - nursing,True
+chef,88,64250.0,44432.625,80000.0,65830.28295454546,hospitality & food service,True
+chemical engineer,24,90228.9,67080.0,123750.0,97178.8625,engineering,True
+chemist,59,75000.0,55640.0,91500.0,83325.06610169492,science & research,True
+civil engineer,161,106452.0,88400.0,127500.0,110685.92381987577,engineering,True
+civil engineering technician,45,71142.5,52000.0,90000.0,73286.21111111112,construction,True
+claims adjuster,165,70350.0,52750.0,88400.0,72761.83972727273,insurance,True
+clinical research associate,48,101900.0,70000.0,121885.0,108118.71250000001,healthcare - medical,True
+clinical research coordinator,85,74880.0,55806.4,100000.0,81324.17023529412,healthcare - medical,True
+cloud architect,63,156000.0,145600.0,185750.0,173668.7857142857,"it, cloud & infrastructure",True
+cloud engineer,93,135000.0,119600.0,150000.0,135618.20741935482,"it, cloud & infrastructure",True
+communications manager,87,118000.0,83750.0,156863.0,128125.39885057471,communications & media,True
+communications specialist,53,57500.0,47500.0,74880.0,67191.9816981132,communications & media,True
+compensation and benefits specialist,124,93225.0,64350.0,128125.0,101292.00923387097,human resources,True
+compliance manager,84,134690.0,104214.91500000001,195900.0,151532.92333333334,legal,True
+compliance specialist,144,84000.0,63064.5,115087.5,90988.76309027777,legal,True
+computer vision engineer,19,144707.5,117500.0,182000.0,153296.7105263158,artificial intelligence,True
+construction estimator,145,107500.0,92500.0,132500.0,112877.81506896552,construction,True
+construction manager,92,124900.0,98397.0,143890.0,131987.69945652175,construction,True
+construction project manager,179,114400.0,92500.0,135000.0,117039.9810055866,construction,True
+construction superintendent,125,110000.0,82500.0,130000.0,110143.92,construction,True
+construction worker,54,47756.8,40752.4,57200.0,49641.455555555556,skilled trades,True
+content marketing specialist,58,91590.0,68907.5,137000.0,107591.05344827585,marketing,True
+content writer,93,88400.0,63565.0,112500.0,94081.13978494624,communications & media,True
+controller,268,152500.0,125000.0,190625.0,167522.62210820895,accounting,True
+controls engineer,108,95000.0,82628.0,110000.0,99765.31537037037,engineering,True
+cook,56,37024.0,33072.0,41506.399999999994,38597.78035714286,hospitality & food service,True
+copywriter,31,93225.6,77020.0,119800.0,106711.14838709678,communications & media,True
+creative director,88,130700.0,94500.0,180608.75,139203.11931818182,design & creative,True
+credit analyst,76,96795.0,73700.0,138750.0,110617.63151315789,finance,True
+ct technologist,118,88712.0,34293.0,116740.0,83141.43906779661,healthcare - clinical,True
+customer service representative,396,41600.0,35360.0,50063.2,46882.77518939394,sales & business development,True
+customer success manager,150,103000.0,70312.5,131030.0,106798.95333333334,sales & business development,True
+cybersecurity analyst,134,117425.0,91260.0,142462.5,118428.99246268657,cybersecurity,True
+data analyst,242,99870.0,80000.0,130000.0,105907.99902892562,data & analytics,True
+data engineer,241,140400.0,119600.0,170000.0,149637.12356846474,data & analytics,True
+data entry clerk,117,43680.0,37440.0,54080.0,46405.90897435897,administration,True
+data scientist,118,161100.0,118626.375,192437.5,159816.72372881355,data & analytics,True
+database administrator,76,120320.0,105000.0,146900.0,126063.35394736842,data & analytics,True
+delivery driver,96,43680.0,35750.0,57746.25,48105.83541666667,supply chain & logistics,True
+dental assistant,64,45770.4,39260.0,50359.4,46455.6484375,healthcare - clinical,True
+dental hygienist,58,114400.0,91244.4,119600.0,111167.90689655172,healthcare - clinical,True
+dentist,48,225000.0,61800.0,263071.625,190326.14375000002,healthcare - medical,True
+design engineer,104,104500.0,82155.0,126250.0,110947.08942307693,engineering,True
+devops engineer,93,140000.0,115650.0,163900.0,140838.43548387097,"it, cloud & infrastructure",True
+digital marketing specialist,151,77500.0,59750.0,101315.0,89091.91854304635,marketing,True
+editor,61,73920.0,59280.0,93600.0,82849.01639344262,communications & media,True
+electrical engineer,199,115000.0,92490.75,140920.0,119261.31811557789,engineering,True
+electrical technician,60,66560.0,55620.0,81000.0,68785.085,maintenance & technical,True
+electrician,84,67600.0,57980.0,83250.0,73977.34523809524,skilled trades,True
+embedded software engineer,73,140400.0,120000.0,172787.5,148305.98630136985,software development,True
+energy analyst,18,81250.0,41830.0,100000.0,83615.91666666667,energy & utilities,True
+energy engineer,23,107500.0,77500.0,141130.0,109478.76086956522,energy & utilities,True
+environmental engineer,144,90929.5,69705.0,115000.0,94771.81590277777,engineering,True
+executive assistant,250,82500.0,65000.0,108230.0,91586.96748,administration,True
+field engineer,35,93600.0,72500.0,109600.0,91960.05142857142,engineering,True
+field service technician,161,60000.0,46950.0,76960.0,64674.66149068323,maintenance & technical,True
+financial advisor,83,80000.0,62450.0,113750.0,93117.76668674698,finance,True
+financial analyst,377,98800.0,80000.0,122730.0,104100.08326259947,finance,True
+financial consultant,89,67474.305,47860.8,109000.0,87655.53601123596,consulting,True
+fitness instructor,64,46248.8,38370.8,62888.525,52302.54375,personal services,True
+forklift operator,94,40950.0,37440.0,44720.0,43198.61276595745,supply chain & logistics,True
+front desk agent,130,41600.0,35388.6,49920.0,43750.32323076923,hospitality & food service,True
+frontend developer,66,135200.0,110000.0,150800.0,133027.24545454545,software development,True
+full stack developer,176,140000.0,119600.0,161200.0,148089.18130681818,software development,True
+game developer,25,135000.0,97500.0,175000.0,155152.12,software development,True
+general manager,263,65300.0,43070.0,106250.0,84838.83047528517,operations & management,True
+generative ai engineer,20,161650.0,151669.6625,203588.375,181383.5825,artificial intelligence,True
+government affairs specialist,51,84348.0,62500.0,127377.0,95423.8905882353,public sector & social services,True
+graphic designer,83,70720.0,57350.0,98000.0,80631.00240963856,design & creative,True
+hair stylist,19,49920.0,40560.0,60000.0,49194.98947368421,personal services,True
+healthcare administrator,51,81120.0,63468.25,132381.9875,91878.63411764706,healthcare - medical,True
+host,28,32760.0,29900.0,36509.2,34185.02857142857,hospitality & food service,True
+hotel manager,69,75000.0,56160.0,87000.0,82604.90355072463,hospitality & food service,True
+housekeeper,132,39000.0,35360.0,47840.0,46011.7446969697,hospitality & food service,True
+human resources assistant,46,49960.0,41600.0,57207.8,62674.69565217391,human resources,True
+human resources business partner,101,125000.0,98900.0,160000.0,140112.73663366336,human resources,True
+human resources coordinator,69,59280.0,49920.0,78078.0,68517.784057971,human resources,True
+human resources generalist,118,74720.0,60448.375,92745.0,80746.49593220338,human resources,True
+human resources manager,168,110000.0,92500.0,141967.5,118656.97190476191,human resources,True
+hvac technician,84,66280.0,50000.0,81623.625,72974.4430952381,maintenance & technical,True
+industrial designer,65,87500.0,70720.0,117500.0,98601.0476923077,design & creative,True
+industrial engineer,41,104300.0,87500.0,123876.0,107466.39024390244,engineering,True
+information security manager,87,152500.0,126500.0,186200.0,161000.30247126435,cybersecurity,True
+inside sales representative,164,53530.0,40000.0,70000.0,59492.598231707314,sales & business development,True
+installer,80,52250.0,44720.0,59930.0,55814.467500000006,skilled trades,True
+instructor,45,72800.0,54080.0,104000.0,79042.51533333333,education,True
+insurance agent,116,59750.0,45000.0,95962.5,76163.25086206896,insurance,True
+insurance underwriter,39,95000.0,61250.0,143500.0,114016.92307692308,insurance,True
+interior designer,68,70000.0,52000.0,88125.0,77369.21176470589,design & creative,True
+inventory specialist,60,47216.0,40560.0,61856.6,54278.49833333333,supply chain & logistics,True
+investment analyst,141,112500.0,77958.4,157500.0,126672.10992907801,finance,True
+it manager,150,141250.0,115000.0,180000.0,151303.81843333333,"it, cloud & infrastructure",True
+it support specialist,263,62400.0,48880.0,77750.0,70006.6410646388,"it, cloud & infrastructure",True
+journalist,23,76000.0,60004.799999999996,107930.0,96040.41739130435,communications & media,True
+laboratory manager,45,122500.0,85000.0,143863.19999999998,118710.91266666667,science & research,True
+laboratory technician,134,49920.0,41600.0,64901.2,55782.03358208955,science & research,True
+land surveyor,56,79558.0,60000.0,98904.0,83289.4892857143,construction,True
+learning and development specialist,154,93600.0,67525.0,124350.0,99340.89957792209,human resources,True
+leasing consultant,53,46800.0,38480.0,60000.0,53374.64150943396,real estate,True
+legal assistant,136,64480.0,51000.0,77500.0,66905.69852941176,legal,True
+legal counsel,125,192400.0,150500.0,231500.0,192057.21456,legal,True
+licensed practical nurse,216,67277.59999999999,58130.0,73442.20000000001,66854.98055555556,healthcare - nursing,True
+licensed therapist,177,81244.8,60320.0,129272.0,100611.82463276837,healthcare - clinical,True
+line cook,53,39291.2,36088.0,45531.2,41097.4641509434,hospitality & food service,True
+logistics coordinator,103,49400.0,42380.0,57371.6,55308.263592233016,supply chain & logistics,True
+logistics manager,65,92500.0,74843.5,126100.0,105416.68000000001,supply chain & logistics,True
+machine learning engineer,73,174500.0,139360.0,200000.0,175425.1301369863,artificial intelligence,True
+machine learning scientist,34,179100.0,135687.5,198375.0,168030.0294117647,artificial intelligence,True
+machine operator,124,43456.4,38542.399999999994,49920.0,45989.08387096775,manufacturing & production,True
+machinist,111,60000.0,45822.4,70720.0,62473.10990990991,skilled trades,True
+maintenance manager,94,103750.0,74005.0,125045.0,102752.87728723403,maintenance & technical,True
+maintenance supervisor,80,70729.20000000001,57425.0,91375.0,75409.20625,maintenance & technical,True
+maintenance technician,256,57433.2,47840.0,67600.0,59804.935546875,maintenance & technical,True
+management consultant,56,130700.0,89400.0,160512.5,133369.6517857143,consulting,True
+manufacturing engineer,107,102500.0,87950.0,135000.0,112034.61121495327,engineering,True
+manufacturing technician,111,48110.4,41600.0,58983.6,53656.65135135135,manufacturing & production,True
+market research analyst,37,110000.0,70000.0,156000.0,111025.36486486487,marketing,True
+marketing analyst,50,94445.0,70000.0,110180.0,97288.2022,data & analytics,True
+marketing coordinator,155,51250.0,42820.0,62500.0,56449.61096774193,marketing,True
+marketing manager,245,114400.0,85000.0,162825.0,132370.6697142857,marketing,True
+marketing specialist,63,67412.79999999999,54040.0,87950.0,74021.33174603175,marketing,True
+material handler,100,42099.2,38745.200000000004,48528.95,48177.545,supply chain & logistics,True
+mechanic,141,61880.0,52000.0,74880.0,65990.48560283688,skilled trades,True
+mechanical engineer,152,109600.0,89305.0,139587.5,115946.04868421052,engineering,True
+mechanical technician,18,65260.0,57495.0,73286.2,66345.56111111112,maintenance & technical,True
+medical assistant,153,46602.4,41600.0,53040.0,49413.58366013072,healthcare - clinical,True
+medical director,132,206350.0,146822.875,255130.875,203048.37852272726,healthcare - medical,True
+medical technologist,77,71219.2,59280.0,94608.8,79286.76623376623,healthcare - clinical,True
+merchandising manager,60,68750.0,54250.0,95950.0,86635.685,retail,True
+merchandising specialist,79,41288.0,36244.0,45812.0,44262.99240506329,retail,True
+mlops engineer,8,184050.0,168750.0,215250.0,191200.0,artificial intelligence,False
+mobile developer,43,145600.0,117300.0,177497.0,150787.53023255814,software development,True
+mortgage loan officer,86,56788.4,48086.37500000001,100000.0,78698.46395348838,finance,True
+network engineer,179,114400.0,94600.0,144430.0,122133.33575418995,"it, cloud & infrastructure",True
+nlp engineer,7,162200.0,142237.5,190500.0,157525.0,artificial intelligence,False
+nurse manager,160,103250.0,86455.0,129313.6,110094.05865625001,healthcare - nursing,True
+nurse practitioner,222,120096.25,97565.0,145549.46875,129307.71387387387,healthcare - nursing,True
+occupational therapist,95,96179.19999999998,77500.0,112294.0,93891.44463157895,healthcare - clinical,True
+office manager,119,55000.0,46775.0,71619.6,64978.96109243698,administration,True
+operations analyst,107,78000.0,63025.0,97500.0,82464.7046728972,data & analytics,True
+operations coordinator,63,50000.0,43368.0,61950.0,52812.69206349207,operations & management,True
+operations manager,159,95000.0,68000.0,126350.0,100433.30522012578,operations & management,True
+operations specialist,72,57870.0,44997.6,70000.0,63635.48888888889,operations & management,True
+outside sales representative,169,80000.0,63500.0,100000.0,85935.41153846154,sales & business development,True
+package handler,104,37544.0,35334.0,41860.0,39941.446153846155,supply chain & logistics,True
+paralegal,213,72500.0,60205.0,92500.0,83528.83990610328,legal,True
+patient care technician,69,46675.2,41277.6,53175.2,47763.81565217391,healthcare - clinical,True
+payroll specialist,120,70000.0,57200.0,90000.0,78711.93916666666,accounting,True
+penetration tester,17,125000.0,105000.0,156000.0,129935.58823529411,cybersecurity,True
+people operations specialist,52,82128.6,59489.8,131625.0,100252.47307692307,human resources,True
+personal trainer,10,47320.0,42450.0,56415.0,51980.0,personal services,True
+pharmacist,45,130520.0,124800.0,139360.0,124693.53777777778,healthcare - clinical,True
+pharmacy technician,51,42577.6,38168.0,46992.4,45005.490196078434,healthcare - clinical,True
+phlebotomist,66,43217.2,38662.0,47798.4,44808.1696969697,healthcare - clinical,True
+physical therapist,167,95000.0,72800.0,118124.0,98082.66946107785,healthcare - clinical,True
+physician,207,225000.0,118822.5,300000.0,217975.508647343,healthcare - medical,True
+physician assistant,52,147120.0,135000.0,171950.0,156677.4651923077,healthcare - clinical,True
+plumber,19,65520.0,56492.8,79552.0,66544.8,skilled trades,True
+portfolio manager,59,127000.0,108132.5,175000.0,141609.80788135593,finance,True
+power systems engineer,84,136200.0,109375.0,165454.75,138139.49880952382,energy & utilities,True
+process engineer,85,108000.0,90000.0,125000.0,112260.53764705881,engineering,True
+procurement manager,136,120000.0,97500.0,140000.0,125012.1044117647,supply chain & logistics,True
+procurement specialist,125,77188.8,60320.0,98800.0,81808.5344,supply chain & logistics,True
+product analyst,36,87500.0,66500.0,122450.0,108471.31388888888,data & analytics,True
+product designer,56,119417.5,74970.0,171362.5,130029.33571428571,design & creative,True
+product manager,265,160160.0,130000.0,197000.0,166935.43903773584,product & project management,True
+product marketing manager,97,137300.0,110000.0,181545.0,147062.21855670103,marketing,True
+product owner,42,135000.0,119850.0,153215.0,135812.6,product & project management,True
+production manager,97,88755.0,70000.0,132500.0,99156.43345360825,manufacturing & production,True
+production supervisor,74,75000.0,63765.0,88587.5,80004.37837837837,manufacturing & production,True
+production worker,179,40040.0,36540.4,45926.399999999994,43483.45083798883,manufacturing & production,True
+professor,25,51206.48,46000.0,83864.0,72769.49440000001,education,True
+program coordinator,171,59280.0,46421.2,73828.5,64673.482192982454,public sector & social services,True
+program manager,266,138800.0,104625.0,171600.0,139376.5187218045,product & project management,True
+project coordinator,141,71760.0,55225.0,88500.0,74684.78099290779,product & project management,True
+project engineer,225,112500.0,91250.0,136500.0,118212.15128888888,product & project management,True
+project manager,476,119600.0,93600.0,140000.0,119518.39382352942,product & project management,True
+property manager,118,71500.0,57912.399999999994,95000.0,81791.72114406781,real estate,True
+psychologist,83,112320.0,79690.0,133938.0,113511.5643373494,healthcare - clinical,True
+public policy analyst,38,86700.0,76788.0,104987.5,90377.43421052632,public sector & social services,True
+public relations specialist,37,70000.0,45000.0,108500.0,82717.31081081081,communications & media,True
+qa engineer,204,101639.20000000001,70875.0,127605.0,105270.11958333333,software development,True
+quality engineer,180,95590.0,80000.0,123962.5,102741.21722222223,engineering,True
+quality inspector,115,57480.8,44720.0,71325.0,61191.82608695652,manufacturing & production,True
+radiologic technologist,99,69430.40000000001,44111.6,107120.0,80376.10550505051,healthcare - clinical,True
+real estate agent,40,133750.0,69937.5,187500.0,159528.3625,real estate,True
+real estate analyst,48,95360.0,73995.88625000001,150000.0,114049.85989583335,real estate,True
+receptionist,103,42640.0,36920.0,47840.0,43546.99029126213,administration,True
+recruiter,110,57500.0,49940.0,74450.0,63457.49363636364,human resources,True
+registered nurse,759,101888.8,84265.5,119584.4,101710.51301054019,healthcare - nursing,True
+renewable energy engineer,45,137500.0,90000.0,160000.0,131886.18444444443,energy & utilities,True
+research assistant,75,50000.0,43570.8,62038.5,57024.49480000001,science & research,True
+research associate,88,72850.0,60000.0,101806.25,90781.61079545454,science & research,True
+research scientist,93,115000.0,85000.0,153000.0,126139.91440860214,science & research,True
+respiratory therapist,57,70813.6,42264.0,98800.0,82307.5543859649,healthcare - clinical,True
+restaurant manager,120,63482.299999999996,47091.2,80000.0,67348.6075,hospitality & food service,True
+retail sales associate,328,34060.0,31200.0,39124.8,36307.10274390244,retail,True
+retail supervisor,149,41600.0,37440.0,54525.0,52845.27798657718,retail,True
+risk analyst,104,120050.0,93080.0,161000.0,128144.31192307692,finance,True
+sales consultant,131,75000.0,49960.0,122400.0,94924.76839694657,sales & business development,True
+sales development representative,122,60000.0,50000.0,100000.0,77476.28606557377,sales & business development,True
+sales manager,343,110000.0,75750.0,155500.0,124020.50934402332,sales & business development,True
+sales representative,218,65000.0,50000.0,85000.0,74865.04816513762,sales & business development,True
+school counselor,49,53050.40000000001,39520.0,81500.0,69255.14551020408,education,True
+scrum master,41,127000.0,115000.0,150800.0,132128.44634146342,product & project management,True
+security architect,42,175450.0,154491.5,191000.0,171651.7273809524,cybersecurity,True
+security engineer,89,140400.0,124800.0,170000.0,147512.73174157302,cybersecurity,True
+security officer,166,44265.545,37440.0,58380.399999999994,51489.78951807229,security,True
+security supervisor,80,74750.0,54509.0,108612.5,81586.25175,security,True
+seo specialist,34,73900.0,65910.0,132062.5,94047.35294117648,marketing,True
+server,52,36608.0,31902.0,41600.0,40403.553846153845,hospitality & food service,True
+service technician,80,58125.6,43983.5,71801.59999999999,61552.34825,maintenance & technical,True
+site reliability engineer,69,148450.0,130000.0,187116.8,161598.7015942029,"it, cloud & infrastructure",True
+site supervisor,55,57400.0,47450.0,101250.0,77697.2029090909,construction,True
+social media specialist,79,65000.0,52000.0,87500.0,72500.21139240506,marketing,True
+social worker,94,78903.20000000001,62579.0,101660.0,82838.11414893618,public sector & social services,True
+software engineer,660,137910.0,107995.0,165800.0,142267.41840151514,software development,True
+software tester,81,102500.0,82273.7,128960.0,105318.67777777778,software development,True
+solutions architect,179,154510.0,128750.0,180000.0,156529.7711452514,"it, cloud & infrastructure",True
+special education teacher,146,70468.07,58655.0,81450.0,71618.07455479453,education,True
+sports coach,73,62300.0,43680.0,90000.0,80287.89178082191,personal services,True
+staff accountant,436,80000.0,67575.0,95000.0,81462.63251146789,accounting,True
+store manager,119,70000.0,49800.0,84500.0,70179.81121848739,retail,True
+strategy consultant,80,159895.0,119650.0,197733.75,170389.90625,consulting,True
+supply chain analyst,62,70360.0,56420.0,95000.0,75787.8322580645,supply chain & logistics,True
+supply chain manager,74,111675.0,83125.0,143175.0,122178.04999999999,supply chain & logistics,True
+surgeon,43,71760.0,56108.0,85560.8,112509.16046511629,healthcare - medical,True
+systems administrator,215,109200.0,90000.0,124800.0,108568.28397674419,"it, cloud & infrastructure",True
+talent acquisition specialist,108,85000.0,60000.0,130000.0,100642.81018518518,human resources,True
+tax accountant,88,81250.0,69000.0,95625.0,83765.8659090909,accounting,True
+tax manager,192,135000.0,105030.0,155250.0,136604.478515625,accounting,True
+teacher,76,46800.0,40484.375,65962.5,55436.12289473684,education,True
+teaching assistant,40,39520.0,33477.6,47075.600000000006,45328.7685,education,True
+technical support specialist,140,62500.0,49920.0,85971.6,70389.395,"it, cloud & infrastructure",True
+technology consultant,87,122985.0,85250.0,145300.0,121376.03908045977,consulting,True
+treasury analyst,77,99405.0,70000.0,136400.0,113769.03655844156,finance,True
+truck driver,187,54090.4,44720.0,66924.0,58198.62272727273,supply chain & logistics,True
+ui designer,16,141125.0,102375.0,168525.0,131226.266875,design & creative,True
+underwriter,35,110000.0,70200.0,139125.0,106309.98285714285,finance,True
+utility technician,65,41600.0,34840.0,52353.600000000006,49925.47538461538,energy & utilities,True
+ux designer,86,124331.25,107850.0,156687.5,133084.6738372093,design & creative,True
+veterinarian,158,48880.0,38480.0,117500.0,80713.27278481012,healthcare - medical,True
+warehouse associate,317,41600.0,37856.0,45760.0,42900.65741324921,supply chain & logistics,True
+warehouse manager,46,79599.1,70000.0,89375.0,80962.18695652173,supply chain & logistics,True
+warehouse supervisor,57,60000.0,48880.0,71050.0,62503.46052631579,supply chain & logistics,True
+web designer,18,104290.0,74880.0,123125.0,103036.05555555556,design & creative,True
+web developer,37,115000.0,93600.0,130000.0,108760.0,software development,True
+welder,58,53549.6,45760.0,73080.79999999999,60255.33275862069,skilled trades,True
