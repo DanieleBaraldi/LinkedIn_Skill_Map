@@ -1,0 +1,48 @@
+kind,top_members,name
+skill_community,bls · nursing · patient care,Patient care
+skill_community,budget management · engineering · project management,Engineering & projects
+skill_community,java · python · sql,Software & data
+skill_community,negotiation · sales · travel,Sales & business development
+skill_community,bending · lifting · standing,Physical requirements
+skill_community,inventory management · merchandising · retail experience,Retail & merchandising
+skill_community,ability to work in a fastpaced environment · attention to detail · team player,Work attitude
+skill_community,food safety · scheduling · training,Hiring & scheduling
+skill_community,accounting · budgeting · team leadership,Finance & accounting
+skill_community,analytical skills · interpersonal skills · organizational skills,Communication & office skills
+skill_community,cash handling · fastpaced environment · supervisory experience,Cash handling & store work
+skill_community,adaptability · flexibility · multitasking,Adaptability
+skill_community,cpr · documentation · patient education,Clinical care
+skill_community,coaching · conflict resolution · team management,Team leadership
+skill_community,excel · microsoft word · powerpoint,MS Office tools
+skill_community,data analysis · regulatory compliance · reporting,Analysis & reporting
+skill_community,collaboration · education · research,Research & teaching
+skill_community,critical thinking · empathy · professionalism,Professional values
+skill_community,quality control · safety · troubleshooting,Safety & quality
+skill_community,decision making · management · supervision,Management & compliance
+skill_community,case management · counseling · social work,Social work & counseling
+skill_community,assessment · evaluation · planning,Planning & evaluation
+skill_community,food handling · food preparation · sanitation,Food preparation
+skill_community,data entry · microsoft office · public speaking,Office administration
+skill_community,electrical · hvac · plumbing,Trades (HVAC & plumbing)
+skill_community,diversity · equity · inclusion,Diversity & inclusion
+skill_community,active listening · stress management · time management,Stress & time management
+skill_community,barber license · cosmetology license,Beauty licences
+skill_community,cashier · stocker,Cashier & stocking
+role_cluster,account executive · account manager · attorney,"Sales, legal & accounts"
+role_cluster,academic advisor · learning and development specialist · marketing manager,"Marketing, training & programs"
+role_cluster,construction project manager · construction superintendent · project engineer,Construction & engineering projects
+role_cluster,nurse practitioner · physician · registered nurse,Nursing & physicians
+role_cluster,cybersecurity analyst · embedded software engineer · software engineer,Software & security engineering
+role_cluster,maintenance technician · medical technologist · quality inspector,Technicians & maintenance
+role_cluster,chef · hair stylist · host,Food service & personal care
+role_cluster,customer service representative · general manager · restaurant manager,Retail & restaurant management
+role_cluster,auditor · financial analyst · staff accountant,Accounting & finance
+role_cluster,administrative assistant · executive assistant · office manager,Administration & office support
+role_cluster,business analyst · business intelligence analyst · data analyst,Data & business analysis
+role_cluster,case manager · licensed therapist · psychologist,"Therapy, counseling & social work"
+role_cluster,maintenance supervisor · production supervisor · sports coach,Production & operations supervision
+role_cluster,program manager · project manager · solutions architect,Project & IT management
+role_cluster,civil engineer · electrical engineer · mechanical engineer,"Civil, electrical & mechanical engineering"
+role_cluster,backend developer · data engineer · full stack developer,Developers & data engineering
+role_cluster,automation engineer · network engineer · systems administrator,IT infrastructure
+role_cluster,instructor · professor · special education teacher,Teaching
