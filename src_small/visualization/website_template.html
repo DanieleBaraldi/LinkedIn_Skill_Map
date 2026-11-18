@@ -611,6 +611,7 @@ function makeExplorer(host, cfg) {
 }
 
 function renderSkillMap() {
+  document.getElementById("max-prev").textContent = DATA.text.maxPrev;
   const S = DATA.skills, maxP = Math.max(...S.nodes.map(n => n.p));
   makeExplorer(document.getElementById("skill-explorer"), {
     key: "sk", item: "skill", placeholder: "e.g. python, nursing, sales", legendTitle: "Skill communities", aria: "Skill co-occurrence network",
