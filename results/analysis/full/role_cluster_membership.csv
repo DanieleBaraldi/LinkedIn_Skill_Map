@@ -1,0 +1,292 @@
+standardized_role,role_cluster
+automotive technician,0
+buyer,0
+carpenter,0
+chemical engineer,0
+construction estimator,0
+construction manager,0
+construction project manager,0
+construction superintendent,0
+construction worker,0
+controls engineer,0
+energy engineer,0
+environmental engineer,0
+field engineer,0
+field service technician,0
+industrial engineer,0
+installer,0
+land surveyor,0
+manufacturing engineer,0
+process engineer,0
+procurement manager,0
+procurement specialist,0
+project coordinator,0
+project engineer,0
+project manager,0
+quality engineer,0
+renewable energy engineer,0
+service technician,0
+supply chain manager,0
+brand manager,1
+business consultant,1
+business operations manager,1
+communications manager,1
+communications specialist,1
+content marketing specialist,1
+copywriter,1
+creative director,1
+editor,1
+government affairs specialist,1
+graphic designer,1
+it manager,1
+legal counsel,1
+management consultant,1
+marketing coordinator,1
+marketing manager,1
+marketing specialist,1
+product designer,1
+product manager,1
+product marketing manager,1
+program manager,1
+public policy analyst,1
+public relations specialist,1
+social media specialist,1
+strategy consultant,1
+technology consultant,1
+account executive,2
+account manager,2
+banker,2
+business development manager,2
+business development representative,2
+claims adjuster,2
+customer success manager,2
+financial advisor,2
+financial consultant,2
+inside sales representative,2
+insurance agent,2
+insurance underwriter,2
+leasing consultant,2
+mortgage loan officer,2
+outside sales representative,2
+property manager,2
+real estate agent,2
+recruiter,2
+sales consultant,2
+sales development representative,2
+sales manager,2
+sales representative,2
+talent acquisition specialist,2
+tax accountant,2
+underwriter,2
+ai engineer,3
+ai researcher,3
+analytics engineer,3
+cloud architect,3
+cloud engineer,3
+computer vision engineer,3
+data scientist,3
+database administrator,3
+embedded software engineer,3
+game developer,3
+machine learning scientist,3
+mobile developer,3
+nlp engineer,3
+penetration tester,3
+security architect,3
+security engineer,3
+software engineer,3
+ui designer,3
+ux designer,3
+web designer,3
+web developer,3
+actuary,4
+automation engineer,4
+business analyst,4
+business intelligence analyst,4
+cybersecurity analyst,4
+data analyst,4
+information security manager,4
+market research analyst,4
+marketing analyst,4
+mlops engineer,4
+network engineer,4
+operations analyst,4
+product analyst,4
+product owner,4
+scrum master,4
+seo specialist,4
+site reliability engineer,4
+software tester,4
+solutions architect,4
+systems administrator,4
+allied health professional,5
+certified nursing assistant,5
+ct technologist,5
+dental assistant,5
+dental hygienist,5
+dentist,5
+licensed practical nurse,5
+medical assistant,5
+nurse manager,5
+nurse practitioner,5
+occupational therapist,5
+patient care technician,5
+physical therapist,5
+physician,5
+physician assistant,5
+radiologic technologist,5
+registered nurse,5
+respiratory therapist,5
+surgeon,5
+veterinarian,5
+assembly technician,6
+chemist,6
+electrical technician,6
+electrician,6
+hvac technician,6
+it support specialist,6
+laboratory technician,6
+machine operator,6
+machinist,6
+maintenance technician,6
+manufacturing technician,6
+mechanic,6
+mechanical technician,6
+medical technologist,6
+plumber,6
+production worker,6
+qa engineer,6
+quality inspector,6
+technical support specialist,6
+welder,6
+academic advisor,7
+attorney,7
+caregiver,7
+fitness instructor,7
+human resources business partner,7
+human resources generalist,7
+human resources manager,7
+instructor,7
+journalist,7
+learning and development specialist,7
+personal trainer,7
+professor,7
+program coordinator,7
+security officer,7
+security supervisor,7
+special education teacher,7
+sports coach,7
+teacher,7
+teaching assistant,7
+administrative assistant,8
+administrative coordinator,8
+data entry clerk,8
+executive assistant,8
+front desk agent,8
+hair stylist,8
+healthcare administrator,8
+human resources assistant,8
+human resources coordinator,8
+legal assistant,8
+logistics coordinator,8
+office manager,8
+operations coordinator,8
+operations specialist,8
+paralegal,8
+pharmacy technician,8
+phlebotomist,8
+receptionist,8
+barista,9
+bartender,9
+chef,9
+cook,9
+delivery driver,9
+forklift operator,9
+host,9
+housekeeper,9
+line cook,9
+material handler,9
+package handler,9
+server,9
+truck driver,9
+utility technician,9
+warehouse associate,9
+general manager,10
+hotel manager,10
+inventory specialist,10
+laboratory manager,10
+logistics manager,10
+maintenance manager,10
+maintenance supervisor,10
+operations manager,10
+production manager,10
+production supervisor,10
+restaurant manager,10
+site supervisor,10
+warehouse manager,10
+warehouse supervisor,10
+biologist,11
+compensation and benefits specialist,11
+compliance manager,11
+compliance specialist,11
+digital marketing specialist,11
+energy analyst,11
+people operations specialist,11
+research assistant,11
+research associate,11
+research scientist,11
+risk analyst,11
+supply chain analyst,11
+assistant operations manager,12
+assistant store manager,12
+beautician,12
+cashier,12
+customer service representative,12
+merchandising manager,12
+merchandising specialist,12
+retail sales associate,12
+retail supervisor,12
+store manager,12
+behavior analyst,13
+case manager,13
+clinical research associate,13
+clinical research coordinator,13
+licensed therapist,13
+medical director,13
+pharmacist,13
+psychologist,13
+school counselor,13
+social worker,13
+accountant,14
+accounting manager,14
+assistant controller,14
+auditor,14
+bookkeeper,14
+controller,14
+financial analyst,14
+staff accountant,14
+tax manager,14
+civil engineer,15
+civil engineering technician,15
+content writer,15
+design engineer,15
+electrical engineer,15
+industrial designer,15
+interior designer,15
+mechanical engineer,15
+power systems engineer,15
+accounts payable specialist,16
+accounts receivable specialist,16
+credit analyst,16
+investment analyst,16
+payroll specialist,16
+portfolio manager,16
+real estate analyst,16
+treasury analyst,16
+backend developer,17
+data engineer,17
+devops engineer,17
+frontend developer,17
+full stack developer,17
+generative ai engineer,17
+machine learning engineer,17

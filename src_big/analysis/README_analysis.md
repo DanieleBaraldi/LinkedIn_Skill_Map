@@ -14,6 +14,7 @@ classified CSV from preprocessing, with `job_link`, `standardized_role`,
 | `role_family_analysis.py` | Compare canonical role families and the roles within them. |
 | `run_analysis.py` | Configure and run the stages, then optionally export the results. |
 | `validation.py` | Check that the results hold across samples and against a skill-level baseline. |
+| `tuning.py` | Compare skill-graph parameter combinations on the validation samples and apply the agreed selection rule. |
 
 Use the Python environment from the notebooks. The core command uses NumPy,
 pandas and NetworkX with Louvain support. The optional family analysis also
@@ -62,13 +63,35 @@ pair. Skill communities pass when the median ARI on shared skills is at least
 ARI and as the overlap of each role's three nearest neighbours. It also
 compares each role's nearest neighbours under community-profile cosine with
 cosine over individual skills. `skill_level_baseline.csv` lists the roles
-where the two disagree most first.
+where the two disagree most first. The project keeps community profiles and
+reports this comparison as a limitation (`docs/adr/0004`).
+
+## Tune the skill-graph parameters
+
+```powershell
+python src_big/analysis/tuning.py --output results/analysis/tuning_100000
+```
+
+This runs every combination of minimum support, minimum lift, maximum
+prevalence and skill resolution on the three validation samples of 100,000
+postings. For each combination it reports:
+
+- sample and seed stability of the skill communities;
+- their number and size;
+- the stability of role neighbours;
+- the share of neighbours in the same role family.
+
+It then applies the selection rule written at the top of `tuning.py`. Results
+are appended one combination at a time, so rerunning the same command after an
+interruption resumes.
 
 ## Outputs
 
 Omit `--output` for a console summary. With `--output`, supply a new
 directory for the CSV tables, GEXF graphs and `run.json` manifest. The
-manifest records the sample, cutoffs and seeds. Add
+manifest records the sample, cutoffs and seeds. `skill_prevalence.csv.gz`
+lists every skill seen in the data and is compressed to stay under GitHub's
+file size limit; `pd.read_csv` reads it directly. Add
 `--family "data & analytics"` to include that family's comparison tables and
 figure. Choose a different output directory for each run.
 

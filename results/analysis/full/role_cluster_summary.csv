@@ -1,0 +1,19 @@
+role_cluster,n_roles,n_internal_edges,internal_weight_share,top_roles,top_shared_skills
+0,28,54,0.8452604769001771,renewable energy engineer | construction manager | land surveyor | project manager | manufacturing engineer,project management | engineering | analytical skills | excel | data analysis
+1,26,53,0.8431734151753477,product marketing manager | management consultant | content marketing specialist | public relations specialist | business consultant,project management | collaboration | data analysis | organizational skills | analytical skills
+2,25,54,0.916329317526502,sales development representative | outside sales representative | insurance underwriter | account executive | inside sales representative,sales | negotiation | business development | interpersonal skills | organizational skills
+3,21,41,0.8943829491922789,software engineer | ai engineer | ui designer | machine learning scientist | ai researcher,python | java | project management | sql | collaboration
+4,20,33,0.8077043693055748,seo specialist | business analyst | site reliability engineer | market research analyst | automation engineer,project management | data analysis | analytical skills | sql | python
+5,20,45,0.959697774783336,physician assistant | surgeon | nurse practitioner | certified nursing assistant | registered nurse,patient care | bls | cpr | interpersonal skills | collaboration
+6,20,40,0.8538949528499297,manufacturing technician | machinist | assembly technician | machine operator | welder,troubleshooting | safety | quality control | quality assurance | maintenance
+7,19,34,0.8283453592209817,instructor | special education teacher | academic advisor | teacher | learning and development specialist,interpersonal skills | collaboration | organizational skills | teaching | education
+8,18,34,0.7871100786963505,administrative coordinator | administrative assistant | operations coordinator | office manager | human resources assistant,organizational skills | excel | multitasking | interpersonal skills | organization
+9,15,28,0.8744444740321572,server | cook | warehouse associate | line cook | forklift operator,lifting | safety | food preparation | multitasking | food safety
+10,14,24,0.6885157237630467,operations manager | production supervisor | warehouse supervisor | production manager | maintenance manager,training | scheduling | inventory management | interpersonal skills | organizational skills
+11,12,19,0.7050271446749635,compliance specialist | compliance manager | risk analyst | compensation and benefits specialist | research associate,data analysis | project management | analytical skills | excel | collaboration
+12,10,23,0.8834702471628317,assistant store manager | retail supervisor | store manager | customer service representative | merchandising manager,merchandising | sales | inventory management | retail | retail experience
+13,10,17,0.9443339821951816,psychologist | licensed therapist | pharmacist | clinical research coordinator | medical director,collaboration | interpersonal skills | social work | counseling | data analysis
+14,9,17,0.9444127017728753,assistant controller | controller | accounting manager | staff accountant | accountant,accounting | financial reporting | budgeting | excel | financial analysis
+15,9,17,0.851849442549538,electrical engineer | civil engineer | mechanical engineer | design engineer | industrial designer,project management | autocad | design | revit | collaboration
+16,8,15,0.8829476625846485,investment analyst | credit analyst | real estate analyst | accounts payable specialist | treasury analyst,analytical skills | excel | accounting | data analysis | organizational skills
+17,7,13,0.8680851856190561,full stack developer | frontend developer | generative ai engineer | machine learning engineer | devops engineer,aws | java | python | agile | sql

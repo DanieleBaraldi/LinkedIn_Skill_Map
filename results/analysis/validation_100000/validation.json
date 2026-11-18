@@ -1,0 +1,20 @@
+{
+  "input_rows": 1251534,
+  "eligible_rows": 1251534,
+  "unclassified_rows": 98624,
+  "sample_size": 100000,
+  "sample_seeds": [
+    42,
+    7,
+    2024
+  ],
+  "skill_ari_median": 0.7261282353991607,
+  "skill_ari_bar": 0.6,
+  "skill_communities_pass": true,
+  "role_cluster_ari_median": 0.4424917165237228,
+  "neighbour_overlap_mean": 0.4770965497764829,
+  "skill_neighbour_overlap_mean": 0.6881615109623292,
+  "baseline_reference_seed": 42,
+  "baseline_mean_overlap": 0.47435897435897434,
+  "baseline_roles_no_shared_neighbour": 40
+}

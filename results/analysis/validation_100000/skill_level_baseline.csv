@@ -1,0 +1,287 @@
+standardized_role,n_postings,overlap,community_neighbours,skill_neighbours
+nurse manager,1681,0.0,occupational therapist | physical therapist | physician assistant,nurse practitioner | registered nurse | licensed practical nurse
+software engineer,862,0.0,embedded software engineer | data engineer | penetration tester,full stack developer | site reliability engineer | backend developer
+civil engineer,699,0.0,mechanical engineer | electrical engineer | power systems engineer,civil engineering technician | project engineer | land surveyor
+quality inspector,600,0.0,mechanical technician | technical support specialist | it support specialist,quality engineer | qa engineer | chemist
+financial analyst,540,0.0,staff accountant | accountant | bookkeeper,controller | assistant controller | accounting manager
+mechanical engineer,526,0.0,electrical engineer | civil engineer | industrial designer,design engineer | manufacturing engineer | process engineer
+property manager,493,0.0,financial consultant | portfolio manager | customer success manager,hotel manager | office manager | marketing coordinator
+quality engineer,433,0.0,chemist | risk analyst | process engineer,qa engineer | quality inspector | laboratory manager
+banker,361,0.0,automotive technician | service technician | leasing consultant,financial advisor | sales representative | cashier
+solutions architect,336,0.0,technology consultant | automation engineer | scrum master,cloud architect | creative director | it manager
+security officer,255,0.0,claims adjuster | personal trainer | insurance underwriter,security supervisor | caregiver | fitness instructor
+chemist,226,0.0,quality engineer | risk analyst | compliance manager,biologist | research scientist | research associate
+marketing manager,220,0.0,strategy consultant | management consultant | marketing specialist,brand manager | digital marketing specialist | communications manager
+pharmacist,217,0.0,nurse manager | pharmacy technician | occupational therapist,physician assistant | medical director | physician
+compliance manager,195,0.0,chemist | biologist | business operations manager,compliance specialist | risk analyst | environmental engineer
+risk analyst,166,0.0,chemist | quality engineer | qa engineer,compliance manager | program manager | information security manager
+content writer,165,0.0,project coordinator | civil engineering technician | design engineer,editor | communications specialist | content marketing specialist
+truck driver,147,0.0,front desk agent | banker | construction worker,delivery driver | caregiver | automotive technician
+carpenter,140,0.0,field engineer | construction manager | construction superintendent,construction worker | utility technician | maintenance supervisor
+digital marketing specialist,124,0.0,strategy consultant | credit analyst | tax manager,marketing manager | compensation and benefits specialist | operations analyst
+field engineer,113,0.0,construction manager | carpenter | procurement manager,project engineer | maintenance manager | controls engineer
+technical support specialist,97,0.0,quality inspector | qa engineer | risk analyst,it support specialist | systems administrator | network engineer
+devops engineer,95,0.0,full stack developer | machine learning engineer | web developer,backend developer | cloud engineer | site reliability engineer
+electrical technician,93,0.0,machinist | assembly technician | mechanical technician,mechanic | electrician | it support specialist
+merchandising specialist,81,0.0,warehouse associate | retail sales associate | inventory specialist,merchandising manager | assistant store manager | store manager
+public policy analyst,78,0.0,social media specialist | government affairs specialist | management consultant,research scientist | research associate | research assistant
+energy engineer,70,0.0,land surveyor | construction estimator | project manager,environmental engineer | project engineer | process engineer
+social media specialist,70,0.0,management consultant | public policy analyst | biologist,marketing manager | digital marketing specialist | content marketing specialist
+business development representative,62,0.0,outside sales representative | sales manager | sales consultant,business development manager | account executive | sales development representative
+industrial engineer,60,0.0,environmental engineer | project coordinator | program manager,process engineer | manufacturing engineer | business analyst
+web developer,59,0.0,devops engineer | mobile developer | software engineer,frontend developer | web designer | ui designer
+computer vision engineer,46,0.0,ai engineer | cloud architect | site reliability engineer,machine learning scientist | embedded software engineer | penetration tester
+people operations specialist,46,0.0,program coordinator | human resources coordinator | administrative coordinator,logistics manager | business analyst | operations specialist
+chemical engineer,45,0.0,procurement specialist | procurement manager | field engineer,process engineer | manufacturing engineer | energy engineer
+delivery driver,43,0.0,cashier | retail sales associate | housekeeper,truck driver | warehouse associate | automotive technician
+ai engineer,36,0.0,computer vision engineer | machine learning scientist | cloud architect,machine learning engineer | generative ai engineer | data engineer
+business consultant,34,0.0,marketing manager | recruiter | talent acquisition specialist,business development manager | financial advisor | mortgage loan officer
+ai researcher,28,0.0,software engineer | data engineer | nlp engineer,machine learning scientist | computer vision engineer | data scientist
+nlp engineer,24,0.0,ai researcher | ai engineer | software engineer,data scientist | data engineer | machine learning scientist
+ui designer,21,0.0,generative ai engineer | software engineer | embedded software engineer,web designer | web developer | frontend developer
+nurse practitioner,2326,0.3333333333333333,physician assistant | surgeon | registered nurse,registered nurse | nurse manager | respiratory therapist
+general manager,1472,0.3333333333333333,retail supervisor | merchandising manager | store manager,store manager | hotel manager | restaurant manager
+account manager,861,0.3333333333333333,business development manager | account executive | mortgage loan officer,account executive | inside sales representative | sales manager
+veterinarian,861,0.3333333333333333,physician | dentist | surgeon,radiologic technologist | dentist | ct technologist
+sales manager,810,0.3333333333333333,business development representative | customer success manager | inside sales representative,inside sales representative | sales representative | outside sales representative
+dentist,740,0.3333333333333333,surgeon | physician | physician assistant,surgeon | physical therapist | dental assistant
+hair stylist,725,0.3333333333333333,front desk agent | hotel manager | receptionist,host | hotel manager | general manager
+project manager,716,0.3333333333333333,construction project manager | construction manager | renewable energy engineer,construction project manager | project coordinator | program manager
+physical therapist,646,0.3333333333333333,respiratory therapist | nurse practitioner | registered nurse,occupational therapist | patient care technician | respiratory therapist
+allied health professional,616,0.3333333333333333,dentist | ct technologist | surgeon,nurse practitioner | ct technologist | registered nurse
+retail sales associate,602,0.3333333333333333,assistant store manager | beautician | merchandising specialist,assistant store manager | customer service representative | cashier
+electrical engineer,596,0.3333333333333333,mechanical engineer | civil engineer | design engineer,power systems engineer | controls engineer | design engineer
+project engineer,585,0.3333333333333333,construction project manager | construction manager | manufacturing engineer,construction project manager | project manager | environmental engineer
+tax accountant,584,0.3333333333333333,sales representative | sales consultant | outside sales representative,leasing consultant | insurance agent | sales representative
+surgeon,550,0.3333333333333333,physician assistant | nurse practitioner | radiologic technologist,physician assistant | patient care technician | physician
+cashier,504,0.3333333333333333,customer service representative | delivery driver | bartender,customer service representative | banker | retail sales associate
+environmental engineer,449,0.3333333333333333,program manager | project manager | construction project manager,project engineer | land surveyor | project manager
+systems administrator,418,0.3333333333333333,network engineer | automation engineer | software tester,network engineer | it support specialist | technical support specialist
+tax manager,416,0.3333333333333333,auditor | digital marketing specialist | government affairs specialist,auditor | accounting manager | staff accountant
+construction manager,398,0.3333333333333333,construction project manager | project engineer | project manager,construction project manager | construction estimator | construction superintendent
+maintenance technician,395,0.3333333333333333,mechanic | electrician | hvac technician,mechanic | field service technician | maintenance supervisor
+land surveyor,388,0.3333333333333333,construction estimator | project manager | energy engineer,project manager | construction project manager | environmental engineer
+program manager,382,0.3333333333333333,environmental engineer | information security manager | it manager,project manager | it manager | business operations manager
+procurement manager,368,0.3333333333333333,procurement specialist | renewable energy engineer | marketing manager,procurement specialist | buyer | supply chain manager
+qa engineer,341,0.3333333333333333,software tester | quality engineer | risk analyst,quality engineer | quality inspector | laboratory manager
+office manager,334,0.3333333333333333,administrative coordinator | security supervisor | logistics manager,administrative coordinator | administrative assistant | hotel manager
+warehouse supervisor,328,0.3333333333333333,hotel manager | warehouse manager | retail supervisor,warehouse manager | inventory specialist | operations manager
+financial advisor,321,0.3333333333333333,financial consultant | sales development representative | mortgage loan officer,insurance agent | mortgage loan officer | sales manager
+hotel manager,316,0.3333333333333333,general manager | security supervisor | warehouse supervisor,general manager | operations manager | site supervisor
+security supervisor,314,0.3333333333333333,human resources manager | office manager | site supervisor,site supervisor | hotel manager | operations manager
+learning and development specialist,294,0.3333333333333333,program coordinator | medical director | creative director,academic advisor | program coordinator | management consultant
+construction estimator,278,0.3333333333333333,land surveyor | project manager | energy engineer,construction project manager | construction manager | project manager
+it support specialist,268,0.3333333333333333,electrician | mechanic | quality inspector,systems administrator | technical support specialist | electrician
+claims adjuster,266,0.3333333333333333,underwriter | financial consultant | insurance underwriter,underwriter | credit analyst | accounts receivable specialist
+data analyst,262,0.3333333333333333,business intelligence analyst | operations analyst | actuary,business intelligence analyst | marketing analyst | market research analyst
+full stack developer,261,0.3333333333333333,machine learning engineer | backend developer | frontend developer,software engineer | backend developer | devops engineer
+warehouse manager,256,0.3333333333333333,hotel manager | warehouse supervisor | operations manager,warehouse supervisor | inventory specialist | logistics coordinator
+medical assistant,248,0.3333333333333333,respiratory therapist | dental assistant | licensed practical nurse,dental assistant | patient care technician | surgeon
+controls engineer,238,0.3333333333333333,manufacturing engineer | project engineer | power systems engineer,power systems engineer | electrical engineer | automation engineer
+data engineer,237,0.3333333333333333,machine learning engineer | software engineer | full stack developer,database administrator | machine learning engineer | generative ai engineer
+certified nursing assistant,230,0.3333333333333333,patient care technician | respiratory therapist | physical therapist,patient care technician | licensed practical nurse | nurse practitioner
+recruiter,229,0.3333333333333333,talent acquisition specialist | sales development representative | business consultant,talent acquisition specialist | sales manager | financial advisor
+housekeeper,214,0.3333333333333333,delivery driver | bartender | utility technician,utility technician | barista | host
+cybersecurity analyst,209,0.3333333333333333,software tester | product owner | business analyst,software tester | risk analyst | information security manager
+mechanic,203,0.3333333333333333,machine operator | electrician | assembly technician,electrician | electrical technician | it support specialist
+design engineer,195,0.3333333333333333,electrical engineer | power systems engineer | mechanical engineer,manufacturing engineer | mechanical engineer | process engineer
+embedded software engineer,194,0.3333333333333333,software engineer | data engineer | web developer,computer vision engineer | penetration tester | software engineer
+business intelligence analyst,193,0.3333333333333333,data analyst | data scientist | machine learning scientist,data analyst | marketing analyst | market research analyst
+front desk agent,192,0.3333333333333333,truck driver | receptionist | operations coordinator,receptionist | office manager | administrative coordinator
+project coordinator,183,0.3333333333333333,project manager | industrial engineer | environmental engineer,project manager | construction estimator | construction project manager
+mortgage loan officer,179,0.3333333333333333,account manager | account executive | insurance agent,insurance agent | sales development representative | inside sales representative
+leasing consultant,176,0.3333333333333333,inside sales representative | insurance agent | outside sales representative,sales representative | sales consultant | insurance agent
+logistics coordinator,167,0.3333333333333333,operations specialist | supply chain analyst | operations coordinator,inventory specialist | warehouse manager | operations coordinator
+machinist,160,0.3333333333333333,assembly technician | machine operator | electrical technician,assembly technician | manufacturing technician | mechanic
+clinical research coordinator,157,0.3333333333333333,healthcare administrator | clinical research associate | program coordinator,clinical research associate | research associate | biologist
+backend developer,155,0.3333333333333333,full stack developer | machine learning engineer | frontend developer,devops engineer | full stack developer | data engineer
+biologist,147,0.3333333333333333,government affairs specialist | compensation and benefits specialist | research associate,research scientist | research associate | chemist
+interior designer,143,0.3333333333333333,industrial designer | civil engineer | mechanical engineer,industrial designer | solutions architect | civil engineering technician
+real estate agent,131,0.3333333333333333,insurance agent | outside sales representative | recruiter,insurance agent | sales manager | inside sales representative
+compliance specialist,129,0.3333333333333333,compensation and benefits specialist | investment analyst | biologist,compliance manager | compensation and benefits specialist | risk analyst
+pharmacy technician,126,0.3333333333333333,assistant operations manager | pharmacist | phlebotomist,phlebotomist | dental assistant | warehouse supervisor
+procurement specialist,123,0.3333333333333333,procurement manager | industrial engineer | chemical engineer,procurement manager | buyer | supply chain manager
+compensation and benefits specialist,120,0.3333333333333333,investment analyst | compliance specialist | biologist,investment analyst | digital marketing specialist | strategy consultant
+investment analyst,112,0.3333333333333333,compensation and benefits specialist | real estate analyst | compliance specialist,real estate analyst | treasury analyst | portfolio manager
+underwriter,112,0.3333333333333333,financial consultant | claims adjuster | insurance underwriter,credit analyst | portfolio manager | claims adjuster
+industrial designer,111,0.3333333333333333,mechanical engineer | civil engineer | electrical engineer,interior designer | civil engineering technician | civil engineer
+communications manager,110,0.3333333333333333,marketing manager | renewable energy engineer | management consultant,marketing manager | public relations specialist | product marketing manager
+insurance underwriter,109,0.3333333333333333,leasing consultant | underwriter | mortgage loan officer,account manager | underwriter | account executive
+management consultant,108,0.3333333333333333,marketing manager | product manager | business operations manager,product manager | strategy consultant | program manager
+cloud engineer,102,0.3333333333333333,devops engineer | penetration tester | mobile developer,devops engineer | security engineer | site reliability engineer
+laboratory technician,99,0.3333333333333333,quality inspector | manufacturing technician | technical support specialist,chemist | manufacturing technician | biologist
+bartender,93,0.3333333333333333,host | cashier | barista,server | host | warehouse associate
+portfolio manager,93,0.3333333333333333,credit analyst | compensation and benefits specialist | digital marketing specialist,investment analyst | credit analyst | real estate analyst
+supply chain analyst,93,0.3333333333333333,real estate analyst | investment analyst | operations analyst,operations analyst | supply chain manager | business analyst
+credit analyst,92,0.3333333333333333,portfolio manager | digital marketing specialist | real estate analyst,portfolio manager | investment analyst | underwriter
+frontend developer,89,0.3333333333333333,full stack developer | backend developer | machine learning engineer,web developer | full stack developer | web designer
+machine learning scientist,89,0.3333333333333333,data scientist | data engineer | ai engineer,data scientist | machine learning engineer | ai researcher
+financial consultant,87,0.3333333333333333,underwriter | claims adjuster | financial advisor,portfolio manager | credit analyst | financial advisor
+legal assistant,85,0.3333333333333333,administrative assistant | receptionist | data entry clerk,administrative assistant | paralegal | executive assistant
+technology consultant,85,0.3333333333333333,product manager | solutions architect | creative director,product manager | it manager | management consultant
+construction worker,84,0.3333333333333333,service technician | field service technician | automotive technician,carpenter | automotive technician | utility technician
+editor,84,0.3333333333333333,communications specialist | content marketing specialist | energy analyst,content marketing specialist | content writer | executive assistant
+security engineer,79,0.3333333333333333,cloud engineer | penetration tester | systems administrator,cloud engineer | site reliability engineer | devops engineer
+creative director,78,0.3333333333333333,renewable energy engineer | project manager | communications manager,project manager | construction project manager | project coordinator
+inventory specialist,77,0.3333333333333333,material handler | logistics coordinator | warehouse associate,warehouse supervisor | warehouse manager | logistics coordinator
+mobile developer,77,0.3333333333333333,web developer | penetration tester | software engineer,software engineer | full stack developer | frontend developer
+graphic designer,75,0.3333333333333333,content marketing specialist | editor | communications specialist,content marketing specialist | creative director | communications manager
+machine learning engineer,72,0.3333333333333333,full stack developer | backend developer | data engineer,generative ai engineer | machine learning scientist | data engineer
+operations specialist,71,0.3333333333333333,supply chain manager | supply chain analyst | operations coordinator,logistics manager | supply chain manager | biologist
+product designer,71,0.3333333333333333,ux designer | solutions architect | content marketing specialist,ux designer | graphic designer | web designer
+utility technician,70,0.3333333333333333,production worker | quality inspector | mechanical technician,housekeeper | maintenance supervisor | mechanical technician
+brand manager,69,0.3333333333333333,customer success manager | marketing manager | marketing coordinator,marketing manager | product marketing manager | communications manager
+operations coordinator,69,0.3333333333333333,office manager | operations specialist | executive assistant,administrative assistant | office manager | logistics coordinator
+mechanical technician,62,0.3333333333333333,quality inspector | machinist | electrical technician,machinist | mechanic | assembly technician
+treasury analyst,62,0.3333333333333333,investment analyst | financial analyst | staff accountant,investment analyst | payroll specialist | accounts receivable specialist
+database administrator,60,0.3333333333333333,penetration tester | data engineer | mobile developer,data engineer | software engineer | business intelligence analyst
+sales development representative,60,0.3333333333333333,account manager | mortgage loan officer | account executive,account executive | sales manager | insurance agent
+strategy consultant,57,0.3333333333333333,marketing manager | management consultant | digital marketing specialist,management consultant | product manager | compensation and benefits specialist
+communications specialist,56,0.3333333333333333,editor | social media specialist | energy analyst,social media specialist | communications manager | public policy analyst
+clinical research associate,53,0.3333333333333333,portfolio manager | biologist | auditor,clinical research coordinator | biologist | research associate
+product marketing manager,53,0.3333333333333333,marketing manager | public relations specialist | strategy consultant,marketing manager | brand manager | communications manager
+scrum master,52,0.3333333333333333,solutions architect | it manager | software tester,program manager | information security manager | it manager
+energy analyst,49,0.3333333333333333,product manager | industrial engineer | strategy consultant,product manager | management consultant | compensation and benefits specialist
+marketing analyst,49,0.3333333333333333,market research analyst | operations analyst | digital marketing specialist,data analyst | business intelligence analyst | market research analyst
+security architect,46,0.3333333333333333,site reliability engineer | cloud architect | automation engineer,security engineer | cloud architect | cybersecurity analyst
+content marketing specialist,44,0.3333333333333333,editor | graphic designer | energy analyst,social media specialist | graphic designer | communications manager
+human resources coordinator,44,0.3333333333333333,administrative coordinator | accounts receivable specialist | payroll specialist,administrative assistant | program coordinator | administrative coordinator
+government affairs specialist,40,0.3333333333333333,biologist | strategy consultant | research associate,public policy analyst | communications specialist | strategy consultant
+product owner,31,0.3333333333333333,cybersecurity analyst | software tester | business analyst,business analyst | product manager | scrum master
+product analyst,29,0.3333333333333333,editor | actuary | business analyst,business analyst | compensation and benefits specialist | operations analyst
+human resources assistant,27,0.3333333333333333,administrative coordinator | payroll specialist | human resources coordinator,administrative coordinator | administrative assistant | executive assistant
+web designer,26,0.3333333333333333,ui designer | machine learning scientist | nlp engineer,web developer | frontend developer | ui designer
+penetration tester,25,0.3333333333333333,software engineer | database administrator | web developer,generative ai engineer | machine learning engineer | software engineer
+registered nurse,7569,0.6666666666666666,licensed practical nurse | nurse practitioner | surgeon,nurse practitioner | nurse manager | licensed practical nurse
+restaurant manager,2285,0.6666666666666666,chef | general manager | retail supervisor,general manager | chef | hotel manager
+customer service representative,1439,0.6666666666666666,cashier | retail sales associate | assistant store manager,assistant store manager | cashier | retail supervisor
+ct technologist,1237,0.6666666666666666,radiologic technologist | surgeon | registered nurse,radiologic technologist | surgeon | patient care technician
+store manager,1117,0.6666666666666666,assistant store manager | retail supervisor | merchandising manager,assistant store manager | general manager | retail supervisor
+licensed therapist,1086,0.6666666666666666,case manager | psychologist | social worker,school counselor | psychologist | social worker
+chef,1039,0.6666666666666666,restaurant manager | cook | server,cook | line cook | restaurant manager
+case manager,968,0.6666666666666666,licensed therapist | social worker | school counselor,school counselor | occupational therapist | social worker
+construction superintendent,957,0.6666666666666666,construction manager | construction project manager | project engineer,construction manager | construction project manager | construction estimator
+attorney,940,0.6666666666666666,legal counsel | paralegal | claims adjuster,legal counsel | paralegal | legal assistant
+account executive,937,0.6666666666666666,account manager | mortgage loan officer | outside sales representative,account manager | outside sales representative | inside sales representative
+radiologic technologist,888,0.6666666666666666,ct technologist | surgeon | nurse practitioner,ct technologist | surgeon | patient care technician
+medical technologist,789,0.6666666666666666,machinist | machine operator | manufacturing technician,manufacturing technician | laboratory manager | machinist
+sales consultant,735,0.6666666666666666,sales representative | outside sales representative | business development representative,sales representative | inside sales representative | outside sales representative
+licensed practical nurse,673,0.6666666666666666,registered nurse | nurse practitioner | patient care technician,registered nurse | nurse practitioner | certified nursing assistant
+construction project manager,665,0.6666666666666666,construction manager | project manager | project engineer,project manager | construction manager | construction estimator
+production supervisor,640,0.6666666666666666,production manager | maintenance supervisor | laboratory manager,production manager | laboratory manager | operations manager
+maintenance supervisor,592,0.6666666666666666,maintenance manager | production supervisor | site supervisor,maintenance manager | maintenance technician | site supervisor
+sports coach,577,0.6666666666666666,site supervisor | security supervisor | personal trainer,fitness instructor | security supervisor | site supervisor
+staff accountant,517,0.6666666666666666,accountant | bookkeeper | financial analyst,accountant | accounting manager | bookkeeper
+operations manager,506,0.6666666666666666,production manager | logistics manager | site supervisor,production manager | logistics manager | hotel manager
+site supervisor,483,0.6666666666666666,operations manager | security supervisor | production manager,operations manager | security supervisor | hotel manager
+business analyst,456,0.6666666666666666,operations analyst | product manager | product owner,product manager | operations analyst | it manager
+psychologist,453,0.6666666666666666,social worker | licensed therapist | school counselor,behavior analyst | licensed therapist | school counselor
+auditor,431,0.6666666666666666,controller | tax manager | accounting manager,tax manager | staff accountant | accounting manager
+executive assistant,419,0.6666666666666666,administrative assistant | administrative coordinator | operations coordinator,administrative assistant | administrative coordinator | office manager
+production manager,400,0.6666666666666666,operations manager | maintenance manager | logistics manager,operations manager | production supervisor | logistics manager
+school counselor,391,0.6666666666666666,behavior analyst | psychologist | social worker,licensed therapist | behavior analyst | psychologist
+physician assistant,380,0.6666666666666666,surgeon | nurse practitioner | registered nurse,nurse practitioner | physician | surgeon
+accounting manager,375,0.6666666666666666,controller | assistant controller | staff accountant,assistant controller | staff accountant | accountant
+network engineer,337,0.6666666666666666,systems administrator | automation engineer | software tester,systems administrator | automation engineer | technical support specialist
+business development manager,312,0.6666666666666666,account manager | account executive | mortgage loan officer,account executive | business development representative | account manager
+human resources manager,307,0.6666666666666666,human resources generalist | human resources business partner | security supervisor,human resources generalist | human resources business partner | talent acquisition specialist
+accountant,299,0.6666666666666666,staff accountant | bookkeeper | financial analyst,staff accountant | accounting manager | bookkeeper
+server,290,0.6666666666666666,line cook | cook | barista,barista | line cook | host
+field service technician,286,0.6666666666666666,service technician | automotive technician | installer,service technician | installer | electrician
+manufacturing engineer,276,0.6666666666666666,project engineer | process engineer | controls engineer,process engineer | design engineer | project engineer
+occupational therapist,276,0.6666666666666666,physical therapist | nurse manager | respiratory therapist,physical therapist | respiratory therapist | dentist
+outside sales representative,273,0.6666666666666666,insurance agent | account executive | inside sales representative,sales representative | inside sales representative | insurance agent
+legal counsel,265,0.6666666666666666,attorney | paralegal | public relations specialist,attorney | paralegal | claims adjuster
+automotive technician,264,0.6666666666666666,service technician | field service technician | sales representative,service technician | field service technician | installer
+buyer,257,0.6666666666666666,supply chain manager | procurement specialist | marketing coordinator,procurement specialist | procurement manager | supply chain manager
+academic advisor,251,0.6666666666666666,program coordinator | learning and development specialist | executive assistant,program coordinator | learning and development specialist | administrative coordinator
+administrative assistant,247,0.6666666666666666,executive assistant | administrative coordinator | payroll specialist,executive assistant | administrative coordinator | office manager
+production worker,246,0.6666666666666666,machine operator | manufacturing technician | utility technician,machine operator | manufacturing technician | assembly technician
+personal trainer,235,0.6666666666666666,fitness instructor | sports coach | security officer,fitness instructor | sports coach | sales manager
+customer success manager,234,0.6666666666666666,sales manager | brand manager | property manager,logistics manager | brand manager | sales manager
+social worker,230,0.6666666666666666,psychologist | licensed therapist | school counselor,licensed therapist | school counselor | case manager
+power systems engineer,218,0.6666666666666666,design engineer | electrical engineer | civil engineering technician,electrical engineer | controls engineer | design engineer
+beautician,217,0.6666666666666666,retail sales associate | merchandising specialist | assistant store manager,assistant store manager | retail sales associate | retail supervisor
+human resources generalist,211,0.6666666666666666,human resources manager | security supervisor | human resources business partner,human resources manager | human resources business partner | talent acquisition specialist
+process engineer,203,0.6666666666666666,manufacturing engineer | project engineer | environmental engineer,manufacturing engineer | industrial engineer | project engineer
+respiratory therapist,199,0.6666666666666666,physical therapist | certified nursing assistant | patient care technician,nurse practitioner | patient care technician | physical therapist
+human resources business partner,195,0.6666666666666666,human resources manager | operations manager | learning and development specialist,human resources manager | human resources generalist | learning and development specialist
+supply chain manager,192,0.6666666666666666,logistics manager | procurement manager | operations specialist,logistics manager | supply chain analyst | procurement manager
+installer,187,0.6666666666666666,service technician | field service technician | insurance agent,service technician | field service technician | automotive technician
+laboratory manager,184,0.6666666666666666,chemist | production supervisor | production manager,production supervisor | production manager | quality engineer
+hvac technician,183,0.6666666666666666,plumber | maintenance technician | maintenance supervisor,maintenance technician | maintenance supervisor | electrician
+information security manager,177,0.6666666666666666,it manager | program manager | environmental engineer,program manager | it manager | compliance manager
+program coordinator,177,0.6666666666666666,academic advisor | healthcare administrator | administrative coordinator,academic advisor | administrative coordinator | learning and development specialist
+insurance agent,174,0.6666666666666666,outside sales representative | account executive | mortgage loan officer,outside sales representative | inside sales representative | account executive
+accounts receivable specialist,172,0.6666666666666666,payroll specialist | accounts payable specialist | human resources coordinator,payroll specialist | accounts payable specialist | treasury analyst
+electrician,172,0.6666666666666666,it support specialist | mechanic | mechanical technician,mechanic | it support specialist | electrical technician
+it manager,168,0.6666666666666666,information security manager | program manager | project manager,program manager | project manager | business analyst
+medical director,155,0.6666666666666666,learning and development specialist | instructor | healthcare administrator,learning and development specialist | healthcare administrator | compliance manager
+warehouse associate,155,0.6666666666666666,forklift operator | merchandising specialist | material handler,material handler | forklift operator | inventory specialist
+civil engineering technician,154,0.6666666666666666,power systems engineer | land surveyor | civil engineer,civil engineer | project engineer | land surveyor
+product manager,153,0.6666666666666666,management consultant | energy analyst | program manager,business analyst | management consultant | program manager
+talent acquisition specialist,150,0.6666666666666666,recruiter | business consultant | customer success manager,recruiter | human resources manager | business consultant
+controller,143,0.6666666666666666,accounting manager | assistant controller | auditor,accounting manager | assistant controller | financial analyst
+receptionist,143,0.6666666666666666,administrative assistant | front desk agent | legal assistant,front desk agent | administrative assistant | office manager
+machine operator,138,0.6666666666666666,machinist | assembly technician | production worker,assembly technician | production worker | manufacturing technician
+barista,131,0.6666666666666666,server | bartender | cook,server | cook | chef
+payroll specialist,128,0.6666666666666666,accounts payable specialist | accounts receivable specialist | administrative assistant,accounts receivable specialist | accounts payable specialist | treasury analyst
+operations analyst,127,0.6666666666666666,market research analyst | actuary | business analyst,market research analyst | supply chain analyst | business analyst
+inside sales representative,126,0.6666666666666666,leasing consultant | outside sales representative | sales representative,outside sales representative | sales representative | sales consultant
+behavior analyst,125,0.6666666666666666,school counselor | psychologist | medical director,psychologist | school counselor | academic advisor
+patient care technician,122,0.6666666666666666,certified nursing assistant | respiratory therapist | licensed practical nurse,certified nursing assistant | surgeon | respiratory therapist
+software tester,106,0.6666666666666666,cybersecurity analyst | automation engineer | network engineer,automation engineer | network engineer | systems administrator
+data scientist,105,0.6666666666666666,machine learning scientist | data engineer | generative ai engineer,machine learning scientist | data engineer | nlp engineer
+manufacturing technician,104,0.6666666666666666,machine operator | assembly technician | mechanical technician,machinist | assembly technician | machine operator
+cloud architect,103,0.6666666666666666,site reliability engineer | software engineer | ai engineer,site reliability engineer | devops engineer | software engineer
+assembly technician,100,0.6666666666666666,machinist | machine operator | welder,machine operator | machinist | manufacturing technician
+business operations manager,97,0.6666666666666666,management consultant | program manager | procurement manager,program manager | logistics manager | management consultant
+site reliability engineer,96,0.6666666666666666,cloud architect | automation engineer | software engineer,devops engineer | software engineer | cloud architect
+assistant controller,95,0.6666666666666666,controller | accounting manager | staff accountant,accounting manager | controller | accountant
+welder,88,0.6666666666666666,machinist | assembly technician | electrical technician,assembly technician | machine operator | machinist
+research assistant,86,0.6666666666666666,research associate | research scientist | investment analyst,research associate | research scientist | public policy analyst
+bookkeeper,81,0.6666666666666666,staff accountant | accountant | financial analyst,accountant | staff accountant | accounting manager
+material handler,75,0.6666666666666666,inventory specialist | warehouse associate | customer service representative,inventory specialist | warehouse associate | warehouse supervisor
+phlebotomist,72,0.6666666666666666,receptionist | data entry clerk | pharmacy technician,pharmacy technician | medical assistant | data entry clerk
+renewable energy engineer,72,0.6666666666666666,project manager | creative director | construction estimator,project engineer | construction estimator | project manager
+marketing coordinator,69,0.6666666666666666,marketing manager | marketing specialist | procurement manager,marketing manager | communications manager | marketing specialist
+data entry clerk,66,0.6666666666666666,accounts receivable specialist | administrative assistant | payroll specialist,administrative assistant | receptionist | accounts receivable specialist
+dental assistant,65,0.6666666666666666,medical assistant | surgeon | respiratory therapist,medical assistant | surgeon | dentist
+real estate analyst,61,0.6666666666666666,investment analyst | compensation and benefits specialist | credit analyst,investment analyst | portfolio manager | credit analyst
+ux designer,61,0.6666666666666666,product designer | solutions architect | product manager,product designer | product manager | public policy analyst
+caregiver,59,0.6666666666666666,security officer | personal trainer | truck driver,security officer | truck driver | construction worker
+journalist,56,0.6666666666666666,academic advisor | executive assistant | claims adjuster,academic advisor | executive assistant | program coordinator
+market research analyst,50,0.6666666666666666,operations analyst | marketing analyst | real estate analyst,operations analyst | marketing analyst | data analyst
+public relations specialist,43,0.6666666666666666,communications manager | product marketing manager | marketing manager,communications manager | marketing manager | marketing coordinator
+generative ai engineer,38,0.6666666666666666,data engineer | machine learning engineer | full stack developer,machine learning engineer | penetration tester | data engineer
+marketing specialist,32,0.6666666666666666,marketing manager | marketing coordinator | procurement manager,marketing manager | communications manager | marketing coordinator
+dental hygienist,23,0.6666666666666666,occupational therapist | nurse manager | physical therapist,occupational therapist | dentist | physical therapist
+game developer,23,0.6666666666666666,cloud architect | ux designer | solutions architect,software engineer | solutions architect | cloud architect
+physician,3543,1.0,dentist | physician assistant | surgeon,physician assistant | surgeon | dentist
+retail supervisor,1377,1.0,store manager | assistant store manager | merchandising manager,assistant store manager | store manager | merchandising manager
+host,704,1.0,bartender | server | line cook,server | bartender | line cook
+professor,652,1.0,special education teacher | teacher | instructor,instructor | special education teacher | teacher
+assistant store manager,621,1.0,store manager | retail supervisor | merchandising manager,store manager | retail supervisor | merchandising manager
+special education teacher,504,1.0,teacher | teaching assistant | instructor,teacher | instructor | teaching assistant
+fitness instructor,428,1.0,personal trainer | sports coach | teaching assistant,personal trainer | sports coach | teaching assistant
+maintenance manager,404,1.0,production manager | operations manager | maintenance supervisor,maintenance supervisor | operations manager | production manager
+line cook,393,1.0,cook | server | chef,cook | chef | server
+instructor,360,1.0,teaching assistant | special education teacher | teacher,special education teacher | teaching assistant | teacher
+teacher,329,1.0,special education teacher | teaching assistant | instructor,special education teacher | teaching assistant | instructor
+research scientist,296,1.0,research associate | biologist | research assistant,research associate | research assistant | biologist
+assistant operations manager,295,1.0,store manager | assistant store manager | retail supervisor,assistant store manager | store manager | retail supervisor
+cook,239,1.0,line cook | server | chef,line cook | chef | server
+service technician,222,1.0,installer | field service technician | automotive technician,installer | field service technician | automotive technician
+logistics manager,216,1.0,operations manager | production manager | supply chain manager,operations manager | supply chain manager | production manager
+teaching assistant,216,1.0,instructor | teacher | special education teacher,teacher | special education teacher | instructor
+sales representative,189,1.0,sales consultant | outside sales representative | inside sales representative,sales consultant | outside sales representative | inside sales representative
+paralegal,182,1.0,attorney | legal counsel | legal assistant,attorney | legal assistant | legal counsel
+healthcare administrator,170,1.0,program coordinator | administrative coordinator | office manager,program coordinator | administrative coordinator | office manager
+research associate,156,1.0,research assistant | research scientist | biologist,research scientist | research assistant | biologist
+merchandising manager,142,1.0,retail supervisor | store manager | assistant store manager,retail supervisor | store manager | assistant store manager
+administrative coordinator,141,1.0,office manager | executive assistant | administrative assistant,executive assistant | administrative assistant | office manager
+automation engineer,123,1.0,software tester | network engineer | systems administrator,software tester | systems administrator | network engineer
+accounts payable specialist,112,1.0,payroll specialist | accounts receivable specialist | bookkeeper,accounts receivable specialist | payroll specialist | bookkeeper
+plumber,82,1.0,hvac technician | maintenance technician | maintenance supervisor,maintenance technician | maintenance supervisor | hvac technician
+actuary,47,1.0,operations analyst | market research analyst | data analyst,operations analyst | market research analyst | data analyst
+forklift operator,45,1.0,warehouse associate | inventory specialist | material handler,warehouse associate | material handler | inventory specialist

@@ -18,6 +18,7 @@ from skill_communities import build_skill_network, partition_skills
 DEFAULT_INPUT = (
     Path(__file__).resolve().parents[2] / "data" / "processed" / "linkedin_jobs_classified.csv"
 )
+COMPRESSED_TABLES = {"skill_prevalence"}
 
 
 def parse_args():
@@ -77,7 +78,9 @@ def write_results(destination, tables, graphs, manifest, family_figure):
         staging = Path(temporary) / "run"
         staging.mkdir()
         for name, table in tables.items():
-            table.to_csv(staging / f"{name}.csv", index=False)
+            # Every skill seen in the data: too large for GitHub uncompressed.
+            suffix = ".csv.gz" if name in COMPRESSED_TABLES else ".csv"
+            table.to_csv(staging / f"{name}{suffix}", index=False)
         for name, graph in graphs.items():
             nx.write_gexf(graph, staging / f"{name}.gexf")
         if family_figure is not None:
@@ -99,7 +102,8 @@ def main():
     )
     tables = {
         "frequent_skill_pairs": pairs,
-        "skill_prevalence": pd.DataFrame(prevalence.items(), columns=["skill", "prevalence"]),
+        "skill_prevalence": pd.DataFrame(prevalence.items(), columns=["skill", "prevalence"])
+        .sort_values(["prevalence", "skill"], ascending=[False, True], ignore_index=True),
     }
     graphs = {}
     family_figure = None
