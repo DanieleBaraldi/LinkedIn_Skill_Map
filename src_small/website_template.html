@@ -1,0 +1,1015 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<title>LinkedIn Skill Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@500;600;700&display=swap">
+<style>
+/* Layout: an atlas. A fixed index rail on the left (a bar on top at phone width) and one sheet per tab. */
+:root {
+  --bg: #f4f7fa;
+  --surface: #ffffff;
+  --ink: #15202b;
+  --muted: #5a6b7d;
+  --faint: #8a99a8;
+  --line: #dce3ea;
+  --accent: #1c5b8e;
+  --accent-soft: #e2edf6;
+  --good: #23784a;
+  --good-soft: #e3f3ea;
+  --bad: #b23a3a;
+  --region-up: #2f9a5f;
+  --region-down: #8a99a8;
+  --font-display: "Sora", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-data: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e141a; --surface: #151d26; --ink: #e5ecf2; --muted: #98a8b8; --faint: #6c7c8c; --line: #26323e;
+    --accent: #72b2e6; --accent-soft: #1a2c3c; --good: #5cc98a; --good-soft: #17301f; --bad: #ee7f7f;
+    --region-up: #5cc98a; --region-down: #6c7c8c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e141a; --surface: #151d26; --ink: #e5ecf2; --muted: #98a8b8; --faint: #6c7c8c; --line: #26323e;
+  --accent: #72b2e6; --accent-soft: #1a2c3c; --good: #5cc98a; --good-soft: #17301f; --bad: #ee7f7f;
+  --region-up: #5cc98a; --region-down: #6c7c8c; color-scheme: dark;
+}
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; }
+*, *::before, *::after { box-sizing: border-box; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); font-weight: 700; }
+h2 { font-size: 1.35rem; font-weight: 600; }
+h3 { font-size: 1.02rem; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--accent); }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); font-weight: 600; }
+.muted { color: var(--muted); }
+.small { font-size: 0.85rem; }
+
+.app { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100%; }
+.rail { position: sticky; top: env(safe-area-inset-top, 0px); align-self: start; height: 100vh; border-right: 1px solid var(--line);
+        background: var(--surface); padding-block: 28px; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: 20px;
+        display: flex; flex-direction: column; gap: 22px; }
+.brand { display: flex; flex-direction: column; gap: 4px; }
+.brand-name { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; }
+.brand-sub { font-size: 0.8rem; color: var(--muted); }
+.nav { display: flex; flex-direction: column; gap: 2px; }
+.nav a { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--muted); padding: 8px 10px; border-radius: 6px; font-weight: 500; }
+.nav a:hover { color: var(--ink); background: var(--bg); }
+.nav a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+.nav .key { font-family: var(--font-data); font-size: 0.72rem; color: var(--faint); width: 1.4em; }
+.rail-foot { margin-top: auto; font-size: 0.75rem; color: var(--faint); }
+
+main { min-width: 0; padding-block: 32px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.sheet { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; padding-inline: clamp(0px, 2vw, 24px); }
+.sheet-head { display: flex; flex-direction: column; gap: 10px; }
+.section { display: flex; flex-direction: column; gap: 14px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; min-width: 0; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.chart { width: 100%; height: auto; display: block; }
+.chart text { fill: var(--muted); font-family: var(--font-body); font-size: 11px; }
+.chart .tick-line { stroke: var(--line); }
+.chart .axis { stroke: var(--faint); }
+.chart .label-ink, .chart .blabel { fill: var(--ink); }
+.chart .num { font-family: var(--font-data); }
+.caption { font-size: 0.86rem; color: var(--muted); max-width: 72ch; }
+
+/* overview */
+.hero { display: flex; flex-direction: column; gap: 14px; padding-block: 8px 4px; }
+.hero p { font-size: 1.05rem; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.stat { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.stat .value { font-family: var(--font-data); font-size: 1.55rem; font-weight: 500; }
+.stat .what { font-size: 0.82rem; color: var(--muted); }
+.pipeline { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; counter-reset: step; }
+.step { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-top: 3px solid var(--accent); background: var(--surface); border-radius: 0 0 8px 8px; }
+.step .tag { font-family: var(--font-data); font-size: 0.75rem; color: var(--accent); }
+.step p { font-size: 0.86rem; color: var(--muted); }
+.findings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.finding { display: flex; flex-direction: column; gap: 6px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.finding .big { font-family: var(--font-data); font-size: 1.2rem; color: var(--accent); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); text-decoration: none; color: var(--ink); font-weight: 500; cursor: pointer; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.btn:hover { border-color: var(--accent); }
+
+/* network explorer */
+.explorer { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 14px; }
+.net-box { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; height: clamp(380px, 72vh, 760px); touch-action: none; }
+.net-box svg { width: 100%; height: 100%; display: block; cursor: grab; user-select: none; }
+.net-box svg.dragging { cursor: grabbing; }
+.net-tools { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 6px; }
+.net-tools button { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; font-size: 1rem; }
+.net-hint { position: absolute; left: 12px; bottom: 10px; font-size: 0.75rem; color: var(--faint); pointer-events: none; }
+.side { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+.input { width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.msg { min-height: 1.1em; font-size: 0.8rem; color: var(--bad); }
+#cc-msg:empty { display: none; }
+.legend { display: flex; flex-direction: column; gap: 3px; max-height: 300px; overflow-y: auto; }
+.legend label { display: flex; align-items: center; gap: 8px; font-size: 0.84rem; cursor: pointer; padding: 2px 0; }
+.legend .count { margin-left: auto; color: var(--faint); font-family: var(--font-data); font-size: 0.76rem; }
+.dot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
+.link-btns { display: flex; gap: 8px; }
+.link-btn { background: none; border: none; color: var(--accent); cursor: pointer; padding: 0; font-size: 0.82rem; }
+.info { font-size: 0.86rem; display: flex; flex-direction: column; gap: 8px; }
+.info ol { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
+.info li .sub { display: block; font-size: 0.76rem; color: var(--faint); }
+.node { cursor: pointer; }
+.dimmed { opacity: 0.12; }
+.edge { stroke: var(--faint); stroke-opacity: 0.35; }
+.edge.hot { stroke: var(--ink); stroke-opacity: 0.75; }
+.nlabel { fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; font-family: var(--font-body); }
+
+#tip { position: fixed; z-index: 50; pointer-events: none; background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+       border-radius: 8px; padding: 8px 10px; font-size: 0.8rem; max-width: 280px; box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+#tip b { font-weight: 600; }
+
+/* heatmap */
+.scroll-x { overflow-x: auto; }
+.heat-cell-text { font-family: var(--font-data); font-size: 9.5px; }
+
+/* compass */
+.compass-controls { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1.3fr); gap: 14px; align-items: end; }
+.check { display: flex; align-items: center; gap: 8px; font-size: 0.88rem; padding-bottom: 9px; }
+.summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.sum-card { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); min-width: 0; }
+.sum-card.good { border-color: var(--good); background: var(--good-soft); }
+.sum-card .title { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; }
+.sum-card .meta { font-size: 0.84rem; color: var(--muted); }
+.chip { display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); white-space: nowrap; }
+.up { color: var(--good); } .down { color: var(--bad); }
+.compass-body { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+.bubble { cursor: pointer; }
+.bubble.sel circle { stroke: var(--ink); stroke-width: 2.5; }
+.blabel { fill: var(--ink); font-size: 11px; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.gap-row { display: grid; grid-template-columns: minmax(0, 1fr) 110px 52px; gap: 10px; align-items: center; font-size: 0.86rem; }
+.gap-track { height: 9px; background: var(--bg); border-radius: 5px; overflow: hidden; border: 1px solid var(--line); }
+.gap-fill { height: 100%; background: var(--accent); }
+.gap-skills { display: flex; flex-wrap: wrap; gap: 5px; margin: 2px 0 6px; }
+.gap-skills span { font-size: 0.74rem; padding: 1px 7px; border-radius: 4px; background: var(--accent-soft); color: var(--ink); }
+table { border-collapse: collapse; width: 100%; font-size: 0.86rem; }
+th { text-align: left; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; padding: 8px; border-bottom: 1px solid var(--line); }
+td { padding: 8px; border-bottom: 1px solid var(--line); }
+td.r, th.r { text-align: right; }
+tbody tr { cursor: pointer; }
+tbody tr:hover, tbody tr.sel { background: var(--accent-soft); }
+.note { font-size: 0.84rem; color: var(--muted); border-left: 3px solid var(--line); padding-left: 12px; max-width: 80ch; }
+
+/* method */
+.steps { display: flex; flex-direction: column; gap: 14px; }
+.steps .row { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; }
+.steps .n { font-family: var(--font-data); color: var(--accent); font-size: 1.1rem; }
+.bars { display: flex; flex-direction: column; gap: 6px; }
+.bar-row { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) 56px; gap: 10px; align-items: center; font-size: 0.83rem; }
+.bar-row .track { height: 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 5px; overflow: hidden; }
+.bar-row .fill { height: 100%; background: var(--accent); }
+.bar-row .v { text-align: right; font-family: var(--font-data); font-size: 0.78rem; color: var(--muted); }
+.limits { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 80ch; }
+
+@media (max-width: 980px) {
+  .explorer, .compass-body { grid-template-columns: minmax(0, 1fr); }
+  .pipeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: sticky; top: env(safe-area-inset-top, 0px); height: auto; z-index: 20; flex-direction: row; align-items: center; gap: 14px;
+          padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+          border-right: none; border-bottom: 1px solid var(--line); }
+  body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+  .brand-sub, .rail-foot, .nav .key { display: none; }
+  .nav { flex-direction: row; overflow-x: auto; gap: 2px; min-width: 0; }
+  .nav a { white-space: nowrap; padding: 6px 10px; }
+  .stats, .summary, .compass-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-2, .findings { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .brand { display: none; }
+  .stats, .summary, .compass-controls, .pipeline { grid-template-columns: minmax(0, 1fr); }
+  .gap-row { grid-template-columns: minmax(0, 1fr) 70px 46px; }
+}
+@media (prefers-reduced-motion: no-preference) { .nav a, .btn { transition: background 0.15s, border-color 0.15s, color 0.15s; } }
+</style>
+
+<div class="app">
+  <aside class="rail">
+    <div class="brand">
+      <span class="brand-name">LinkedIn Skill Map</span>
+      <span class="brand-sub">02807 Computational Tools for Data Science</span>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#overview"><span class="key">01</span>Overview</a>
+      <a href="#skill-map"><span class="key">02</span>Skill Map</a>
+      <a href="#job-roles"><span class="key">03</span>Job Roles</a>
+      <a href="#salaries"><span class="key">04</span>Salaries</a>
+      <a href="#career-compass"><span class="key">05</span>Career Compass</a>
+      <a href="#method"><span class="key">06</span>Method</a>
+    </nav>
+    <div class="rail-foot">Data: LinkedIn job postings 2024 (Kaggle)</div>
+  </aside>
+
+  <main>
+    <!-- OVERVIEW -->
+    <section class="sheet" id="view-overview" data-view="overview">
+      <div class="hero">
+        <span class="eyebrow">LinkedIn job postings, 2024</span>
+        <h1>Which skills go together, and where can they take you?</h1>
+        <p>We mined the skills listed in LinkedIn job postings for pairs that appear together, grouped them into skill communities, used those communities to see which job roles are alike, and attached salaries to the roles.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#career-compass">Open the Career Compass</a>
+          <a class="btn" href="#skill-map">Explore the skill map</a>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="section">
+        <span class="eyebrow">How it works</span>
+        <div class="pipeline" id="pipeline"></div>
+      </div>
+      <div class="section">
+        <span class="eyebrow">Key findings</span>
+        <div class="findings" id="findings"></div>
+      </div>
+    </section>
+
+    <!-- SKILL MAP -->
+    <section class="sheet" id="view-skill-map" data-view="skill-map" hidden>
+      <div class="sheet-head">
+        <span class="eyebrow">Skill co-occurrence network</span>
+        <h2>Skill Map</h2>
+        <p class="muted">Each dot is a skill and each line a pair of skills that PCY found together in many postings. Colours are the communities found by Louvain. Very general skills that appear in more than <span id="max-prev">10%</span> of postings, such as communication, are left out so the structure stays visible.</p>
+      </div>
+      <div id="skill-explorer"></div>
+    </section>
+
+    <!-- JOB ROLES -->
+    <section class="sheet" id="view-job-roles" data-view="job-roles" hidden>
+      <div class="sheet-head">
+        <span class="eyebrow">Role similarity network</span>
+        <h2>Job Roles</h2>
+        <p class="muted">Each dot is a standardized job role. Two roles are linked when their postings ask for similar skill communities (cosine similarity of their skill profiles), and colours show the job communities found by Louvain.</p>
+      </div>
+      <div id="role-explorer"></div>
+      <div class="section">
+        <h3>Which skill communities does each job community need?</h3>
+        <p class="caption">Average share of postings that mention at least one skill from each skill community. Skill communities that never reach 10% are left out.</p>
+        <div class="panel scroll-x"><svg id="heatmap" class="chart" role="img" aria-label="Heatmap of job communities and skill communities"></svg></div>
+      </div>
+    </section>
+
+    <!-- SALARIES -->
+    <section class="sheet" id="view-salaries" data-view="salaries" hidden>
+      <div class="sheet-head">
+        <span class="eyebrow">Arshkon postings with salary</span>
+        <h2>Salaries</h2>
+        <p class="muted">Salaries come from a second LinkedIn dataset that includes pay. Each posting title was matched to the closest standardized role with sentence embeddings, which connects the pay to the roles and communities of the skill map.</p>
+      </div>
+      <div class="section">
+        <h3>Median salary per job community</h3>
+        <div class="panel"><svg id="sal-comm" class="chart" role="img" aria-label="Median salary per job community"></svg></div>
+        <p class="caption" id="sal-comm-cap"></p>
+      </div>
+      <div class="grid-2">
+        <div class="section">
+          <h3>Skill communities and pay</h3>
+          <div class="panel"><svg id="skill-pay" class="chart" role="img" aria-label="Correlation of skill communities with salary"></svg></div>
+          <p class="caption">Rank correlation across roles between how often a role asks for a skill community and its median salary. This shows an association between roles, not the effect of learning a skill.</p>
+        </div>
+        <div class="section" id="agree-block">
+          <h3>Do the two salary methods agree?</h3>
+          <div class="panel"><svg id="agree" class="chart" role="img" aria-label="Agreement between the two salary methods"></svg></div>
+          <p class="caption" id="agree-cap"></p>
+        </div>
+      </div>
+      <div class="section" id="cleaning-block">
+        <h3>Cleaning the salaries</h3>
+        <div class="panel"><svg id="cleaning" class="chart" role="img" aria-label="Salary distribution and cleaning cut-offs"></svg></div>
+        <p class="caption" id="cleaning-cap"></p>
+      </div>
+    </section>
+
+    <!-- CAREER COMPASS -->
+    <section class="sheet" id="view-career-compass" data-view="career-compass" hidden>
+      <div class="sheet-head">
+        <span class="eyebrow">Interactive tool</span>
+        <h2>Career Compass</h2>
+        <p class="muted">Choose your current role to see the roles with the most similar skill profile, what they pay and which skill communities you would need to strengthen to move there.</p>
+      </div>
+      <div class="compass-controls">
+        <div class="field">
+          <label for="cc-role">Your current role</label>
+          <input id="cc-role" class="input" list="cc-roles" placeholder="e.g. data analyst, registered nurse" autocomplete="off">
+          <datalist id="cc-roles"></datalist>
+        </div>
+        <div class="field">
+          <label for="cc-n">Similar roles shown</label>
+          <select id="cc-n" class="input"><option value="8">8</option><option value="12" selected>12</option><option value="20">20</option></select>
+        </div>
+        <label class="check" for="cc-up"><input type="checkbox" id="cc-up"> Only roles that pay more</label>
+      </div>
+      <div class="msg" id="cc-msg"></div>
+      <div class="summary" id="cc-summary"></div>
+      <div class="compass-body">
+        <div class="panel"><svg id="cc-chart" class="chart" role="img" aria-label="Similar roles by similarity and salary"></svg></div>
+        <div class="panel" id="cc-gap"></div>
+      </div>
+      <div class="panel scroll-x"><table id="cc-table"></table></div>
+      <p class="note" id="cc-note"></p>
+    </section>
+
+    <!-- METHOD -->
+    <section class="sheet" id="view-method" data-view="method" hidden>
+      <div class="sheet-head">
+        <span class="eyebrow">How the map was built</span>
+        <h2>Method</h2>
+      </div>
+      <div class="steps" id="steps"></div>
+      <div class="grid-2" id="tuning-block">
+        <div class="section" id="support-block">
+          <h3>PCY: choosing the support threshold</h3>
+          <div class="panel"><svg id="support" class="chart" role="img" aria-label="Itemsets kept at each support threshold"></svg></div>
+          <p class="caption" id="support-cap"></p>
+        </div>
+        <div class="section" id="buckets-block">
+          <h3>PCY: number of buckets</h3>
+          <div class="panel"><svg id="buckets" class="chart" role="img" aria-label="Candidate pairs by number of buckets"></svg></div>
+          <p class="caption" id="buckets-cap"></p>
+        </div>
+      </div>
+      <div class="section">
+        <h3>Louvain: choosing the resolution</h3>
+        <div class="panel"><svg id="resolution" class="chart" role="img" aria-label="Modularity and number of communities by resolution"></svg></div>
+        <p class="caption" id="res-cap"></p>
+      </div>
+      <div class="grid-2">
+        <div class="section">
+          <h3>Most frequent skill pairs</h3>
+          <div class="panel bars" id="top-support"></div>
+          <p class="caption">Share of postings that list both skills. Frequent pairs are dominated by general skills.</p>
+        </div>
+        <div class="section">
+          <h3>Most associated skill pairs</h3>
+          <div class="panel bars" id="top-lift"></div>
+          <p class="caption" id="lift-cap"></p>
+        </div>
+      </div>
+      <div class="section">
+        <h3>Limitations</h3>
+        <ul class="limits" id="limits"></ul>
+      </div>
+      <div class="section">
+        <h3>Data</h3>
+        <p class="small muted">Skills: <a href="https://www.kaggle.com/datasets/asaniczka/1-3m-linkedin-jobs-and-skills-2024" target="_blank" rel="noopener">1.3M LinkedIn Jobs and Skills (2024)</a>. Salaries: <a href="https://www.kaggle.com/datasets/arshkon/linkedin-job-postings" target="_blank" rel="noopener">LinkedIn Job Postings (2023–2024)</a>.</p>
+      </div>
+    </section>
+  </main>
+</div>
+<div id="tip" hidden></div>
+
+<script>
+const DATA = __DATA__;
+const NS = "http://www.w3.org/2000/svg";
+
+// ---------- helpers ----------
+function h(tag, attrs = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "text") e.textContent = v; else if (k === "cls") e.className = v; else if (v !== null && v !== undefined) e.setAttribute(k, v);
+  }
+  kids.flat().forEach(k => e.append(k));
+  return e;
+}
+function s(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) { if (k === "text") e.textContent = v; else e.setAttribute(k, v); }
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const fmtK = v => "$" + Math.round(v / 1000).toLocaleString("en-US") + "k";
+const fmtInt = v => Math.round(v).toLocaleString("en-US");
+const fmtDiff = v => Math.abs(v) < 500 ? "about the same" : (v >= 0 ? "+" : "−") + fmtK(Math.abs(v));
+const tip = document.getElementById("tip");
+function showTip(evt, nodes) {
+  tip.replaceChildren(...nodes);
+  tip.hidden = false;
+  const pad = 14, w = tip.offsetWidth, hgt = tip.offsetHeight;
+  let x = evt.clientX + pad, y = evt.clientY + pad;
+  if (x + w > window.innerWidth - 8) x = evt.clientX - w - pad;
+  if (y + hgt > window.innerHeight - 8) y = evt.clientY - hgt - pad;
+  tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px";
+}
+function hideTip() { tip.hidden = true; }
+function tipLines(title, lines) {
+  const out = [h("b", { text: title })];
+  lines.forEach(l => { out.push(h("br")); out.push(document.createTextNode(l)); });
+  return out;
+}
+function niceTicks(lo, hi, n = 5) {
+  const span = hi - lo, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map(m => m * mag).find(st => span / st <= n) || 10 * mag;
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+
+// ---------- routing ----------
+const VIEWS = ["overview", "skill-map", "job-roles", "salaries", "career-compass", "method"];
+const rendered = {};
+function route() {
+  const name = VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview";
+  document.querySelectorAll("[data-view]").forEach(v => { v.hidden = v.dataset.view !== name; });
+  document.querySelectorAll(".nav a").forEach(a => a.setAttribute("aria-current", a.getAttribute("href") === "#" + name ? "page" : "false"));
+  if (!rendered[name]) { rendered[name] = true; RENDER[name](); }
+  hideTip();
+  window.scrollTo(0, 0);
+}
+
+// ---------- overview ----------
+function renderOverview() {
+  const st = DATA.stats;
+  const stats = [
+    [fmtInt(st.sample), DATA.text.statSample],
+    [fmtInt(st.pairs), "frequent skill pairs found by PCY"],
+    [st.skillCommunities + " / " + st.roles, "skill communities / job roles"],
+    [fmtInt(st.matchedPostings), "salary postings matched to a role"],
+  ];
+  document.getElementById("stats").append(...stats.map(([v, w]) => h("div", { cls: "stat" }, h("span", { cls: "value", text: v }), h("span", { cls: "what", text: w }))));
+  const steps = DATA.text.pipeline;
+  document.getElementById("pipeline").append(...steps.map(([t, d], i) => h("div", { cls: "step" }, h("span", { cls: "tag", text: String(i + 1).padStart(2, "0") }), h("h3", { text: t }), h("p", { text: d }))));
+  const findings = DATA.findings;
+  document.getElementById("findings").append(...findings.map(([big, t, d]) => h("div", { cls: "finding" }, h("span", { cls: "big", text: big }), h("h3", { text: t }), h("p", { cls: "small muted", text: d }))));
+}
+
+// ---------- network explorer ----------
+function makeExplorer(host, cfg) {
+  const nodes = cfg.nodes, groups = cfg.groups;
+  const gColor = Object.fromEntries(groups.map(g => [g.id, g.color]));
+  const gName = Object.fromEntries(groups.map(g => [g.id, g.name]));
+  const adj = nodes.map(() => []);
+  cfg.edges.forEach((e, k) => { adj[e[0]].push([e[1], k]); adj[e[1]].push([e[0], k]); });
+
+  const box = h("div", { cls: "net-box" });
+  const svg = s("svg", { role: "img", "aria-label": cfg.aria });
+  box.append(svg);
+  const tools = h("div", { cls: "net-tools" });
+  const zin = h("button", { type: "button", "aria-label": "Zoom in", text: "+" });
+  const zout = h("button", { type: "button", "aria-label": "Zoom out", text: "−" });
+  const zfit = h("button", { type: "button", "aria-label": "Fit to view", text: "⤢" });
+  tools.append(zin, zout, zfit);
+  box.append(tools, h("div", { cls: "net-hint", text: "Scroll or use + / − to zoom, drag to move" }));
+
+  const side = h("div", { cls: "side" });
+  const searchId = cfg.key + "-search";
+  const input = h("input", { id: searchId, cls: "input", list: searchId + "-list", placeholder: cfg.placeholder, autocomplete: "off" });
+  const dl = h("datalist", { id: searchId + "-list" });
+  nodes.map(n => n.id).sort().forEach(id => dl.append(h("option", { value: id })));
+  const msg = h("div", { cls: "msg" });
+  const reset = h("button", { type: "button", cls: "btn", text: "Reset view" });
+  side.append(h("div", { cls: "panel field" }, h("label", { for: searchId, text: "Search a " + cfg.item }), input, dl, msg, reset));
+  const info = h("div", { cls: "info" }, h("p", { cls: "muted", text: "Search for a " + cfg.item + " or click a dot to see what it is linked to." }));
+  side.append(h("div", { cls: "panel" }, h("span", { cls: "eyebrow", text: "Selected " + cfg.item }), info));
+  const legend = h("div", { cls: "legend" });
+  const showAll = h("button", { type: "button", cls: "link-btn", text: "Show all" });
+  const hideAll = h("button", { type: "button", cls: "link-btn", text: "Hide all" });
+  side.append(h("div", { cls: "panel" }, h("span", { cls: "eyebrow", text: cfg.legendTitle }), legend, h("div", { cls: "link-btns" }, showAll, hideAll)));
+  host.append(h("div", { cls: "explorer" }, box, side));
+
+  const gEdges = s("g", {}, svg), gNodes = s("g", {}, svg), gLabels = s("g", {}, svg);
+  const edgeEls = cfg.edges.map(e => s("line", { x1: nodes[e[0]].x, y1: nodes[e[0]].y, x2: nodes[e[1]].x, y2: nodes[e[1]].y, class: "edge", "vector-effect": "non-scaling-stroke", "stroke-width": cfg.edgeWidth(e) }, gEdges));
+  const nodeEls = nodes.map((n, i) => {
+    const c = s("circle", { cx: n.x, cy: n.y, r: 6, fill: gColor[n.g] || "#999", class: "node", stroke: "var(--surface)", "stroke-width": 1, "vector-effect": "non-scaling-stroke" }, gNodes);
+    c.addEventListener("pointerenter", ev => showTip(ev, tipLines(n.id, cfg.tipLines(n, gName[n.g]))));
+    c.addEventListener("pointermove", ev => showTip(ev, tipLines(n.id, cfg.tipLines(n, gName[n.g]))));
+    c.addEventListener("pointerleave", hideTip);
+    c.addEventListener("click", ev => { ev.stopPropagation(); if (!moved) select(i, false); });
+    return c;
+  });
+  const order = nodes.map((n, i) => i).sort((a, b) => cfg.importance(nodes[b]) - cfg.importance(nodes[a]));
+  // Label the most important node of each larger group, so the default view names every region without crowding
+  const alwaysLabel = new Set();
+  groups.forEach(g => {
+    const members = order.filter(i => nodes[i].g === g.id);
+    if (members.length >= cfg.labelMinGroup) alwaysLabel.add(members[0]);
+  });
+  const labelEls = nodes.map((n, i) => s("text", { x: n.x, y: n.y, class: "nlabel", "text-anchor": "middle", text: n.id }, gLabels));
+
+  // view box
+  const full = { x: -50, y: -50, w: 1100, h: 1120 };
+  let vb = { ...full };
+  let hiddenGroups = new Set(), selected = null;
+  function pxPerUnit() { const r = svg.getBoundingClientRect(); return Math.min(r.width / vb.w, r.height / vb.h) || 1; }
+  function apply() {
+    svg.setAttribute("viewBox", `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+    const k = pxPerUnit(), zoom = full.w / vb.w;
+    nodes.forEach((n, i) => nodeEls[i].setAttribute("r", cfg.radius(n) / k));
+    const fs = 11.5 / k;
+    const near = selected === null ? null : new Set([selected, ...adj[selected].map(a => a[0])]);
+    labelEls.forEach((t, i) => {
+      const show = !hiddenGroups.has(nodes[i].g) && (near ? near.has(i) : (alwaysLabel.has(i) || zoom >= 2.4));
+      t.setAttribute("font-size", fs);
+      t.setAttribute("y", nodes[i].y - (cfg.radius(nodes[i]) + 4) / k);
+      t.style.display = show ? "" : "none";
+    });
+  }
+  function zoomAt(f, cx, cy) {
+    const nw = Math.min(full.w * 1.2, Math.max(full.w / 14, vb.w / f));
+    const nh = nw * vb.h / vb.w;
+    vb = { x: cx - (cx - vb.x) * nw / vb.w, y: cy - (cy - vb.y) * nh / vb.h, w: nw, h: nh };
+    apply();
+  }
+  function center() { return [vb.x + vb.w / 2, vb.y + vb.h / 2]; }
+  function toUser(ev) {
+    const r = svg.getBoundingClientRect(), k = pxPerUnit();
+    const ox = (r.width - vb.w * k) / 2, oy = (r.height - vb.h * k) / 2;
+    return [vb.x + (ev.clientX - r.left - ox) / k, vb.y + (ev.clientY - r.top - oy) / k];
+  }
+  svg.addEventListener("wheel", ev => { ev.preventDefault(); const [x, y] = toUser(ev); zoomAt(ev.deltaY < 0 ? 1.25 : 0.8, x, y); }, { passive: false });
+  zin.addEventListener("click", () => zoomAt(1.5, ...center()));
+  zout.addEventListener("click", () => zoomAt(1 / 1.5, ...center()));
+  zfit.addEventListener("click", () => { vb = { ...full }; apply(); });
+  let drag = null, moved = false;
+  svg.addEventListener("pointerdown", ev => { drag = { x: ev.clientX, y: ev.clientY, vb: { ...vb } }; moved = false; });
+  window.addEventListener("pointermove", ev => {
+    if (!drag) return;
+    const dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 4) { moved = true; svg.classList.add("dragging"); hideTip(); }
+    if (!moved) return;
+    const k = pxPerUnit();
+    vb = { ...drag.vb, x: drag.vb.x - dx / k, y: drag.vb.y - dy / k };
+    apply();
+  });
+  window.addEventListener("pointerup", () => { drag = null; svg.classList.remove("dragging"); });
+  svg.addEventListener("click", () => { if (!moved && selected !== null) clear(); });
+  window.addEventListener("resize", apply);
+
+  function select(i, focus) {
+    selected = i;
+    const near = new Set([i, ...adj[i].map(a => a[0])]);
+    nodeEls.forEach((c, j) => c.classList.toggle("dimmed", !near.has(j)));
+    const hotEdges = new Set(adj[i].map(a => a[1]));
+    edgeEls.forEach((l, k) => { l.classList.toggle("dimmed", !hotEdges.has(k)); l.classList.toggle("hot", hotEdges.has(k)); });
+    if (focus) { const n = nodes[i]; const w = full.w / 3.2; vb = { x: n.x - w / 2, y: n.y - w / 2, w, h: w }; }
+    apply();
+    const n = nodes[i];
+    const list = adj[i].map(([j, k]) => ({ n: nodes[j], e: cfg.edges[k] })).sort((a, b) => b.e[2] - a.e[2]);
+    info.replaceChildren(
+      h("div", {}, h("b", { text: n.id }), h("div", { cls: "muted small" }, h("span", { cls: "dot", style: "background:" + gColor[n.g] }), " " + gName[n.g])),
+      h("div", { cls: "small muted", text: cfg.detail(n) }),
+      h("div", { cls: "small", text: "Linked to " + list.length + " " + cfg.item + (list.length === 1 ? "" : "s") + ", strongest first:" }),
+      h("ol", {}, list.slice(0, 15).map(l => h("li", {}, l.n.id + " ", h("span", { cls: "num muted", text: "(" + cfg.fmtW(l.e[2]) + ")" }), cfg.edgeNote ? h("span", { cls: "sub", text: cfg.edgeNote(l.e) }) : "")))
+    );
+  }
+  function clear() {
+    selected = null;
+    nodeEls.forEach(c => c.classList.remove("dimmed"));
+    edgeEls.forEach(l => { l.classList.remove("dimmed"); l.classList.remove("hot"); });
+    info.replaceChildren(h("p", { cls: "muted", text: "Search for a " + cfg.item + " or click a dot to see what it is linked to." }));
+    apply();
+  }
+  function search() {
+    const q = input.value.trim().toLowerCase();
+    if (!q) return;
+    let i = nodes.findIndex(n => n.id.toLowerCase() === q);
+    if (i < 0) i = nodes.findIndex(n => n.id.toLowerCase().includes(q));
+    if (i < 0) { msg.textContent = "No " + cfg.item + " matches \"" + input.value.trim() + "\"."; return; }
+    if (hiddenGroups.has(nodes[i].g)) { msg.textContent = "Its community is hidden. Tick it in the legend to show it."; return; }
+    msg.textContent = "";
+    select(i, true);
+  }
+  input.addEventListener("change", search);
+  input.addEventListener("keydown", ev => { if (ev.key === "Enter") search(); });
+  reset.addEventListener("click", () => { input.value = ""; msg.textContent = ""; vb = { ...full }; clear(); });
+
+  function applyFilter() {
+    nodeEls.forEach((c, i) => c.style.display = hiddenGroups.has(nodes[i].g) ? "none" : "");
+    edgeEls.forEach((l, k) => { const e = cfg.edges[k]; l.style.display = hiddenGroups.has(nodes[e[0]].g) || hiddenGroups.has(nodes[e[1]].g) ? "none" : ""; });
+    if (selected !== null && hiddenGroups.has(nodes[selected].g)) clear(); else apply();
+  }
+  const boxes = groups.map(g => {
+    const cb = h("input", { type: "checkbox", id: cfg.key + "-g" + g.id });
+    cb.checked = true;
+    cb.addEventListener("change", () => { if (cb.checked) hiddenGroups.delete(g.id); else hiddenGroups.add(g.id); applyFilter(); });
+    legend.append(h("label", { for: cfg.key + "-g" + g.id }, cb, h("span", { cls: "dot", style: "background:" + g.color }), h("span", { text: g.name }), h("span", { cls: "count", text: String(nodes.filter(n => n.g === g.id).length) })));
+    return [g.id, cb];
+  });
+  showAll.addEventListener("click", () => { hiddenGroups.clear(); boxes.forEach(([, cb]) => cb.checked = true); applyFilter(); });
+  hideAll.addEventListener("click", () => { boxes.forEach(([id, cb]) => { cb.checked = false; hiddenGroups.add(id); }); applyFilter(); });
+  requestAnimationFrame(apply);
+  return { select, apply };
+}
+
+function renderSkillMap() {
+  const S = DATA.skills, maxP = Math.max(...S.nodes.map(n => n.p));
+  makeExplorer(document.getElementById("skill-explorer"), {
+    key: "sk", item: "skill", placeholder: "e.g. python, nursing, sales", legendTitle: "Skill communities", aria: "Skill co-occurrence network",
+    nodes: S.nodes, edges: S.edges, groups: S.groups, labelMinGroup: 8,
+    radius: n => 3.5 + 9 * Math.sqrt(n.p / maxP),
+    importance: n => n.p * 10 + n.deg / 100,
+    edgeWidth: e => 0.6 + 2.2 * e[2] / 25,
+    tipLines: (n, g) => [g, "In " + (n.p * 100).toFixed(1) + "% of postings", n.deg + " linked skills"],
+    detail: n => "Listed in " + (n.p * 100).toFixed(1) + "% of " + DATA.text.sampleWord + " (about " + fmtInt(n.p * DATA.stats.sample) + ").",
+    fmtW: w => "edge score " + w.toFixed(1),
+  });
+}
+
+function renderRoles() {
+  const Rr = DATA.roles, maxN = Math.max(...Rr.nodes.map(n => n.n));
+  makeExplorer(document.getElementById("role-explorer"), {
+    key: "ro", item: "role", placeholder: "e.g. data analyst, registered nurse", legendTitle: "Job communities", aria: "Job role similarity network",
+    nodes: Rr.nodes, edges: Rr.edges, groups: Rr.groups, labelMinGroup: 1,
+    radius: n => 3.5 + 9 * Math.sqrt(n.n / maxN),
+    importance: n => n.n,
+    edgeWidth: e => 0.5 + 2.5 * Math.max(0, (e[2] - 0.5) / 0.5),
+    tipLines: (n, g) => [g, fmtInt(n.n) + " postings in the sample", n.s ? "Median salary " + fmtK(n.s) : "Not enough salary data"],
+    detail: n => fmtInt(n.n) + " postings in the sample. " + (n.s ? "Median salary " + fmtK(n.s) + "." : "Not enough salary data."),
+    fmtW: w => "similarity " + w.toFixed(2),
+    edgeNote: e => "Shared: " + e[3].split(" | ").slice(0, 3).join(", "),
+  });
+  drawHeatmap();
+}
+
+function drawHeatmap() {
+  const H = DATA.heatmap, svg = document.getElementById("heatmap");
+  const left = 210, top = 150, cw = 38, ch = 24, W = left + H.cols.length * cw + 120, Ht = top + H.rows.length * ch + 10;
+  svg.setAttribute("viewBox", `0 0 ${W} ${Ht}`);
+  svg.style.minWidth = "820px";
+  H.cols.forEach((c, j) => {
+    const x = left + j * cw + cw / 2;
+    s("text", { x, y: top - 8, transform: `rotate(-45 ${x} ${top - 8})`, "text-anchor": "start", text: c }, svg);
+  });
+  H.rows.forEach((r, i) => {
+    const y = top + i * ch;
+    s("circle", { cx: 10, cy: y + ch / 2, r: 4.5, fill: H.rowColors[i] }, svg);
+    s("text", { x: 20, y: y + ch / 2 + 4, class: "label-ink", text: r }, svg);
+    H.values[i].forEach((v, j) => {
+      const x = left + j * cw;
+      const cell = s("rect", { x: x + 1, y: y + 1, width: cw - 2, height: ch - 2, rx: 3, fill: "var(--accent)", "fill-opacity": Math.max(0.04, v), stroke: "var(--line)", "stroke-width": 0.5 }, svg);
+      cell.addEventListener("pointermove", ev => showTip(ev, tipLines(r, [H.cols[j] + ": " + Math.round(v * 100) + "% of postings"])));
+      cell.addEventListener("pointerleave", hideTip);
+      if (v >= 0.3) s("text", { x: x + cw / 2, y: y + ch / 2 + 3.5, "text-anchor": "middle", class: "heat-cell-text", style: `fill: ${v > 0.55 ? "var(--surface)" : "var(--ink)"}`, text: Math.round(v * 100) }, svg);
+    });
+  });
+}
+
+// ---------- generic small charts ----------
+function frame(svg, W, Ht, m) { svg.setAttribute("viewBox", `0 0 ${W} ${Ht}`); return { x0: m.l, x1: W - m.r, y0: m.t, y1: Ht - m.b }; }
+
+function renderSalaries() {
+  // community salaries
+  const data = [...DATA.salaryComm].sort((a, b) => b.med - a.med);
+  let svg = document.getElementById("sal-comm");
+  const W = 900, rowH = 30, m = { l: 250, r: 70, t: 14, b: 36 }, Ht = m.t + m.b + data.length * rowH;
+  let f = frame(svg, W, Ht, m);
+  const xmax = Math.max(...data.map(d => d.p75 || d.med)) * 1.12, x = v => f.x0 + v / xmax * (f.x1 - f.x0);
+  niceTicks(0, xmax, 6).forEach(t => { s("line", { x1: x(t), x2: x(t), y1: f.y0, y2: f.y1, class: "tick-line" }, svg); s("text", { x: x(t), y: f.y1 + 18, "text-anchor": "middle", text: fmtK(t) }, svg); });
+  data.forEach((d, i) => {
+    const y = f.y0 + i * rowH + rowH / 2;
+    s("text", { x: f.x0 - 10, y: y + 4, "text-anchor": "end", class: "label-ink", text: d.name }, svg);
+    if (d.p25 != null && d.p75 != null) s("line", { x1: x(d.p25), x2: x(d.p75), y1: y, y2: y, stroke: d.color, "stroke-width": 8, "stroke-linecap": "round", "stroke-opacity": 0.35 }, svg);
+    const dot = s("circle", { cx: x(d.med), cy: y, r: 7, fill: d.color, stroke: "var(--surface)", "stroke-width": 1.5 }, svg);
+    s("text", { x: x(d.p75 || d.med) + 10, y: y + 4, class: "num", text: fmtK(d.med) }, svg);
+    const tl = [fmtInt(d.n) + " matched postings", "Median " + fmtK(d.med)].concat(d.p25 != null ? ["25th–75th percentile " + fmtK(d.p25) + "–" + fmtK(d.p75)] : []);
+    dot.addEventListener("pointermove", ev => showTip(ev, tipLines(d.name, tl))); dot.addEventListener("pointerleave", hideTip);
+  });
+  s("text", { x: (f.x0 + f.x1) / 2, y: Ht - 2, "text-anchor": "middle", text: "Median yearly salary (dot) and " + DATA.text.salRange + " (bar)" }, svg);
+  document.getElementById("sal-comm-cap").textContent = DATA.text.salCommCap || "";
+
+  // skill pay
+  const sp = DATA.skillPay; svg = document.getElementById("skill-pay");
+  const W2 = 450, rh = 18, m2 = { l: 186, r: 16, t: 8, b: 30 }, H2 = m2.t + m2.b + sp.length * rh;
+  f = frame(svg, W2, H2, m2);
+  const xs = v => f.x0 + (v + 0.7) / 1.4 * (f.x1 - f.x0);
+  [-0.6, -0.3, 0, 0.3, 0.6].forEach(t => { s("line", { x1: xs(t), x2: xs(t), y1: f.y0, y2: f.y1, class: t === 0 ? "axis" : "tick-line" }, svg); s("text", { x: xs(t), y: f.y1 + 16, "text-anchor": "middle", text: t.toFixed(1) }, svg); });
+  sp.forEach((d, i) => {
+    const y = f.y0 + i * rh;
+    s("text", { x: f.x0 - 8, y: y + rh / 2 + 4, "text-anchor": "end", class: "label-ink", text: d.name }, svg);
+    s("rect", { x: Math.min(xs(0), xs(d.r)), y: y + 3, width: Math.abs(xs(d.r) - xs(0)), height: rh - 6, rx: 2, fill: d.r >= 0 ? "var(--accent)" : "var(--bad)", "fill-opacity": 0.85 }, svg);
+  });
+
+  // agreement
+  const ag = DATA.salaryComm.filter(d => d.m2 != null); svg = document.getElementById("agree");
+  if (ag.length >= 3) {
+  const W3 = 520, H3 = 430, m3 = { l: 52, r: 16, t: 12, b: 44 };
+  f = frame(svg, W3, H3, m3);
+  const allv = ag.flatMap(d => [d.med, d.m2]), span = Math.max(...allv) - Math.min(...allv);
+  const lo = Math.max(0, Math.floor((Math.min(...allv) - span * 0.08) / 10000) * 10000), hi = Math.ceil((Math.max(...allv) + span * 0.08) / 10000) * 10000;
+  const ax = v => f.x0 + (v - lo) / (hi - lo) * (f.x1 - f.x0), ay = v => f.y1 - (v - lo) / (hi - lo) * (f.y1 - f.y0);
+  niceTicks(lo, hi, 5).forEach(t => {
+    s("line", { x1: ax(t), x2: ax(t), y1: f.y0, y2: f.y1, class: "tick-line" }, svg); s("text", { x: ax(t), y: f.y1 + 16, "text-anchor": "middle", text: fmtK(t) }, svg);
+    s("line", { x1: f.x0, x2: f.x1, y1: ay(t), y2: ay(t), class: "tick-line" }, svg); s("text", { x: f.x0 - 6, y: ay(t) + 4, "text-anchor": "end", text: fmtK(t) }, svg);
+  });
+  s("line", { x1: ax(lo), y1: ay(lo), x2: ax(hi), y2: ay(hi), stroke: "var(--faint)", "stroke-dasharray": "4 4" }, svg);
+  ag.forEach(d => {
+    const c = s("circle", { cx: ax(d.med), cy: ay(d.m2), r: 6.5, fill: d.color, stroke: "var(--surface)", "stroke-width": 1.5 }, svg);
+    c.addEventListener("pointermove", ev => showTip(ev, tipLines(d.name, ["Method 1 (title match): " + fmtK(d.med), "Method 2 (clusters): " + fmtK(d.m2), "Difference " + (d.m2 / d.med * 100 - 100 >= 0 ? "+" : "") + Math.round(d.m2 / d.med * 100 - 100) + "%"])));
+    c.addEventListener("pointerleave", hideTip);
+    const gap = d.m2 / d.med - 1;
+    if (Math.abs(gap) > 0.15 || d.med === Math.max(...ag.map(z => z.med))) {
+      const right = ax(d.med) < (f.x0 + f.x1) / 2;
+      s("text", { x: ax(d.med) + (right ? 10 : -10), y: ay(d.m2) + 4, "text-anchor": right ? "start" : "end", class: "label-ink", text: d.name }, svg);
+    }
+  });
+  s("text", { x: (f.x0 + f.x1) / 2, y: H3 - 6, "text-anchor": "middle", text: "Method 1: title-matched postings (median)" }, svg);
+  s("text", { x: 12, y: (f.y0 + f.y1) / 2, transform: `rotate(-90 12 ${(f.y0 + f.y1) / 2})`, "text-anchor": "middle", text: "Method 2: cluster-based estimate" }, svg);
+  const diffs = ag.map(d => ({ n: d.name, d: d.m2 / d.med - 1 })).sort((a, b) => Math.abs(b.d) - Math.abs(a.d));
+  document.getElementById("agree-cap").textContent = DATA.text.agreeCap || "";
+  } else document.getElementById("agree-block").hidden = true;
+
+  // cleaning histogram (log x, log y)
+  const C = DATA.cleaning; svg = document.getElementById("cleaning");
+  if (!C) { document.getElementById("cleaning-block").hidden = true; return; }
+  const W4 = 900, H4 = 280, m4 = { l: 52, r: 16, t: 14, b: 40 };
+  f = frame(svg, W4, H4, m4);
+  const bx = v => f.x0 + (v - C.bins[0]) / (C.bins[C.bins.length - 1] - C.bins[0]) * (f.x1 - f.x0);
+  const maxC = Math.max(...C.kept), by = c => f.y1 - Math.log10(c + 1) / Math.log10(maxC + 1) * (f.y1 - f.y0);
+  [1, 10, 100, 1000].forEach(t => { s("line", { x1: f.x0, x2: f.x1, y1: by(t), y2: by(t), class: "tick-line" }, svg); s("text", { x: f.x0 - 6, y: by(t) + 4, "text-anchor": "end", text: fmtInt(t) }, svg); });
+  [0, 2, 4, 6, 8].forEach(e => s("text", { x: bx(e), y: f.y1 + 16, "text-anchor": "middle", text: e < 4 ? "$" + fmtInt(Math.pow(10, e)) : (e < 6 ? "$" + Math.pow(10, e - 3) + "k" : "$" + Math.pow(10, e - 6) + "M") }, svg));
+  for (let i = 0; i < C.kept.length; i++) {
+    const x0 = bx(C.bins[i]) + 0.5, w = bx(C.bins[i + 1]) - bx(C.bins[i]) - 1;
+    if (C.kept[i]) s("rect", { x: x0, y: by(C.kept[i]), width: w, height: f.y1 - by(C.kept[i]), fill: "var(--accent)" }, svg);
+    if (C.removed[i]) s("rect", { x: x0, y: by(C.removed[i]), width: w, height: f.y1 - by(C.removed[i]), fill: "var(--bad)", "fill-opacity": 0.85 }, svg);
+  }
+  [C.lo, C.hi].forEach(v => { const xv = bx(Math.log10(v)); s("line", { x1: xv, x2: xv, y1: f.y0, y2: f.y1, stroke: "var(--ink)", "stroke-dasharray": "4 3" }, svg); s("text", { x: xv + 5, y: f.y0 + 12, class: "label-ink", text: fmtK(v) }, svg); });
+  s("rect", { x: f.x1 - 190, y: f.y0, width: 10, height: 10, fill: "var(--accent)" }, svg); s("text", { x: f.x1 - 175, y: f.y0 + 9, text: "Kept " + fmtInt(C.nKept) }, svg);
+  s("rect", { x: f.x1 - 95, y: f.y0, width: 10, height: 10, fill: "var(--bad)" }, svg); s("text", { x: f.x1 - 80, y: f.y0 + 9, text: "Removed " + fmtInt(C.nRemoved) }, svg);
+  s("text", { x: (f.x0 + f.x1) / 2, y: H4 - 4, "text-anchor": "middle", text: "Normalized yearly salary (log scale); number of postings on a log scale" }, svg);
+  document.getElementById("cleaning-cap").textContent = C.caption;
+}
+
+// ---------- career compass ----------
+function renderCompass() {
+  document.getElementById("cc-note").textContent = DATA.text.compassNote;
+  const CP = DATA.compass, groups = DATA.roles.groups;
+  const gColor = Object.fromEntries(groups.map(g => [g.id, g.color]));
+  const gName = Object.fromEntries(groups.map(g => [g.id, g.name]));
+  const roles = CP.roles;
+  const byName = Object.fromEntries(roles.map((r, i) => [r.name, i]));
+  const norms = roles.map(r => Math.sqrt(r.p.reduce((a, v) => a + v * v, 0)) || 1);
+  const sim = (i, j) => roles[i].p.reduce((a, v, k) => a + v * roles[j].p[k], 0) / (norms[i] * norms[j]);
+  const dl = document.getElementById("cc-roles");
+  roles.map(r => r.name).sort().forEach(n => dl.append(h("option", { value: n })));
+  const inp = document.getElementById("cc-role"), selN = document.getElementById("cc-n"), up = document.getElementById("cc-up"), msg = document.getElementById("cc-msg");
+  let cur = byName["data analyst"] ?? 0, target = null;
+
+  function neighbours() {
+    const n = +selN.value;
+    let list = roles.map((r, j) => ({ j, sim: sim(cur, j) })).filter(d => d.j !== cur).sort((a, b) => b.sim - a.sim);
+    const curS = roles[cur].s;
+    if (up.checked && curS) list = list.filter(d => roles[d.j].s && roles[d.j].s > curS);
+    return list.slice(0, n);
+  }
+  function chip(g) { return h("span", { cls: "chip" }, h("span", { cls: "dot", style: "background:" + gColor[g] }), gName[g]); }
+
+  function update() {
+    const r = roles[cur], list = neighbours();
+    const withSal = list.filter(d => roles[d.j].s);
+    const better = r.s ? withSal.filter(d => roles[d.j].s > r.s) : [];
+    if (target === null || !list.some(d => d.j === target)) target = (better[0] || withSal[0] || list[0] || {}).j ?? null;
+
+    // summary cards
+    const sum = document.getElementById("cc-summary");
+    const cards = [h("div", { cls: "sum-card" }, h("span", { cls: "eyebrow", text: "Your role" }), h("span", { cls: "title", text: r.name }), h("div", {}, chip(r.g)),
+      h("span", { cls: "meta", text: r.s ? "Median " + fmtK(r.s) + " from " + r.n + " postings" : "Not enough salary data (" + r.n + " postings)" }))];
+    if (better.length) {
+      const b = better[0], br = roles[b.j];
+      cards.push(h("div", { cls: "sum-card good" }, h("span", { cls: "eyebrow", text: "Closest role that pays more" }), h("span", { cls: "title", text: br.name }),
+        h("span", { cls: "meta" }, h("b", { cls: "up", text: fmtDiff(br.s - r.s) }), " · " + Math.round(b.sim * 100) + "% similar skill profile")));
+      const big = [...better].sort((a, c) => roles[c.j].s - roles[a.j].s)[0], bg = roles[big.j];
+      cards.push(h("div", { cls: "sum-card" }, h("span", { cls: "eyebrow", text: "Largest raise among these roles" }), h("span", { cls: "title", text: bg.name }),
+        h("span", { cls: "meta" }, h("b", { cls: "up", text: fmtDiff(bg.s - r.s) }), " · " + Math.round(big.sim * 100) + "% similar skill profile")));
+    } else {
+      cards.push(h("div", { cls: "sum-card" }, h("span", { cls: "eyebrow", text: "Closest role that pays more" }), h("span", { cls: "meta", text: r.s ? "None of the most similar roles pays more. Try showing 20 roles." : "Salary comparison needs salary data for your role." })));
+      cards.push(h("div", { cls: "sum-card" }, h("span", { cls: "eyebrow", text: "Most similar role" }), h("span", { cls: "title", text: list[0] ? roles[list[0].j].name : "–" }), h("span", { cls: "meta", text: list[0] ? Math.round(list[0].sim * 100) + "% similar skill profile" : "" })));
+    }
+    sum.replaceChildren(...cards);
+    drawChart(list);
+    drawTable(list);
+    drawGap();
+  }
+
+  function drawChart(list) {
+    const svg = document.getElementById("cc-chart");
+    svg.replaceChildren();
+    const W = 620, H = 430, m = { l: 58, r: 26, t: 18, b: 44 };
+    svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const r = roles[cur];
+    const pts = list.filter(d => roles[d.j].s);
+    if (!pts.length) { s("text", { x: W / 2, y: H / 2, "text-anchor": "middle", text: "No similar roles with salary data to show." }, svg); return; }
+    const sims = pts.map(d => d.sim), sals = pts.map(d => roles[d.j].s).concat(r.s ? [r.s] : []);
+    const xlo = Math.min(...sims) - 0.01, xhi = 1.0;
+    let ylo = Math.min(...sals) * 0.88, yhi = Math.max(...sals) * 1.08;
+    const yt = niceTicks(ylo, yhi, 5); ylo = Math.min(ylo, yt[0]);
+    const X = v => m.l + (v - xlo) / (xhi - xlo) * (W - m.l - m.r), Y = v => H - m.b - (v - ylo) / (yhi - ylo) * (H - m.t - m.b);
+    if (r.s) {
+      s("rect", { x: m.l, y: m.t, width: W - m.l - m.r, height: Math.max(0, Y(r.s) - m.t), fill: "var(--region-up)", "fill-opacity": 0.07 }, svg);
+      s("rect", { x: m.l, y: Y(r.s), width: W - m.l - m.r, height: Math.max(0, H - m.b - Y(r.s)), fill: "var(--region-down)", "fill-opacity": 0.06 }, svg);
+      s("text", { x: m.l + 8, y: m.t + 14, style: "fill: var(--good)", text: "Pays more than your role" }, svg);
+      s("text", { x: m.l + 8, y: H - m.b - 8, text: "Pays less" }, svg);
+    }
+    yt.filter(t => t >= ylo && t <= yhi).forEach(t => { s("line", { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), class: "tick-line" }, svg); s("text", { x: m.l - 8, y: Y(t) + 4, "text-anchor": "end", text: fmtK(t) }, svg); });
+    niceTicks(xlo, xhi, 6).filter(t => t >= xlo && t <= xhi).forEach(t => { s("line", { x1: X(t), x2: X(t), y1: H - m.b, y2: H - m.b + 5, class: "axis" }, svg); s("text", { x: X(t), y: H - m.b + 18, "text-anchor": "middle", text: Math.round(t * 100) + "%" }, svg); });
+    s("line", { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, class: "axis" }, svg);
+    s("text", { x: (m.l + W - m.r) / 2, y: H - 8, "text-anchor": "middle", text: "Similarity of skill profile with " + r.name }, svg);
+    s("text", { x: 14, y: (m.t + H - m.b) / 2, transform: `rotate(-90 14 ${(m.t + H - m.b) / 2})`, "text-anchor": "middle", text: "Median yearly salary" }, svg);
+    const hiddenCount = list.length - pts.length;
+    if (hiddenCount) s("text", { x: W - m.r, y: H - m.b - 8, "text-anchor": "end", text: hiddenCount + " similar role" + (hiddenCount > 1 ? "s" : "") + " without enough salary data (see table)" }, svg);
+
+    // star for current role and lines to the bubbles
+    const sx = X(1.0), sy = r.s ? Y(r.s) : null;
+    if (r.s) {
+      s("line", { x1: m.l, x2: W - m.r, y1: sy, y2: sy, stroke: "var(--ink)", "stroke-opacity": 0.5, "stroke-dasharray": "5 4" }, svg);
+      pts.forEach(d => s("line", { x1: sx, y1: sy, x2: X(d.sim), y2: Y(roles[d.j].s), stroke: "var(--faint)", "stroke-opacity": 0.35 }, svg));
+    }
+    const maxN = Math.max(...pts.map(d => roles[d.j].n), 1);
+    const placed = [];
+    const boxes = [];
+    pts.forEach(d => { const rr = 6 + 13 * Math.sqrt(roles[d.j].n / maxN); boxes.push({ x: X(d.sim) - rr, y: Y(roles[d.j].s) - rr, w: 2 * rr, h: 2 * rr }); });
+    if (r.s) boxes.push({ x: sx - 12, y: sy - 12, w: 24, h: 24 });
+    const overlaps = b => boxes.concat(placed).some(o => b.x < o.x + o.w && b.x + b.w > o.x && b.y < o.y + o.h && b.y + b.h > o.y);
+    const order = [...pts].sort((a, b) => (b.j === target) - (a.j === target) || b.sim - a.sim);
+    const labelFor = {};
+    order.forEach(d => {
+      const name = roles[d.j].name, tw = name.length * 6.1, rr = 6 + 13 * Math.sqrt(roles[d.j].n / maxN), cx = X(d.sim), cy = Y(roles[d.j].s);
+      const cands = [[cx - tw / 2, cy - rr - 16], [cx - tw / 2, cy + rr + 3], [cx + rr + 4, cy - 7], [cx - rr - 4 - tw, cy - 7]];
+      for (const [lx, ly] of cands) {
+        const b = { x: lx, y: ly, w: tw, h: 13 };
+        if (b.x < m.l || b.x + b.w > W - 4 || b.y < 2 || b.y + b.h > H - m.b) continue;
+        if (!overlaps(b) || d.j === target) { placed.push(b); labelFor[d.j] = b; break; }
+      }
+    });
+    pts.forEach(d => {
+      const rr = roles[d.j], rad = 6 + 13 * Math.sqrt(rr.n / maxN);
+      const g = s("g", { class: "bubble" + (d.j === target ? " sel" : ""), tabindex: 0, role: "button", "aria-label": rr.name }, svg);
+      s("circle", { cx: X(d.sim), cy: Y(rr.s), r: rad, fill: gColor[rr.g], "fill-opacity": 0.85, stroke: "var(--surface)", "stroke-width": 1.5 }, g);
+      const tl = [gName[rr.g], "Median " + fmtK(rr.s) + (r.s ? " (" + fmtDiff(rr.s - r.s) + ")" : ""), Math.round(d.sim * 100) + "% similar skill profile", rr.n + " salary postings"];
+      g.addEventListener("pointermove", ev => showTip(ev, tipLines(rr.name, tl)));
+      g.addEventListener("pointerleave", hideTip);
+      g.addEventListener("click", () => { target = d.j; update(); });
+      g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); target = d.j; update(); } });
+    });
+    pts.forEach(d => { const b = labelFor[d.j]; if (b) s("text", { x: b.x, y: b.y + 10, class: "blabel", style: d.j === target ? "font-weight:600" : "", text: roles[d.j].name }, svg); });
+    if (r.s) {
+      const star = (cx, cy, R) => Array.from({ length: 10 }, (_, k) => { const a = -Math.PI / 2 + k * Math.PI / 5, rad = k % 2 ? R * 0.45 : R; return (cx + rad * Math.cos(a)).toFixed(1) + "," + (cy + rad * Math.sin(a)).toFixed(1); }).join(" ");
+      const st = s("polygon", { points: star(sx, sy, 11), fill: "var(--ink)", stroke: "var(--surface)", "stroke-width": 1.5 }, svg);
+      st.addEventListener("pointermove", ev => showTip(ev, tipLines(r.name + " (you)", ["Median " + fmtK(r.s), gName[r.g]])));
+      st.addEventListener("pointerleave", hideTip);
+      s("text", { x: sx - 14, y: sy - 14, "text-anchor": "end", class: "blabel", style: "font-weight:600", text: "You: " + fmtK(r.s) }, svg);
+    }
+  }
+
+  function drawTable(list) {
+    const r = roles[cur], t = document.getElementById("cc-table");
+    const head = h("thead", {}, h("tr", {}, h("th", { text: "Similar role" }), h("th", { text: "Job community" }), h("th", { cls: "r", text: "Similarity" }), h("th", { cls: "r", text: "Median salary" }), h("th", { cls: "r", text: "Difference" })));
+    const body = h("tbody", {}, list.map(d => {
+      const rr = roles[d.j], diff = rr.s && r.s ? rr.s - r.s : null;
+      const tr = h("tr", { cls: d.j === target ? "sel" : "", tabindex: 0 },
+        h("td", { text: rr.name }), h("td", {}, chip(rr.g)), h("td", { cls: "r num", text: Math.round(d.sim * 100) + "%" }),
+        h("td", { cls: "r num", text: rr.s ? fmtK(rr.s) : "n/a" }), h("td", { cls: "r num " + (diff === null ? "" : diff >= 0 ? "up" : "down"), text: diff === null ? "n/a" : fmtDiff(diff) }));
+      tr.addEventListener("click", () => { target = d.j; update(); });
+      tr.addEventListener("keydown", ev => { if (ev.key === "Enter") { target = d.j; update(); } });
+      return tr;
+    }));
+    t.replaceChildren(head, body);
+  }
+
+  function drawGap() {
+    const box = document.getElementById("cc-gap");
+    if (target === null) { box.replaceChildren(h("p", { cls: "muted", text: "No similar roles to compare." })); return; }
+    const a = roles[cur], b = roles[target];
+    const gaps = CP.skillGroups.map((name, k) => ({ name, k, d: b.p[k] - a.p[k] })).filter(g => g.d > 0.01).sort((x, y) => y.d - x.d).slice(0, 5);
+    const shared = CP.skillGroups.map((name, k) => ({ name, k, v: Math.min(a.p[k], b.p[k]) })).filter(g => g.v > 0.1).sort((x, y) => y.v - x.v).slice(0, 4);
+    const maxD = Math.max(0.05, ...gaps.map(g => g.d));
+    const diff = a.s && b.s ? b.s - a.s : null;
+    const kids = [
+      h("span", { cls: "eyebrow", text: "Moving to" }),
+      h("h3", { text: b.name }),
+      h("div", { cls: "small muted" }, chip(b.g), " ", diff === null ? "" : h("b", { cls: diff >= 0 ? "up" : "down", text: fmtDiff(diff) + " median salary" })),
+      h("div", { cls: "small", style: "margin-top:10px;font-weight:600", text: "Skill communities to strengthen" }),
+      h("p", { cls: "small muted", text: "How many more percentage points of " + b.name + " postings ask for each group, with its most common skills." }),
+    ];
+    if (!gaps.length) kids.push(h("p", { cls: "small", text: "None: this role asks for the same skill communities as yours or fewer." }));
+    gaps.forEach(g => {
+      kids.push(h("div", { cls: "gap-row" }, h("span", { text: g.name }), h("span", { cls: "gap-track" }, h("span", { cls: "gap-fill", style: "display:block;width:" + Math.round(g.d / maxD * 100) + "%" })), h("span", { cls: "num small", style: "text-align:right", text: "+" + Math.round(g.d * 100) + " pp" })));
+      kids.push(h("div", { cls: "gap-skills" }, CP.groupTop[g.k].slice(0, 4).map(sk => h("span", { text: sk }))));
+    });
+    kids.push(h("div", { cls: "small", style: "margin-top:10px;font-weight:600", text: "Already shared" }));
+    kids.push(h("div", { cls: "gap-skills" }, shared.length ? shared.map(g => h("span", { text: g.name + " · " + Math.round(g.v * 100) + "%" })) : h("span", { text: "None above 10%" })));
+    box.replaceChildren(...kids);
+  }
+
+  function setRole(i) { cur = i; target = null; inp.value = roles[i].name; msg.textContent = ""; update(); }
+  function search() {
+    const q = inp.value.trim().toLowerCase(); if (!q) return;
+    let i = roles.findIndex(r => r.name.toLowerCase() === q);
+    if (i < 0) i = roles.findIndex(r => r.name.toLowerCase().includes(q));
+    if (i < 0) { msg.textContent = "No role matches \"" + inp.value.trim() + "\". Pick one from the list."; return; }
+    setRole(i);
+  }
+  inp.addEventListener("change", search);
+  inp.addEventListener("keydown", ev => { if (ev.key === "Enter") search(); });
+  selN.addEventListener("change", () => { target = null; update(); });
+  up.addEventListener("change", () => { target = null; update(); });
+  setRole(cur);
+}
+
+// ---------- method ----------
+function renderMethod() {
+  const st = DATA.stats;
+  const steps = DATA.text.methodSteps;
+  document.getElementById("steps").append(...steps.map(([t, d], i) => h("div", { cls: "row" }, h("span", { cls: "n", text: String(i + 1).padStart(2, "0") }), h("div", { cls: "section", style: "gap:4px" }, h("h3", { text: t }), h("p", { cls: "small muted", text: d })))));
+
+  document.getElementById("limits").append(...DATA.text.limits.map(x => h("li", { text: x })));
+  document.getElementById("res-cap").textContent = DATA.text.resCap;
+  document.getElementById("lift-cap").textContent = DATA.text.liftCap;
+  const T = DATA.supportTuning, B = DATA.bucketTuning, W = 520, H = 300, m = { l: 56, r: 16, t: 16, b: 44 };
+  let svg, f;
+  if (!T && !B) document.getElementById("tuning-block").hidden = true;
+  if (!T) document.getElementById("support-block").hidden = true; else {
+  document.getElementById("support-cap").textContent = DATA.text.supportCap;
+  svg = document.getElementById("support");
+  f = frame(svg, W, H, m);
+  const sMin = Math.min(...T.map(d => d.min_support)) / 1.25, sMax = Math.max(...T.map(d => d.min_support)) * 1.25;
+  const cMin = Math.max(1, Math.min(...T.map(d => d.frequent_skills))), cMax = Math.max(...T.map(d => d.candidate_pairs));
+  const e0 = Math.floor(Math.log10(cMin)), e1 = Math.log10(cMax * 1.5);
+  const lx = v => f.x0 + (Math.log10(v) - Math.log10(sMin)) / (Math.log10(sMax) - Math.log10(sMin)) * (f.x1 - f.x0);
+  const ly = v => f.y1 - (Math.log10(Math.max(v, 1)) - e0) / (e1 - e0) * (f.y1 - f.y0);
+  Array.from({ length: Math.floor(e1) - e0 + 1 }, (_, i) => Math.pow(10, e0 + i)).forEach(t => { s("line", { x1: f.x0, x2: f.x1, y1: ly(t), y2: ly(t), class: "tick-line" }, svg); s("text", { x: f.x0 - 6, y: ly(t) + 4, "text-anchor": "end", text: fmtInt(t) }, svg); });
+  T.forEach(d => s("text", { x: lx(d.min_support), y: f.y1 + 16, "text-anchor": "middle", text: (d.min_support * 100).toFixed(2) + "%" }, svg));
+  const series = [["candidate_pairs", "Candidate pairs", "var(--faint)"], ["frequent_pairs", "Frequent pairs", "var(--accent)"], ["frequent_skills", "Frequent skills", "var(--good)"]];
+  series.forEach(([k, name, col], si) => {
+    s("polyline", { points: T.map(d => lx(d.min_support) + "," + ly(d[k])).join(" "), fill: "none", stroke: col, "stroke-width": 2 }, svg);
+    T.forEach(d => s("circle", { cx: lx(d.min_support), cy: ly(d[k]), r: 3.5, fill: col }, svg));
+    s("rect", { x: f.x1 - 120, y: f.y0 + si * 16, width: 10, height: 3, fill: col }, svg);
+    s("text", { x: f.x1 - 105, y: f.y0 + si * 16 + 4, text: name }, svg);
+  });
+  const sel = lx(st.support); s("line", { x1: sel, x2: sel, y1: f.y0, y2: f.y1, stroke: "var(--ink)", "stroke-dasharray": "4 3", "stroke-opacity": 0.6 }, svg);
+  s("text", { x: (f.x0 + f.x1) / 2, y: H - 6, "text-anchor": "middle", text: "Minimum support (log scale); counts on a log scale" }, svg);
+
+  }
+  // buckets
+  if (!B) document.getElementById("buckets-block").hidden = true; else {
+  document.getElementById("buckets-cap").textContent = DATA.text.bucketsCap;
+  svg = document.getElementById("buckets");
+  f = frame(svg, W, H, m);
+  const maxB = Math.max(...B.map(d => d.candidate_pairs)) * 1.1, bw = (f.x1 - f.x0) / B.length;
+  const yb = v => f.y1 - v / maxB * (f.y1 - f.y0);
+  niceTicks(0, maxB, 4).forEach(t => { s("line", { x1: f.x0, x2: f.x1, y1: yb(t), y2: yb(t), class: "tick-line" }, svg); s("text", { x: f.x0 - 6, y: yb(t) + 4, "text-anchor": "end", text: fmtInt(t) }, svg); });
+  B.forEach((d, i) => {
+    const x = f.x0 + i * bw + bw * 0.2;
+    s("rect", { x, y: yb(d.candidate_pairs), width: bw * 0.6, height: f.y1 - yb(d.candidate_pairs), fill: d.n_buckets === st.buckets ? "var(--accent)" : "var(--faint)", rx: 2 }, svg);
+    s("text", { x: x + bw * 0.3, y: yb(d.candidate_pairs) - 6, "text-anchor": "middle", class: "num", text: fmtInt(d.candidate_pairs) }, svg);
+    s("text", { x: x + bw * 0.3, y: f.y1 + 16, "text-anchor": "middle", text: d.n_buckets / 1000 + "k" }, svg);
+  });
+  s("line", { x1: f.x0, x2: f.x1, y1: yb(B[0].frequent_pairs), y2: yb(B[0].frequent_pairs), stroke: "var(--bad)", "stroke-dasharray": "4 3" }, svg);
+  s("line", { x1: f.x1 - 150, x2: f.x1 - 130, y1: f.y0 + 4, y2: f.y0 + 4, stroke: "var(--bad)", "stroke-dasharray": "4 3" }, svg);
+  s("text", { x: f.x1 - 124, y: f.y0 + 8, style: "fill: var(--bad)", text: "Frequent pairs: " + fmtInt(B[0].frequent_pairs) }, svg);
+  s("text", { x: (f.x0 + f.x1) / 2, y: H - 6, "text-anchor": "middle", text: "Number of buckets; bars show candidate pairs counted in pass 2" }, svg);
+  }
+
+  // resolution: modularity line + community bars
+  svg = document.getElementById("resolution");
+  const RS = DATA.resolutions, W2 = 900, H2 = 290, m2 = { l: 56, r: 56, t: 20, b: 44 };
+  f = frame(svg, W2, H2, m2);
+  const rLo = RS[0].res - 0.25, rHi = RS[RS.length - 1].res + 0.25, qs = RS.map(d => d.q), qLo = Math.floor((Math.min(...qs) - 0.02) * 50) / 50, qHi = Math.ceil((Math.max(...qs) + 0.01) * 50) / 50, kMax = Math.ceil(Math.max(...RS.map(d => d.k)) * 1.15 / 10) * 10;
+  const rx = v => f.x0 + (v - rLo) / (rHi - rLo) * (f.x1 - f.x0);
+  const qy = v => f.y1 - (v - qLo) / (qHi - qLo) * (f.y1 - f.y0);
+  const ky = v => f.y1 - v / kMax * (f.y1 - f.y0);
+  niceTicks(qLo, qHi, 5).forEach(t => { s("line", { x1: f.x0, x2: f.x1, y1: qy(t), y2: qy(t), class: "tick-line" }, svg); s("text", { x: f.x0 - 6, y: qy(t) + 4, "text-anchor": "end", style: "fill: var(--accent)", text: t.toFixed(2) }, svg); });
+  niceTicks(0, kMax, 4).forEach(t => s("text", { x: f.x1 + 6, y: ky(t) + 4, style: "fill: var(--muted)", text: t }, svg));
+  RS.forEach(d => {
+    s("rect", { x: rx(d.res) - 11, y: ky(d.k), width: 22, height: f.y1 - ky(d.k), fill: Math.abs(d.res - st.resolution) < 1e-9 ? "var(--ink)" : "var(--faint)", "fill-opacity": Math.abs(d.res - st.resolution) < 1e-9 ? 0.35 : 0.22, rx: 2 }, svg);
+    s("text", { x: rx(d.res), y: ky(d.k) - 5, "text-anchor": "middle", class: "num", text: d.k }, svg);
+    s("text", { x: rx(d.res), y: f.y1 + 16, "text-anchor": "middle", text: d.res }, svg);
+  });
+  s("polyline", { points: RS.map(d => rx(d.res) + "," + qy(d.q)).join(" "), fill: "none", stroke: "var(--accent)", "stroke-width": 2.5 }, svg);
+  RS.forEach(d => s("circle", { cx: rx(d.res), cy: qy(d.q), r: Math.abs(d.res - st.resolution) < 1e-9 ? 6 : 4, fill: "var(--accent)" }, svg));
+  s("text", { x: (f.x0 + f.x1) / 2, y: H2 - 6, "text-anchor": "middle", text: "Louvain resolution; line = modularity (left axis), bars = number of communities (right axis)" }, svg);
+
+  // pairs
+  const bars = (id, rows, val, fmt) => {
+    const max = Math.max(...rows.map(val));
+    document.getElementById(id).append(...rows.map(r => h("div", { cls: "bar-row" }, h("span", { text: r.pair }), h("span", { cls: "track" }, h("span", { cls: "fill", style: "display:block;width:" + (val(r) / max * 100).toFixed(1) + "%" })), h("span", { cls: "v", text: fmt(r) }))));
+  };
+  bars("top-support", DATA.topSupport, r => r.support, r => (r.support * 100).toFixed(1) + "%");
+  bars("top-lift", DATA.topLift, r => r.lift, r => "×" + Math.round(r.lift));
+}
+
+const RENDER = { "overview": renderOverview, "skill-map": renderSkillMap, "job-roles": renderRoles, "salaries": renderSalaries, "career-compass": renderCompass, "method": renderMethod };
+window.addEventListener("hashchange", route);
+route();
+</script>
+
+</body>
+</html>
