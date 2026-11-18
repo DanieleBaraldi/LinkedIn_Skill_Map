@@ -1,24 +1,30 @@
 community,label,weighted_salary,roles
 2,python · sql,128011.73740107012,279
 1,project management · engineering,100433.62129838746,289
-12,data analysis · reporting,96902.79902086382,289
-9,budgeting · accounting,96466.77303296751,288
-8,collaboration · critical thinking,92766.08444583062,289
-18,planning · assessment,92759.16582839984,288
-20,diversity · inclusion,90998.1358822815,289
-6,training · decision making,87488.32891353754,289
+8,budgeting · accounting,96466.77303296751,288
+16,collaboration · research,96191.84104472623,289
+15,data analysis · reporting,95978.62277183158,289
+19,decision making · supervision,93001.096513081,289
+21,planning · assessment,92759.16582839984,288
+13,conflict resolution · coaching,92244.26233089207,289
+25,diversity · inclusion,90998.1358822815,289
+9,interpersonal skills · organizational skills,88215.52738415255,289
 14,excel · powerpoint,87395.89020756845,287
 0,patient care · nursing,86432.9862307654,289
-3,interpersonal skills · organizational skills,85132.71060384394,289
-4,sales · negotiation,84922.41606997132,289
-16,safety · troubleshooting,83133.97032144821,289
-17,case management · counseling,82814.24290407078,233
-13,documentation · cpr,82778.18705425701,287
-19,hvac · plumbing,76819.20467416056,193
-15,ability to work in a fastpaced environment · ability to work independently,73219.84687723478,288
-5,inventory management · scheduling,67920.49670639346,288
-11,cash handling · supervisory experience,66502.64742832228,288
-10,merchandising · retail experience,62182.08395137346,280
-7,lifting · standing,59183.709417514794,269
-21,barber license · cosmetology license,49946.05517528822,15
-22,cashier · stocker,46314.05490112257,54
+17,critical thinking · professionalism,85629.47886309537,289
+3,sales · negotiation,84922.41606997132,289
+23,microsoft office · data entry,83506.17517821834,289
+18,safety · troubleshooting,83133.97032144821,289
+20,case management · counseling,82814.24290407078,233
+12,documentation · cpr,82778.18705425701,287
+11,multitasking · adaptability,80492.12516756855,289
+26,time management · stress management,79761.82872553648,289
+6,attention to detail · team player,78362.2145115301,289
+7,training · scheduling,77737.26394231878,289
+24,hvac · plumbing,76819.20467416056,193
+10,cash handling · supervisory experience,66502.64742832228,288
+5,inventory management · merchandising,64316.82979934089,288
+4,lifting · standing,59183.709417514794,269
+27,barber license · cosmetology license,49946.05517528822,15
+22,food preparation · sanitation,47285.91462886912,169
+28,cashier · stocker,46314.05490112257,54

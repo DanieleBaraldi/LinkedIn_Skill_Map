@@ -33,9 +33,9 @@ def parse_args():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--min-support", type=float, default=0.0025)
     parser.add_argument("--buckets", type=int, default=250_000)
-    parser.add_argument("--min-lift", type=float, default=1.2)
-    parser.add_argument("--max-prevalence", type=float, default=0.10)
-    parser.add_argument("--skill-resolution", type=float, default=3.0)
+    parser.add_argument("--min-lift", type=float, default=1.5)
+    parser.add_argument("--max-prevalence", type=float, default=0.15)
+    parser.add_argument("--skill-resolution", type=float, default=4.0)
     parser.add_argument("--role-resolution", type=float, default=1.5)
     parser.add_argument(
         "--min-title-similarity", type=float, default=0.45,

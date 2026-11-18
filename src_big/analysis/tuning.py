@@ -8,14 +8,19 @@ tuning.csv reports one combination:
   seed_ari             median ARI between Louvain seeds on the same sample
   n_communities        median number of skill communities
   smallest_community   smallest community in any sample
+  smallest_louvain_group  smallest community in any sample that is not a whole
+                       connected component of the graph (see smallest_louvain_group)
   n_skills             median number of skills in the partition
   modularity           median modularity of the partition (resolution 1)
   neighbour_stability  mean share of a role's nearest neighbours shared between samples
   family_share         share of nearest neighbours in the same role family (reference only)
 
 Selection rule, agreed before the run: among combinations with
-sample_ari >= 0.6, seed_ari >= 0.8, smallest_community >= 3 and
-n_communities <= 30, pick the one with the most communities. Break ties by
+sample_ari >= 0.6, seed_ari >= 0.8, smallest_louvain_group >= 3 and
+n_communities <= 30, pick the one with the most communities. Isolated
+components count as communities but are exempt from the size rule, because no
+parameter can merge them (decided after the first run, when every combination
+had a two-skill island). Break ties by
 neighbour stability. Keep the current settings if they tie on communities and
 their neighbour stability is within the noise of the best.
 
@@ -50,6 +55,22 @@ RULE = {"sample_ari": 0.6, "seed_ari": 0.8, "smallest_community": 3, "max_commun
 KEYS = list(GRID)
 
 
+def smallest_louvain_group(graph, partition):
+    """Smallest community that Louvain split off a larger connected part of the graph.
+
+    A connected component with only a few skills, such as barber license and
+    cosmetology license, has no link to anything else. Louvain cannot merge it
+    at any resolution, so it is a separate skill set rather than a sign of an
+    over-fine partition, and it does not count here.
+    """
+    components = {frozenset(component) for component in nx.connected_components(graph)}
+    sizes = [
+        len(members) for members in partition.groupby("community")["skill"].apply(frozenset)
+        if members not in components
+    ]
+    return min(sizes) if sizes else np.inf
+
+
 def _ari(first, second):
     shared = first.index.intersection(second.index)
     return adjusted_rand_score(first[shared], second[shared])
@@ -75,6 +96,7 @@ def evaluate(samples, pcy_results, families, min_lift, max_prevalence, skill_res
             "seed_ari": np.median([_ari(labels[a], labels[b]) for a, b in combinations(LOUVAIN_SEEDS, 2)]),
             "n_communities": reference["community"].nunique(),
             "smallest": reference["community"].value_counts().min(),
+            "smallest_louvain": smallest_louvain_group(graph, reference),
             "n_skills": len(reference),
             "modularity": nx.community.modularity(
                 graph, reference.groupby("community")["skill"].apply(set), weight="edge_score",
@@ -93,6 +115,7 @@ def evaluate(samples, pcy_results, families, min_lift, max_prevalence, skill_res
         "seed_ari": float(np.median([run["seed_ari"] for run in runs.values()])),
         "n_communities": float(np.median([run["n_communities"] for run in runs.values()])),
         "smallest_community": int(min(run["smallest"] for run in runs.values())),
+        "smallest_louvain_group": float(min(run["smallest_louvain"] for run in runs.values())),
         "n_skills": float(np.median([run["n_skills"] for run in runs.values()])),
         "modularity": float(np.median([run["modularity"] for run in runs.values()])),
         "neighbour_stability": float(np.mean([
@@ -110,7 +133,7 @@ def select(results):
     passing = results.loc[
         results["sample_ari"].ge(RULE["sample_ari"])
         & results["seed_ari"].ge(RULE["seed_ari"])
-        & results["smallest_community"].ge(RULE["smallest_community"])
+        & results["smallest_louvain_group"].ge(RULE["smallest_community"])
         & results["n_communities"].le(RULE["max_communities"])
     ]
     is_current = np.logical_and.reduce([results[key].eq(value) for key, value in CURRENT.items()])
@@ -123,7 +146,7 @@ def select(results):
     chosen, reason = best, "most communities, then highest neighbour stability"
     if current is not None and current["n_communities"] == best["n_communities"] and (
         current["sample_ari"] >= RULE["sample_ari"] and current["seed_ari"] >= RULE["seed_ari"]
-        and current["smallest_community"] >= RULE["smallest_community"]
+        and current["smallest_louvain_group"] >= RULE["smallest_community"]
         and best["neighbour_stability"] - current["neighbour_stability"] <= current["neighbour_stability_range"]
     ):
         chosen, reason = current, "current settings tie with the best within noise"

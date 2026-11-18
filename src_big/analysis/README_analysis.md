@@ -46,8 +46,11 @@ python src_big/analysis/run_analysis.py --full --stage skills
 ```
 
 Use `--help` to see the parameter overrides. Skill-graph edges are filtered
-by PCY's minimum support and by `--min-lift` (1.2). Both are shares, so they
-mean the same thing at any sample size (`docs/adr/0002`). There is no edge cap.
+by PCY's minimum support (0.25%) and by `--min-lift` (1.5). Both are shares, so
+they mean the same thing at any sample size (`docs/adr/0002`). There is no edge
+cap. The specialized graph leaves out skills in more than 15% of postings
+(`--max-prevalence`), and Louvain uses `--skill-resolution` 4. These values were
+chosen by the tuning rule (`docs/adr/0005`).
 `--min-title-similarity` (0.45) leaves poorly classified postings out of the
 role profiles while keeping their skills (`docs/adr/0003`). Role clusters use
 `--role-resolution` 1.5 by default.

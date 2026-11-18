@@ -14,9 +14,9 @@
     "seed": 42,
     "min_support": 0.0025,
     "buckets": 250000,
-    "min_lift": 1.2,
-    "max_prevalence": 0.1,
-    "skill_resolution": 3.0,
+    "min_lift": 1.5,
+    "max_prevalence": 0.15,
+    "skill_resolution": 4.0,
     "role_resolution": 1.5,
     "min_title_similarity": 0.45,
     "min_role_postings": 20,
@@ -25,8 +25,8 @@
     "neighbors": 3,
     "family": null
   },
-  "skill_communities_full": 26,
-  "skill_communities_specialized": 23,
+  "skill_communities_full": 32,
+  "skill_communities_specialized": 29,
   "roles_in_map": 291,
   "role_clusters": 18
 }

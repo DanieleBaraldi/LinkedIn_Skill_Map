@@ -1,32 +1,32 @@
 standardized_role,role_cluster
-automotive technician,0
-buyer,0
-carpenter,0
-chemical engineer,0
-construction estimator,0
-construction manager,0
-construction project manager,0
-construction superintendent,0
-construction worker,0
-controls engineer,0
-energy engineer,0
-environmental engineer,0
-field engineer,0
-field service technician,0
-industrial engineer,0
-installer,0
-land surveyor,0
-manufacturing engineer,0
-process engineer,0
-procurement manager,0
-procurement specialist,0
-project coordinator,0
-project engineer,0
-project manager,0
-quality engineer,0
-renewable energy engineer,0
-service technician,0
-supply chain manager,0
+account executive,0
+account manager,0
+attorney,0
+banker,0
+business development manager,0
+business development representative,0
+claims adjuster,0
+customer success manager,0
+financial advisor,0
+financial consultant,0
+inside sales representative,0
+insurance agent,0
+insurance underwriter,0
+leasing consultant,0
+legal counsel,0
+mortgage loan officer,0
+outside sales representative,0
+property manager,0
+real estate agent,0
+recruiter,0
+sales consultant,0
+sales development representative,0
+sales manager,0
+sales representative,0
+talent acquisition specialist,0
+tax accountant,0
+underwriter,0
+academic advisor,1
 brand manager,1
 business consultant,1
 business operations manager,1
@@ -38,8 +38,8 @@ creative director,1
 editor,1
 government affairs specialist,1
 graphic designer,1
-it manager,1
-legal counsel,1
+journalist,1
+learning and development specialist,1
 management consultant,1
 marketing coordinator,1
 marketing manager,1
@@ -47,246 +47,246 @@ marketing specialist,1
 product designer,1
 product manager,1
 product marketing manager,1
-program manager,1
+program coordinator,1
 public policy analyst,1
 public relations specialist,1
 social media specialist,1
 strategy consultant,1
-technology consultant,1
-account executive,2
-account manager,2
-banker,2
-business development manager,2
-business development representative,2
-claims adjuster,2
-customer success manager,2
-financial advisor,2
-financial consultant,2
-inside sales representative,2
-insurance agent,2
-insurance underwriter,2
-leasing consultant,2
-mortgage loan officer,2
-outside sales representative,2
-property manager,2
-real estate agent,2
-recruiter,2
-sales consultant,2
-sales development representative,2
-sales manager,2
-sales representative,2
-talent acquisition specialist,2
-tax accountant,2
-underwriter,2
-ai engineer,3
-ai researcher,3
-analytics engineer,3
-cloud architect,3
-cloud engineer,3
-computer vision engineer,3
-data scientist,3
-database administrator,3
-embedded software engineer,3
-game developer,3
-machine learning scientist,3
-mobile developer,3
-nlp engineer,3
-penetration tester,3
-security architect,3
-security engineer,3
-software engineer,3
-ui designer,3
-ux designer,3
-web designer,3
-web developer,3
-actuary,4
-automation engineer,4
-business analyst,4
-business intelligence analyst,4
+buyer,2
+chemical engineer,2
+chemist,2
+construction estimator,2
+construction manager,2
+construction project manager,2
+construction superintendent,2
+controls engineer,2
+energy engineer,2
+environmental engineer,2
+field engineer,2
+industrial engineer,2
+laboratory manager,2
+land surveyor,2
+manufacturing engineer,2
+process engineer,2
+procurement manager,2
+procurement specialist,2
+project coordinator,2
+project engineer,2
+qa engineer,2
+quality engineer,2
+renewable energy engineer,2
+supply chain manager,2
+allied health professional,3
+certified nursing assistant,3
+ct technologist,3
+dental assistant,3
+dental hygienist,3
+dentist,3
+licensed practical nurse,3
+medical assistant,3
+nurse manager,3
+nurse practitioner,3
+occupational therapist,3
+patient care technician,3
+physical therapist,3
+physician,3
+physician assistant,3
+radiologic technologist,3
+registered nurse,3
+respiratory therapist,3
+surgeon,3
+veterinarian,3
+ai engineer,4
+cloud architect,4
+cloud engineer,4
+computer vision engineer,4
 cybersecurity analyst,4
-data analyst,4
-information security manager,4
-market research analyst,4
-marketing analyst,4
-mlops engineer,4
-network engineer,4
-operations analyst,4
-product analyst,4
+database administrator,4
+embedded software engineer,4
+game developer,4
+mobile developer,4
+nlp engineer,4
+penetration tester,4
 product owner,4
-scrum master,4
-seo specialist,4
-site reliability engineer,4
-software tester,4
-solutions architect,4
-systems administrator,4
-allied health professional,5
-certified nursing assistant,5
-ct technologist,5
-dental assistant,5
-dental hygienist,5
-dentist,5
-licensed practical nurse,5
-medical assistant,5
-nurse manager,5
-nurse practitioner,5
-occupational therapist,5
-patient care technician,5
-physical therapist,5
-physician,5
-physician assistant,5
-radiologic technologist,5
-registered nurse,5
-respiratory therapist,5
-surgeon,5
-veterinarian,5
-assembly technician,6
-chemist,6
-electrical technician,6
-electrician,6
-hvac technician,6
-it support specialist,6
-laboratory technician,6
-machine operator,6
-machinist,6
-maintenance technician,6
-manufacturing technician,6
-mechanic,6
-mechanical technician,6
-medical technologist,6
-plumber,6
-production worker,6
-qa engineer,6
-quality inspector,6
-technical support specialist,6
-welder,6
-academic advisor,7
-attorney,7
-caregiver,7
-fitness instructor,7
-human resources business partner,7
-human resources generalist,7
-human resources manager,7
-instructor,7
-journalist,7
-learning and development specialist,7
-personal trainer,7
-professor,7
-program coordinator,7
-security officer,7
-security supervisor,7
-special education teacher,7
-sports coach,7
-teacher,7
-teaching assistant,7
-administrative assistant,8
-administrative coordinator,8
-data entry clerk,8
-executive assistant,8
-front desk agent,8
-hair stylist,8
-healthcare administrator,8
-human resources assistant,8
-human resources coordinator,8
-legal assistant,8
-logistics coordinator,8
-office manager,8
-operations coordinator,8
-operations specialist,8
-paralegal,8
-pharmacy technician,8
-phlebotomist,8
-receptionist,8
-barista,9
-bartender,9
-chef,9
-cook,9
-delivery driver,9
-forklift operator,9
-host,9
-housekeeper,9
-line cook,9
-material handler,9
-package handler,9
-server,9
-truck driver,9
-utility technician,9
-warehouse associate,9
-general manager,10
-hotel manager,10
-inventory specialist,10
-laboratory manager,10
-logistics manager,10
-maintenance manager,10
-maintenance supervisor,10
-operations manager,10
-production manager,10
-production supervisor,10
-restaurant manager,10
-site supervisor,10
-warehouse manager,10
-warehouse supervisor,10
+security architect,4
+security engineer,4
+software engineer,4
+ui designer,4
+ux designer,4
+web designer,4
+web developer,4
+assembly technician,5
+electrical technician,5
+electrician,5
+hvac technician,5
+it support specialist,5
+laboratory technician,5
+machine operator,5
+machinist,5
+maintenance technician,5
+manufacturing technician,5
+mechanic,5
+mechanical technician,5
+medical technologist,5
+plumber,5
+production worker,5
+quality inspector,5
+technical support specialist,5
+utility technician,5
+welder,5
+automotive technician,6
+barista,6
+bartender,6
+carpenter,6
+cashier,6
+chef,6
+construction worker,6
+cook,6
+delivery driver,6
+field service technician,6
+hair stylist,6
+host,6
+housekeeper,6
+installer,6
+line cook,6
+package handler,6
+server,6
+service technician,6
+truck driver,6
+assistant operations manager,7
+assistant store manager,7
+beautician,7
+customer service representative,7
+forklift operator,7
+general manager,7
+hotel manager,7
+inventory specialist,7
+material handler,7
+merchandising manager,7
+merchandising specialist,7
+restaurant manager,7
+retail sales associate,7
+retail supervisor,7
+store manager,7
+warehouse associate,7
+warehouse manager,7
+warehouse supervisor,7
+accountant,8
+accounting manager,8
+accounts payable specialist,8
+accounts receivable specialist,8
+assistant controller,8
+auditor,8
+bookkeeper,8
+controller,8
+credit analyst,8
+financial analyst,8
+investment analyst,8
+payroll specialist,8
+portfolio manager,8
+real estate analyst,8
+staff accountant,8
+tax manager,8
+treasury analyst,8
+administrative assistant,9
+administrative coordinator,9
+data entry clerk,9
+executive assistant,9
+front desk agent,9
+human resources assistant,9
+human resources coordinator,9
+legal assistant,9
+logistics coordinator,9
+logistics manager,9
+office manager,9
+operations coordinator,9
+operations specialist,9
+paralegal,9
+pharmacy technician,9
+phlebotomist,9
+receptionist,9
+actuary,10
+ai researcher,10
+analytics engineer,10
+business analyst,10
+business intelligence analyst,10
+data analyst,10
+data scientist,10
+digital marketing specialist,10
+energy analyst,10
+machine learning scientist,10
+market research analyst,10
+marketing analyst,10
+operations analyst,10
+product analyst,10
+seo specialist,10
+supply chain analyst,10
+behavior analyst,11
 biologist,11
-compensation and benefits specialist,11
-compliance manager,11
-compliance specialist,11
-digital marketing specialist,11
-energy analyst,11
-people operations specialist,11
+case manager,11
+clinical research associate,11
+clinical research coordinator,11
+healthcare administrator,11
+licensed therapist,11
+medical director,11
+pharmacist,11
+psychologist,11
 research assistant,11
 research associate,11
 research scientist,11
-risk analyst,11
-supply chain analyst,11
-assistant operations manager,12
-assistant store manager,12
-beautician,12
-cashier,12
-customer service representative,12
-merchandising manager,12
-merchandising specialist,12
-retail sales associate,12
-retail supervisor,12
-store manager,12
-behavior analyst,13
-case manager,13
-clinical research associate,13
-clinical research coordinator,13
-licensed therapist,13
-medical director,13
-pharmacist,13
-psychologist,13
-school counselor,13
-social worker,13
-accountant,14
-accounting manager,14
-assistant controller,14
-auditor,14
-bookkeeper,14
-controller,14
-financial analyst,14
-staff accountant,14
-tax manager,14
-civil engineer,15
-civil engineering technician,15
-content writer,15
-design engineer,15
-electrical engineer,15
-industrial designer,15
-interior designer,15
-mechanical engineer,15
-power systems engineer,15
-accounts payable specialist,16
-accounts receivable specialist,16
-credit analyst,16
-investment analyst,16
-payroll specialist,16
-portfolio manager,16
-real estate analyst,16
-treasury analyst,16
-backend developer,17
-data engineer,17
-devops engineer,17
-frontend developer,17
-full stack developer,17
-generative ai engineer,17
-machine learning engineer,17
+school counselor,11
+social worker,11
+caregiver,12
+fitness instructor,12
+human resources business partner,12
+human resources generalist,12
+human resources manager,12
+maintenance manager,12
+maintenance supervisor,12
+operations manager,12
+personal trainer,12
+production manager,12
+production supervisor,12
+security officer,12
+security supervisor,12
+site supervisor,12
+sports coach,12
+compensation and benefits specialist,13
+compliance manager,13
+compliance specialist,13
+information security manager,13
+it manager,13
+mlops engineer,13
+people operations specialist,13
+program manager,13
+project manager,13
+risk analyst,13
+scrum master,13
+solutions architect,13
+technology consultant,13
+civil engineer,14
+civil engineering technician,14
+content writer,14
+design engineer,14
+electrical engineer,14
+industrial designer,14
+interior designer,14
+mechanical engineer,14
+power systems engineer,14
+backend developer,15
+data engineer,15
+devops engineer,15
+frontend developer,15
+full stack developer,15
+generative ai engineer,15
+machine learning engineer,15
+automation engineer,16
+network engineer,16
+site reliability engineer,16
+software tester,16
+systems administrator,16
+instructor,17
+professor,17
+special education teacher,17
+teacher,17
+teaching assistant,17

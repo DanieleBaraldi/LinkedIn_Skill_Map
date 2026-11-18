@@ -2,41 +2,47 @@ kind,id,size,label,top_members,named
 skill_community,0,27,patient care · nursing,bls · nursing · patient care,False
 skill_community,1,21,project management · engineering,budget management · engineering · project management,False
 skill_community,2,17,python · sql,java · python · sql,False
-skill_community,3,16,interpersonal skills · organizational skills,interpersonal skills · multitasking · organizational skills,False
-skill_community,4,16,sales · negotiation,negotiation · sales · travel,False
-skill_community,5,14,inventory management · scheduling,food safety · inventory management · scheduling,False
-skill_community,6,14,training · decision making,conflict resolution · decision making · training,False
-skill_community,7,12,lifting · standing,bending · lifting · standing,False
-skill_community,8,11,collaboration · critical thinking,collaboration · critical thinking · research,False
-skill_community,9,9,budgeting · accounting,accounting · budgeting · team leadership,False
-skill_community,10,9,merchandising · retail experience,merchandising · physical stamina · retail experience,False
-skill_community,11,8,cash handling · supervisory experience,cash handling · fastpaced environment · supervisory experience,False
-skill_community,12,8,data analysis · reporting,data analysis · reporting · risk management,False
-skill_community,13,7,documentation · cpr,cpr · documentation · patient education,False
+skill_community,3,16,sales · negotiation,negotiation · sales · travel,False
+skill_community,4,12,lifting · standing,bending · lifting · standing,False
+skill_community,5,12,inventory management · merchandising,inventory management · merchandising · retail experience,False
+skill_community,6,10,attention to detail · team player,ability to work in a fastpaced environment · attention to detail · team player,False
+skill_community,7,10,training · scheduling,food safety · scheduling · training,False
+skill_community,8,9,budgeting · accounting,accounting · budgeting · team leadership,False
+skill_community,9,9,interpersonal skills · organizational skills,analytical skills · interpersonal skills · organizational skills,False
+skill_community,10,8,cash handling · supervisory experience,cash handling · fastpaced environment · supervisory experience,False
+skill_community,11,8,multitasking · adaptability,adaptability · flexibility · multitasking,False
+skill_community,12,7,documentation · cpr,cpr · documentation · patient education,False
+skill_community,13,7,conflict resolution · coaching,coaching · conflict resolution · team management,False
 skill_community,14,6,excel · powerpoint,excel · microsoft word · powerpoint,False
-skill_community,15,5,ability to work in a fastpaced environment · ability to work independently,ability to work in a fastpaced environment · ability to work independently · ability to work under pressure,False
-skill_community,16,5,safety · troubleshooting,quality control · safety · troubleshooting,False
-skill_community,17,4,case management · counseling,case management · counseling · social work,False
-skill_community,18,4,planning · assessment,assessment · evaluation · planning,False
-skill_community,19,3,hvac · plumbing,electrical · hvac · plumbing,False
-skill_community,20,3,diversity · inclusion,diversity · equity · inclusion,False
-skill_community,21,2,barber license · cosmetology license,barber license · cosmetology license,False
-skill_community,22,2,cashier · stocker,cashier · stocker,False
-role_cluster,0,28,construction superintendent · project manager,construction project manager · construction superintendent · project manager,False
-role_cluster,1,26,program manager · legal counsel,legal counsel · marketing manager · program manager,False
-role_cluster,2,25,account executive · account manager,account executive · account manager · sales manager,False
-role_cluster,3,21,software engineer · embedded software engineer,cloud engineer · embedded software engineer · software engineer,False
-role_cluster,4,20,business analyst · systems administrator,business analyst · network engineer · systems administrator,False
-role_cluster,5,20,registered nurse · physician,nurse practitioner · physician · registered nurse,False
-role_cluster,6,20,medical technologist · quality inspector,maintenance technician · medical technologist · quality inspector,False
-role_cluster,7,19,attorney · professor,attorney · professor · sports coach,False
-role_cluster,8,18,hair stylist · executive assistant,executive assistant · hair stylist · office manager,False
-role_cluster,9,15,chef · host,chef · host · line cook,False
-role_cluster,10,14,restaurant manager · general manager,general manager · production supervisor · restaurant manager,False
-role_cluster,11,12,research scientist · compliance manager,compliance manager · research associate · research scientist,False
-role_cluster,12,10,customer service representative · retail supervisor,customer service representative · retail supervisor · store manager,False
-role_cluster,13,10,licensed therapist · case manager,case manager · licensed therapist · psychologist,False
-role_cluster,14,9,financial analyst · staff accountant,auditor · financial analyst · staff accountant,False
-role_cluster,15,9,civil engineer · electrical engineer,civil engineer · electrical engineer · mechanical engineer,False
-role_cluster,16,8,accounts receivable specialist · accounts payable specialist,accounts payable specialist · accounts receivable specialist · payroll specialist,False
-role_cluster,17,7,full stack developer · data engineer,backend developer · data engineer · full stack developer,False
+skill_community,15,6,data analysis · reporting,data analysis · regulatory compliance · reporting,False
+skill_community,16,6,collaboration · research,collaboration · education · research,False
+skill_community,17,5,critical thinking · professionalism,critical thinking · empathy · professionalism,False
+skill_community,18,5,safety · troubleshooting,quality control · safety · troubleshooting,False
+skill_community,19,5,decision making · supervision,decision making · management · supervision,False
+skill_community,20,4,case management · counseling,case management · counseling · social work,False
+skill_community,21,4,planning · assessment,assessment · evaluation · planning,False
+skill_community,22,4,food preparation · sanitation,food handling · food preparation · sanitation,False
+skill_community,23,4,microsoft office · data entry,data entry · microsoft office · public speaking,False
+skill_community,24,3,hvac · plumbing,electrical · hvac · plumbing,False
+skill_community,25,3,diversity · inclusion,diversity · equity · inclusion,False
+skill_community,26,3,time management · stress management,active listening · stress management · time management,False
+skill_community,27,2,barber license · cosmetology license,barber license · cosmetology license,False
+skill_community,28,2,cashier · stocker,cashier · stocker,False
+role_cluster,0,27,account executive · attorney,account executive · account manager · attorney,False
+role_cluster,1,26,learning and development specialist · academic advisor,academic advisor · learning and development specialist · marketing manager,False
+role_cluster,2,24,construction superintendent · construction project manager,construction project manager · construction superintendent · project engineer,False
+role_cluster,3,20,registered nurse · physician,nurse practitioner · physician · registered nurse,False
+role_cluster,4,19,software engineer · cybersecurity analyst,cybersecurity analyst · embedded software engineer · software engineer,False
+role_cluster,5,19,medical technologist · quality inspector,maintenance technician · medical technologist · quality inspector,False
+role_cluster,6,19,chef · host,chef · hair stylist · host,False
+role_cluster,7,18,restaurant manager · general manager,customer service representative · general manager · restaurant manager,False
+role_cluster,8,17,financial analyst · staff accountant,auditor · financial analyst · staff accountant,False
+role_cluster,9,17,executive assistant · office manager,administrative assistant · executive assistant · office manager,False
+role_cluster,10,16,business analyst · data analyst,business analyst · business intelligence analyst · data analyst,False
+role_cluster,11,15,licensed therapist · case manager,case manager · licensed therapist · psychologist,False
+role_cluster,12,15,production supervisor · maintenance supervisor,maintenance supervisor · production supervisor · sports coach,False
+role_cluster,13,13,project manager · program manager,program manager · project manager · solutions architect,False
+role_cluster,14,9,civil engineer · electrical engineer,civil engineer · electrical engineer · mechanical engineer,False
+role_cluster,15,7,full stack developer · data engineer,backend developer · data engineer · full stack developer,False
+role_cluster,16,5,systems administrator · network engineer,automation engineer · network engineer · systems administrator,False
+role_cluster,17,5,professor · special education teacher,instructor · professor · special education teacher,False

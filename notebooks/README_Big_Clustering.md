@@ -50,6 +50,10 @@ minimum support), and Louvain uses the edge score as
 its weight. The specialized graph excludes skills above the prevalence cutoff.
 Its partition at **resolution 3.0** is used to build the role profiles.
 
+These notebooks explore the 10,000-posting pilot with its original settings.
+The full analysis uses the tuned settings: lift 1.5, maximum prevalence 15% and
+skill resolution 4 (`docs/adr/0005`).
+
 ### 03 · From skill communities to job role clusters
 
 For each role and skill community, the profile records the **share of that

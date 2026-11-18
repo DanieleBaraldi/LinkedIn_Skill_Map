@@ -1,7 +1,7 @@
 # LinkedIn_Skill_Map
 This project analyzes large-scale LinkedIn job posting data to map skill relationships and identify career opportunities across occupations
 
-> **Provisional results.** `results/analysis/full` and `results/salary` come from the full dataset with the current skill-graph parameters. The parameters are being tuned (`src_big/analysis/tuning.py`). Once they are final, the results, the notebooks in `src_big/visualization` and `src_small/visualization`, and their pages will be regenerated. Until then, do not quote numbers from them, and never refer to a skill community or role cluster by its number.
+> **Status.** `results/analysis/full` and `results/salary` come from the full dataset with the tuned skill-graph parameters (`docs/adr/0005`), and the notebooks in `src_big/visualization` and `src_small/visualization` have been re-run on them. The figures and tables are current. The written commentary in those notebooks still describes the earlier pilot and needs rewriting. Group names are generated from each group's top members. Never refer to a skill community or role cluster by its number, because Louvain renumbers groups on every run. Set names in `docs/community_names.csv`.
 
 Where to start:
 - `src_big/preprocessing/README_pre_processing.md`: cleaning and title classification of the main dataset.

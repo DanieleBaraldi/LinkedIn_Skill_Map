@@ -1,0 +1,42 @@
+{
+  "rule": {
+    "sample_ari": 0.6,
+    "seed_ari": 0.8,
+    "smallest_community": 3,
+    "max_communities": 30
+  },
+  "current": {
+    "min_support": 0.0025,
+    "min_lift": 1.2,
+    "max_prevalence": 0.1,
+    "skill_resolution": 3.0,
+    "sample_ari": 0.7261282353991607,
+    "seed_ari": 0.818968963757234,
+    "n_communities": 24.0,
+    "smallest_community": 2.0,
+    "n_skills": 224.0,
+    "modularity": 0.6186029585819712,
+    "neighbour_stability": 0.4770965497764829,
+    "neighbour_stability_range": 0.028268551236749,
+    "family_share": 0.3859649122807017,
+    "smallest_louvain_group": 3.0
+  },
+  "passing": 44,
+  "chosen": {
+    "min_support": 0.0025,
+    "min_lift": 1.5,
+    "max_prevalence": 0.15,
+    "skill_resolution": 4.0,
+    "sample_ari": 0.8159773516932576,
+    "seed_ari": 0.8899046410589657,
+    "n_communities": 29.0,
+    "smallest_community": 2.0,
+    "n_skills": 238.0,
+    "modularity": 0.5605122735656599,
+    "neighbour_stability": 0.5252977358984426,
+    "neighbour_stability_range": 0.0330585001963092,
+    "family_share": 0.4074074074074074,
+    "smallest_louvain_group": 3.0
+  },
+  "reason": "most communities, then highest neighbour stability"
+}
