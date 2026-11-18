@@ -156,6 +156,8 @@ Raw job titles are normalized before matching:
 
 Seniority and specialization are kept. A title that is only a bracket keeps its contents. Postings whose title starts with `volunteer:` are dropped. See `docs/adr/0003-title-classification-cleanup.md`.
 
+The title cleaning, the taxonomy and the classifier are in `src_common/title_classification.py`. The small dataset's salary analysis classifies its titles with the same module, so a title gets the same role in both datasets. Edit the taxonomy there, not in the notebook.
+
 ---
 
 ## 7. Canonical occupation taxonomy
