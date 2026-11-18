@@ -456,6 +456,7 @@ def main():
     texts["statSample"] = (f"postings sampled from {stats['eligible'] / 1e6:.2f}M with skills" if sample_mode
                            else "postings with skills analysed")
 
+    texts["maxPrev"] = pct(float(settings.get("max_prevalence", 0.1)))
     data = {"stats": stats, "skills": skills, "roles": roles, "heatmap": heatmap, "compass": compass,
             "salaryComm": salary_comm, "skillPay": skill_pay, "cleaning": cleaning, "supportTuning": support_tuning,
             "bucketTuning": bucket_tuning, "resolutions": resolutions, "topSupport": top_support, "topLift": top_lift,
