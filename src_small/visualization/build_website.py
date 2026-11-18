@@ -4,14 +4,15 @@ Build the interactive project website (skill_map.html) from the analysis outputs
 Usage (from the repository root):
 
     python src_small/visualization/build_website.py \
-        --results  results/analysis/processed_analysis/<run_folder> \
-        --role-salary  <path to role salary csv> \
-        [--community-salary <path>] [--tuning <folder>] [--raw-postings <path>] \
-        [--names src_small/visualization/community_names.json] \
-        [--out src_small/visualization/skill_map.html]
+        --results  results/analysis/full \
+        --role-salary  results/salary/role_salary.csv \
+        [--community-salary results/salary/role_cluster_salary.csv] [--tuning data/sample] \
+        [--raw-postings data/raw/small_dataset.csv] [--out src_small/visualization/skill_map.html]
 
 Only --results and --role-salary are required. See README_website.md for the expected files and columns.
 The page itself is a single HTML file with all data embedded, so it can be opened offline or put on GitHub Pages.
+Group names come from community_labels.load_labels: generated from each group's top members, or the team's
+names in docs/community_names.csv while they still match.
 """
 import argparse
 import json
@@ -23,6 +24,8 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE.parents[1] / "src_big" / "analysis"))
+from community_labels import load_labels  # noqa: E402
 PALETTE = ["#1f77b4", "#ff7f0e", "#2ca02c", "#d62728", "#9467bd", "#8c564b", "#e377c2", "#17becf",
            "#bcbd22", "#393b79", "#e6ab02", "#006d5b", "#843c39", "#7b4173", "#a6cee3", "#fb9a99",
            "#b2df8a", "#cab2d6", "#fdbf6f", "#6b6ecf", "#e7969c", "#9edae5", "#c49c94", "#637939",
@@ -96,11 +99,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--results", required=True, help="Folder with run.json and the skill/role outputs")
     ap.add_argument("--role-salary", required=True, help="CSV with one row per role: role, postings, median salary")
-    ap.add_argument("--community-salary", help="Optional CSV per job community: community, postings, median_salary, "
-                                               "p25_salary, p75_salary and optionally cluster_based_median")
+    ap.add_argument("--community-salary", help="Optional CSV per role cluster: role_cluster (or community), postings, "
+                                               "median_salary, p25_salary, p75_salary and optionally cluster_based_median")
     ap.add_argument("--tuning", help="Optional folder with PCY_support_tuning*.csv and PCY_bucket_tuning*.csv")
-    ap.add_argument("--raw-postings", help="Optional raw arshkon postings.csv, for the salary cleaning plot")
-    ap.add_argument("--names", help="Optional JSON with community names: {\"skill\": {\"0\": \"...\"}, \"job\": {\"0\": \"...\"}}")
+    ap.add_argument("--raw-postings", help="Optional small dataset csv (data/raw/small_dataset.csv), for the salary cleaning plot")
     ap.add_argument("--title-threshold", type=float, default=0.45,
                     help="Similarity threshold used to match salary postings to roles (for the method text)")
     ap.add_argument("--min-salary-postings", type=int, default=10,
@@ -114,17 +116,21 @@ def main():
     settings = run.get("settings", {})
     N = int(run["postings_used"])
 
-    names = {"skill": {}, "job": {}}
-    if a.names:
-        raw_names = json.load(open(a.names))
-        names = {k: {int(i): v for i, v in raw_names.get(k, {}).items()} for k in ("skill", "job")}
+    # Louvain renumbers groups on every run, so names are matched by top members, never by number.
+    labels = load_labels(R)
+    names = {kind: labels.query("kind == @source").set_index("id")["label"].to_dict()
+             for kind, source in (("skill", "skill_community"), ("job", "role_cluster"))}
+    team_names = bool(labels["named"].any())
 
     # ---------------- skills
     comm = read_csv(R / "skill_communities_specialized.csv")
     comm["community"] = comm["community"].astype(int)
     skill_comm = dict(zip(comm["skill"], comm["community"]))
     edges = read_csv(R / "skill_edges_specialized.csv")
-    prev = read_csv(R / "skill_prevalence.csv").set_index("skill")["prevalence"].astype(float)
+    prevalence_path = R / "skill_prevalence.csv.gz"
+    if not prevalence_path.exists():  # results written before the file was compressed
+        prevalence_path = R / "skill_prevalence.csv"
+    prev = read_csv(prevalence_path).set_index("skill")["prevalence"].astype(float)
 
     def skill_name(c):
         if c in names["skill"]:
@@ -148,7 +154,7 @@ def main():
     comm_top = {int(c): g.nlargest(5, "prevalence")["skill"].tolist() for c, g in comm.groupby("community")}
 
     # ---------------- roles
-    mem = read_csv(R / "job_community_membership.csv")
+    mem = read_csv(R / "role_cluster_membership.csv").rename(columns={"role_cluster": "community"})
     mem["community"] = mem["community"].astype(int)
     role_comm = dict(zip(mem["standardized_role"], mem["community"]))
     redges = read_csv(R / "role_similarity_edges.csv")
@@ -217,7 +223,7 @@ def main():
     # ---------------- salaries per community
     has_m2 = False
     if a.community_salary:
-        cs = read_csv(a.community_salary)
+        cs = read_csv(a.community_salary).rename(columns={"role_cluster": "community"})
         cs["community"] = cs["community"].astype(int)
         cs = cs.set_index("community")
         has_m2 = "cluster_based_median" in cs.columns
@@ -227,7 +233,9 @@ def main():
                         "p75": round(float(r["p75_salary"])) if "p75_salary" in cs.columns else None,
                         "m2": round(float(r["cluster_based_median"])) if has_m2 and pd.notna(r["cluster_based_median"]) else None}
                        for c, r in cs.iterrows() if c in job_color]
-        range_label = "25th–75th percentile of postings"
+        # role_cluster_salary.csv from salary.py gives quartiles of the role medians, not of postings.
+        range_label = ("25th–75th percentile of role medians" if "roles_with_salary" in cs.columns
+                       else "25th–75th percentile of postings")
     else:
         # Weighted by number of postings across the roles of each community
         salary_comm = []
@@ -341,7 +349,7 @@ def main():
     sc = sorted(salary_comm, key=lambda d: -d["med"])
     findings = []
     if sc:
-        findings.append([money(sc[0]["med"]), "Best paid job community",
+        findings.append([money(sc[0]["med"]), "Best paid role cluster",
                          f"{sc[0]['name']} has the highest median salary, {sc[0]['med'] / sc[-1]['med']:.1f} times that of "
                          f"{sc[-1]['name']} ({money(sc[-1]['med'])})."])
     if len(skill_pay) >= 5:
@@ -379,7 +387,7 @@ def main():
                      f"{largest[1]['name']} and {largest[2]['name']}."])
 
     if sc:
-        texts["salCommCap"] = (f"{sc[0]['name']} is the best paid job community (median {money(sc[0]['med'])}) and "
+        texts["salCommCap"] = (f"{sc[0]['name']} is the best paid role cluster (median {money(sc[0]['med'])}) and "
                                f"{sc[-1]['name']} the lowest paid ({money(sc[-1]['med'])}). Bars show the {range_label}.")
     texts["salRange"] = range_label
     m2 = [d for d in salary_comm if d.get("m2")]
@@ -397,7 +405,7 @@ def main():
         ["Clean", f"Skill lists of {stats['eligible']:,} postings, normalized and filtered."],
         ["PCY", f"Frequent skill pairs at {pct(stats['support'], 2)} support with {stats['buckets']:,} buckets."],
         ["Louvain", f"{stats['skillCommunities']} skill communities at resolution {chosen_res:g}."],
-        ["Roles", f"{stats['roles']} roles compared by skill profile, grouped into {stats['jobCommunities']} job communities."],
+        ["Roles", f"{stats['roles']} roles compared by skill profile, grouped into {stats['jobCommunities']} role clusters."],
         ["Salaries", f"{matched:,} postings with pay matched to the roles."],
     ]
     texts["methodSteps"] = [
@@ -420,7 +428,7 @@ def main():
         ["Compare roles", f"Each role with at least {settings.get('min_role_postings', '–')} postings gets a profile: the share "
                           f"of its postings with a skill from each community. Roles with cosine similarity of at least "
                           f"{settings.get('min_role_similarity', '–')} are linked, and Louvain groups them into "
-                          f"{stats['jobCommunities']} job communities."],
+                          f"{stats['jobCommunities']} role clusters."],
         ["Attach salaries", f"Postings with pay from a second LinkedIn dataset go through the same title classifier "
                             f"(JobBERT, similarity at least {a.title_threshold:g}); {matched:,} postings are matched to a "
                             f"role, and each role gets the median of its matched salaries."],
@@ -434,10 +442,14 @@ def main():
         "wrong role.",
         "For very similar roles the skill gap can be small although the pay gap is large: the difference then comes from "
         "seniority, licences or degrees, which skill communities do not capture.",
-    ] + (["Community names are our own interpretation of the skills and roles they contain."] if a.names else
+        "A role's closest roles are indicative: on different samples of 100,000 postings, about half of a role's three "
+        "nearest roles change. Role clusters are less stable still.",
+    ] + (["Community names are our own interpretation of the skills and roles they contain."] if team_names else
          ["Communities are named after their two most common skills or roles."])
     texts["compassNote"] = (f"Salaries are medians of title-matched postings, and roles with fewer than "
-                            f"{a.min_salary_postings} such postings are hidden from the chart. For very similar roles the "
+                            f"{a.min_salary_postings} such postings are hidden from the chart. Similar roles are "
+                            f"indicative: on different samples of postings, about half of a role's closest roles change. "
+                            f"For very similar roles the "
                             f"skill gap is often small even when the pay gap is large: the difference then comes from "
                             f"seniority, licences or degrees, which skill communities do not capture.")
     texts["sampleWord"] = "sampled postings" if sample_mode else "postings"
@@ -463,17 +475,12 @@ def main():
     # Overview to help naming the communities
     print(f"Saved {a.out}")
     print(f"{len(skill_nodes)} skills, {len(skills['edges'])} edges, {len(skill_ids)} skill communities; "
-          f"{len(role_nodes)} roles, {len(job_ids)} job communities; "
+          f"{len(role_nodes)} roles, {len(job_ids)} role clusters; "
           f"{sum(r['s'] is not None for r in compass['roles'])} roles with salary")
-    if not a.names:
-        print("\nNo --names file given; communities are named after their top skills/roles. To set your own names,")
-        print("write a JSON file like {\"skill\": {\"0\": \"Healthcare\"}, \"job\": {\"0\": \"Engineering\"}} based on:")
-        for c in skill_ids:
-            print(f"  skill {c}: {', '.join(comm_top[int(c)])}")
-        for c in job_ids:
-            members = sorted([r for r, g in role_comm.items() if g == c],
-                             key=lambda r: -float(diag.loc[r, "n_postings"]) if r in diag.index else 0)
-            print(f"  job {c}: {', '.join(members[:5])}")
+    if not team_names:
+        print("\nNo team names match these results, so groups are named after their top skills or roles.")
+        print("To set names, add rows to docs/community_names.csv using the kind and top_members columns of")
+        print(f"{R / 'community_labels.csv'} (see src_big/analysis/README_analysis.md).")
 
 
 if __name__ == "__main__":

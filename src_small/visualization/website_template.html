@@ -260,13 +260,13 @@ tbody tr:hover, tbody tr.sel { background: var(--accent-soft); }
       <div class="sheet-head">
         <span class="eyebrow">Role similarity network</span>
         <h2>Job Roles</h2>
-        <p class="muted">Each dot is a standardized job role. Two roles are linked when their postings ask for similar skill communities (cosine similarity of their skill profiles), and colours show the job communities found by Louvain.</p>
+        <p class="muted">Each dot is a standardized job role. Two roles are linked when their postings ask for similar skill communities (cosine similarity of their skill profiles), and colours show the role clusters found by Louvain.</p>
       </div>
       <div id="role-explorer"></div>
       <div class="section">
-        <h3>Which skill communities does each job community need?</h3>
+        <h3>Which skill communities does each role cluster need?</h3>
         <p class="caption">Average share of postings that mention at least one skill from each skill community. Skill communities that never reach 10% are left out.</p>
-        <div class="panel scroll-x"><svg id="heatmap" class="chart" role="img" aria-label="Heatmap of job communities and skill communities"></svg></div>
+        <div class="panel scroll-x"><svg id="heatmap" class="chart" role="img" aria-label="Heatmap of role clusters and skill communities"></svg></div>
       </div>
     </section>
 
@@ -278,8 +278,8 @@ tbody tr:hover, tbody tr.sel { background: var(--accent-soft); }
         <p class="muted">Salaries come from a second LinkedIn dataset that includes pay. Each posting title was matched to the closest standardized role with sentence embeddings, which connects the pay to the roles and communities of the skill map.</p>
       </div>
       <div class="section">
-        <h3>Median salary per job community</h3>
-        <div class="panel"><svg id="sal-comm" class="chart" role="img" aria-label="Median salary per job community"></svg></div>
+        <h3>Median salary per role cluster</h3>
+        <div class="panel"><svg id="sal-comm" class="chart" role="img" aria-label="Median salary per role cluster"></svg></div>
         <p class="caption" id="sal-comm-cap"></p>
       </div>
       <div class="grid-2">
@@ -627,7 +627,7 @@ function renderSkillMap() {
 function renderRoles() {
   const Rr = DATA.roles, maxN = Math.max(...Rr.nodes.map(n => n.n));
   makeExplorer(document.getElementById("role-explorer"), {
-    key: "ro", item: "role", placeholder: "e.g. data analyst, registered nurse", legendTitle: "Job communities", aria: "Job role similarity network",
+    key: "ro", item: "role", placeholder: "e.g. data analyst, registered nurse", legendTitle: "Role clusters", aria: "Job role similarity network",
     nodes: Rr.nodes, edges: Rr.edges, groups: Rr.groups, labelMinGroup: 1,
     radius: n => 3.5 + 9 * Math.sqrt(n.n / maxN),
     importance: n => n.n,
@@ -871,7 +871,7 @@ function renderCompass() {
 
   function drawTable(list) {
     const r = roles[cur], t = document.getElementById("cc-table");
-    const head = h("thead", {}, h("tr", {}, h("th", { text: "Similar role" }), h("th", { text: "Job community" }), h("th", { cls: "r", text: "Similarity" }), h("th", { cls: "r", text: "Median salary" }), h("th", { cls: "r", text: "Difference" })));
+    const head = h("thead", {}, h("tr", {}, h("th", { text: "Similar role" }), h("th", { text: "Role cluster" }), h("th", { cls: "r", text: "Similarity" }), h("th", { cls: "r", text: "Median salary" }), h("th", { cls: "r", text: "Difference" })));
     const body = h("tbody", {}, list.map(d => {
       const rr = roles[d.j], diff = rr.s && r.s ? rr.s - r.s : null;
       const tr = h("tr", { cls: d.j === target ? "sel" : "", tabindex: 0 },
