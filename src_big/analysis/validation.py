@@ -26,9 +26,12 @@ from skill_communities import build_skill_network, partition_skills
 SKILL_ARI_BAR = 0.6
 
 
-def run_pilot(postings, *, louvain_seed=42, min_lift=1.2, max_prevalence=0.10,
-              skill_resolution=3.0, role_resolution=1.5, **role_map_settings):
-    """Run PCY, skill communities, the role map and role clusters on one sample."""
+def run_pilot(postings, *, louvain_seed=42, min_lift=1.5, max_prevalence=0.15,
+              skill_resolution=4.0, role_resolution=1.5, **role_map_settings):
+    """Run PCY, skill communities, the role map and role clusters on one sample.
+
+    The defaults are the tuned settings used by run_analysis.py (docs/adr/0005).
+    """
     pairs, prevalence, _ = run_pcy(postings)
     graph, _ = build_skill_network(pairs, prevalence, min_lift=min_lift, max_prevalence=max_prevalence)
     skills = partition_skills(graph, resolution=skill_resolution, seed=louvain_seed)

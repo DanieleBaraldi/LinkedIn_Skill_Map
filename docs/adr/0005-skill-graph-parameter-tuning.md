@@ -68,8 +68,9 @@ Medians over the three samples, at 100,000 postings each.
     chosen settings sit just below the cap of 30.
 - **Supersedes.** These values replace the lift of 1.2 in ADR 0002. The
   principle of ADR 0002, filtering only by shares and ratios, is unchanged.
-  The neighbour-stability baseline in ADR 0004 was measured with the previous
-  settings.
+  `validation.py` was rerun with the chosen settings. It confirms the tuning
+  figures: skill-community ARI 0.82, neighbour stability 52%. ADR 0004 reports
+  both sets of figures.
 
 `results/analysis/tuning_100000/` holds every combination's measures and the
 selection.

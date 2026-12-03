@@ -58,7 +58,7 @@ role profiles while keeping their skills (`docs/adr/0003`). Role clusters use
 ## Validate before scaling
 
 ```powershell
-python src_big/analysis/validation.py --output results/analysis/validation_10000
+python src_big/analysis/validation.py --sample-size 100000 --output results/analysis/validation_100000
 ```
 
 This runs the pilot on three samples (seeds 42, 7 and 2024) and compares each

@@ -1,19 +1,19 @@
 role_cluster,label,n_roles,roles_with_salary,postings,median_salary,p25_salary,p75_salary
-0,account executive · attorney,27,27,4300,80000.0,62500.0,99000.0
-1,learning and development specialist · academic advisor,26,26,2300,92045.0,70180.0,119063.125
-2,construction superintendent · construction project manager,24,24,2462,103400.0,90754.35,111881.25
-3,registered nurse · physician,20,20,3054,80236.0,48328.8,106037.5
-4,software engineer · cybersecurity analyst,19,18,1573,136455.0,124498.4375,143811.875
-5,medical technologist · quality inspector,19,19,2151,60000.0,49015.2,65390.0
-6,chef · host,19,19,1471,43680.0,36816.0,53170.2
-7,restaurant manager · general manager,18,18,2433,44657.6,41600.0,64845.575
-8,financial analyst · staff accountant,17,17,2886,98182.5,70000.0,122500.0
-9,executive assistant · office manager,17,17,2040,49960.0,43680.0,59280.0
-10,business analyst · data analyst,16,16,1311,104535.0,80437.5,138200.0
-11,licensed therapist · case manager,15,15,1343,78903.20000000001,66283.4,107110.0
-12,production supervisor · maintenance supervisor,15,15,1371,74720.0,52360.0,91877.5
-13,project manager · program manager,13,12,1794,124992.5,113006.25,139412.5
-14,civil engineer · electrical engineer,9,9,971,104500.0,87500.0,109600.0
-15,full stack developer · data engineer,7,7,745,140400.0,140000.0,155825.0
-16,systems administrator · network engineer,5,5,604,114400.0,109200.0,119800.0
-17,professor · special education teacher,5,5,332,51206.48,46800.0,70468.07
+0,"Sales, legal & accounts",27,27,4300,80000.0,62500.0,99000.0
+1,"Marketing, training & programs",26,26,2300,92045.0,70180.0,119063.125
+2,Construction & engineering projects,24,24,2462,103400.0,90754.35,111881.25
+3,Nursing & physicians,20,20,3054,80236.0,48328.8,106037.5
+4,Software & security engineering,19,18,1573,136455.0,124498.4375,143811.875
+5,Technicians & maintenance,19,19,2151,60000.0,49015.2,65390.0
+6,Food service & personal care,19,19,1471,43680.0,36816.0,53170.2
+7,Retail & restaurant management,18,18,2433,44657.6,41600.0,64845.575
+8,Accounting & finance,17,17,2886,98182.5,70000.0,122500.0
+9,Administration & office support,17,17,2040,49960.0,43680.0,59280.0
+10,Data & business analysis,16,16,1311,104535.0,80437.5,138200.0
+11,"Therapy, counseling & social work",15,15,1343,78903.20000000001,66283.4,107110.0
+12,Production & operations supervision,15,15,1371,74720.0,52360.0,91877.5
+13,Project & IT management,13,12,1794,124992.5,113006.25,139412.5
+14,"Civil, electrical & mechanical engineering",9,9,971,104500.0,87500.0,109600.0
+15,Developers & data engineering,7,7,745,140400.0,140000.0,155825.0
+16,IT infrastructure,5,5,604,114400.0,109200.0,119800.0
+17,Teaching,5,5,332,51206.48,46800.0,70468.07

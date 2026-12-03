@@ -8,13 +8,13 @@
     7,
     2024
   ],
-  "skill_ari_median": 0.7032189739663566,
+  "skill_ari_median": 0.810672534017925,
   "skill_ari_bar": 0.6,
   "skill_communities_pass": true,
-  "role_cluster_ari_median": 0.4077696199833222,
-  "neighbour_overlap_mean": 0.4287117852417952,
-  "skill_neighbour_overlap_mean": 0.6189195911270534,
+  "role_cluster_ari_median": 0.4116256307915242,
+  "neighbour_overlap_mean": 0.4586684626478617,
+  "skill_neighbour_overlap_mean": 0.6007872862134845,
   "baseline_reference_seed": 42,
-  "baseline_mean_overlap": 0.45112781954887216,
-  "baseline_roles_no_shared_neighbour": 46
+  "baseline_mean_overlap": 0.49624060150375937,
+  "baseline_roles_no_shared_neighbour": 36
 }

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-11-18">
+  <meta lastmodifieddate="2026-12-03">
     <creator>NetworkX 3.6.1</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -13,1457 +13,1457 @@
     <nodes>
       <node id="accountant" label="accountant">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="staff accountant" label="staff accountant">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="ct technologist" label="ct technologist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="radiologic technologist" label="radiologic technologist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="nurse practitioner" label="nurse practitioner">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="registered nurse" label="registered nurse">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="backend developer" label="backend developer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="full stack developer" label="full stack developer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="construction manager" label="construction manager">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="construction project manager" label="construction project manager">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="electrical engineer" label="electrical engineer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="mechanical engineer" label="mechanical engineer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="machine learning engineer" label="machine learning engineer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="physician assistant" label="physician assistant">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="accounting manager" label="accounting manager">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="assistant controller" label="assistant controller">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="controller" label="controller">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="inside sales representative" label="inside sales representative">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="outside sales representative" label="outside sales representative">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="frontend developer" label="frontend developer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="data engineer" label="data engineer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="manufacturing engineer" label="manufacturing engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="process engineer" label="process engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="surgeon" label="surgeon">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="design engineer" label="design engineer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="power systems engineer" label="power systems engineer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="account executive" label="account executive">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="account manager" label="account manager">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="business development manager" label="business development manager">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="analytics engineer" label="analytics engineer">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="data scientist" label="data scientist">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="forklift operator" label="forklift operator">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="warehouse associate" label="warehouse associate">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="machine learning scientist" label="machine learning scientist">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="devops engineer" label="devops engineer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="generative ai engineer" label="generative ai engineer">
         <attvalues>
-          <attvalue for="0" value="full stack developer · data engineer" />
+          <attvalue for="0" value="Developers &amp; data engineering" />
         </attvalues>
       </node>
       <node id="physical therapist" label="physical therapist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="respiratory therapist" label="respiratory therapist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="assistant store manager" label="assistant store manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="store manager" label="store manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="ai engineer" label="ai engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="embedded software engineer" label="embedded software engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="project manager" label="project manager">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="accounts payable specialist" label="accounts payable specialist">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="payroll specialist" label="payroll specialist">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="software engineer" label="software engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="sales development representative" label="sales development representative">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="hvac technician" label="hvac technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="plumber" label="plumber">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="land surveyor" label="land surveyor">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="renewable energy engineer" label="renewable energy engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="network engineer" label="network engineer">
         <attvalues>
-          <attvalue for="0" value="systems administrator · network engineer" />
+          <attvalue for="0" value="IT infrastructure" />
         </attvalues>
       </node>
       <node id="systems administrator" label="systems administrator">
         <attvalues>
-          <attvalue for="0" value="systems administrator · network engineer" />
+          <attvalue for="0" value="IT infrastructure" />
         </attvalues>
       </node>
       <node id="database administrator" label="database administrator">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="site reliability engineer" label="site reliability engineer">
         <attvalues>
-          <attvalue for="0" value="systems administrator · network engineer" />
+          <attvalue for="0" value="IT infrastructure" />
         </attvalues>
       </node>
       <node id="software tester" label="software tester">
         <attvalues>
-          <attvalue for="0" value="systems administrator · network engineer" />
+          <attvalue for="0" value="IT infrastructure" />
         </attvalues>
       </node>
       <node id="penetration tester" label="penetration tester">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="patient care technician" label="patient care technician">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="ai researcher" label="ai researcher">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="industrial designer" label="industrial designer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="interior designer" label="interior designer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="construction estimator" label="construction estimator">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="installer" label="installer">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="service technician" label="service technician">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="communications manager" label="communications manager">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="public relations specialist" label="public relations specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="retail supervisor" label="retail supervisor">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="business consultant" label="business consultant">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="marketing manager" label="marketing manager">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="machinist" label="machinist">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="manufacturing technician" label="manufacturing technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="civil engineer" label="civil engineer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="project engineer" label="project engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="assembly technician" label="assembly technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="insurance agent" label="insurance agent">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="ui designer" label="ui designer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="management consultant" label="management consultant">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="strategy consultant" label="strategy consultant">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="mobile developer" label="mobile developer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="web developer" label="web developer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="human resources assistant" label="human resources assistant">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="human resources coordinator" label="human resources coordinator">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="operations coordinator" label="operations coordinator">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="operations specialist" label="operations specialist">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="recruiter" label="recruiter">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="talent acquisition specialist" label="talent acquisition specialist">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="sales consultant" label="sales consultant">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="sales representative" label="sales representative">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="welder" label="welder">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="research assistant" label="research assistant">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="research associate" label="research associate">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="product marketing manager" label="product marketing manager">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="leasing consultant" label="leasing consultant">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="investment analyst" label="investment analyst">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="treasury analyst" label="treasury analyst">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="real estate analyst" label="real estate analyst">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="occupational therapist" label="occupational therapist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="general manager" label="general manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="business operations manager" label="business operations manager">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="cybersecurity analyst" label="cybersecurity analyst">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="product owner" label="product owner">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="cloud architect" label="cloud architect">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="civil engineering technician" label="civil engineering technician">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="construction superintendent" label="construction superintendent">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="physician" label="physician">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="certified nursing assistant" label="certified nursing assistant">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="administrative assistant" label="administrative assistant">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="electrical technician" label="electrical technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="chemical engineer" label="chemical engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="credit analyst" label="credit analyst">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="energy engineer" label="energy engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="environmental engineer" label="environmental engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="business intelligence analyst" label="business intelligence analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="data analyst" label="data analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="quality engineer" label="quality engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="administrative coordinator" label="administrative coordinator">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="operations analyst" label="operations analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="product analyst" label="product analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="energy analyst" label="energy analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="office manager" label="office manager">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="editor" label="editor">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="graphic designer" label="graphic designer">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="merchandising manager" label="merchandising manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="logistics manager" label="logistics manager">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="operations manager" label="operations manager">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="procurement manager" label="procurement manager">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="procurement specialist" label="procurement specialist">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="marketing specialist" label="marketing specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="automotive technician" label="automotive technician">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="licensed practical nurse" label="licensed practical nurse">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="computer vision engineer" label="computer vision engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="maintenance manager" label="maintenance manager">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="production manager" label="production manager">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="marketing analyst" label="marketing analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="business analyst" label="business analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="executive assistant" label="executive assistant">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="cook" label="cook">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="line cook" label="line cook">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="market research analyst" label="market research analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="seo specialist" label="seo specialist">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="public policy analyst" label="public policy analyst">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="mortgage loan officer" label="mortgage loan officer">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="dentist" label="dentist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="automation engineer" label="automation engineer">
         <attvalues>
-          <attvalue for="0" value="systems administrator · network engineer" />
+          <attvalue for="0" value="IT infrastructure" />
         </attvalues>
       </node>
       <node id="industrial engineer" label="industrial engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="machine operator" label="machine operator">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="research scientist" label="research scientist">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="bookkeeper" label="bookkeeper">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="legal assistant" label="legal assistant">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="paralegal" label="paralegal">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="human resources business partner" label="human resources business partner">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="human resources manager" label="human resources manager">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="program manager" label="program manager">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="government affairs specialist" label="government affairs specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="financial analyst" label="financial analyst">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="accounts receivable specialist" label="accounts receivable specialist">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="financial consultant" label="financial consultant">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="underwriter" label="underwriter">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="special education teacher" label="special education teacher">
         <attvalues>
-          <attvalue for="0" value="professor · special education teacher" />
+          <attvalue for="0" value="Teaching" />
         </attvalues>
       </node>
       <node id="teacher" label="teacher">
         <attvalues>
-          <attvalue for="0" value="professor · special education teacher" />
+          <attvalue for="0" value="Teaching" />
         </attvalues>
       </node>
       <node id="auditor" label="auditor">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="nlp engineer" label="nlp engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="electrician" label="electrician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="mechanic" label="mechanic">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="it manager" label="it manager">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="tax manager" label="tax manager">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="marketing coordinator" label="marketing coordinator">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="content marketing specialist" label="content marketing specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="product manager" label="product manager">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="insurance underwriter" label="insurance underwriter">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="digital marketing specialist" label="digital marketing specialist">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="mechanical technician" label="mechanical technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="compliance manager" label="compliance manager">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="risk analyst" label="risk analyst">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="controls engineer" label="controls engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="field service technician" label="field service technician">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="product designer" label="product designer">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="technology consultant" label="technology consultant">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="social media specialist" label="social media specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="compensation and benefits specialist" label="compensation and benefits specialist">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="compliance specialist" label="compliance specialist">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="portfolio manager" label="portfolio manager">
         <attvalues>
-          <attvalue for="0" value="financial analyst · staff accountant" />
+          <attvalue for="0" value="Accounting &amp; finance" />
         </attvalues>
       </node>
       <node id="brand manager" label="brand manager">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="content writer" label="content writer">
         <attvalues>
-          <attvalue for="0" value="civil engineer · electrical engineer" />
+          <attvalue for="0" value="Civil, electrical &amp; mechanical engineering" />
         </attvalues>
       </node>
       <node id="inventory specialist" label="inventory specialist">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="material handler" label="material handler">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="human resources generalist" label="human resources generalist">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="production worker" label="production worker">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="copywriter" label="copywriter">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="business development representative" label="business development representative">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="production supervisor" label="production supervisor">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="site supervisor" label="site supervisor">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="cloud engineer" label="cloud engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="quality inspector" label="quality inspector">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="project coordinator" label="project coordinator">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="sales manager" label="sales manager">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="field engineer" label="field engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="scrum master" label="scrum master">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="solutions architect" label="solutions architect">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="biologist" label="biologist">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="program coordinator" label="program coordinator">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="web designer" label="web designer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="it support specialist" label="it support specialist">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="technical support specialist" label="technical support specialist">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="property manager" label="property manager">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="clinical research associate" label="clinical research associate">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="clinical research coordinator" label="clinical research coordinator">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="teaching assistant" label="teaching assistant">
         <attvalues>
-          <attvalue for="0" value="professor · special education teacher" />
+          <attvalue for="0" value="Teaching" />
         </attvalues>
       </node>
       <node id="people operations specialist" label="people operations specialist">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="host" label="host">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="server" label="server">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="information security manager" label="information security manager">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="claims adjuster" label="claims adjuster">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="learning and development specialist" label="learning and development specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="academic advisor" label="academic advisor">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="case manager" label="case manager">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="licensed therapist" label="licensed therapist">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="healthcare administrator" label="healthcare administrator">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="chemist" label="chemist">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="dental assistant" label="dental assistant">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="medical assistant" label="medical assistant">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="creative director" label="creative director">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="actuary" label="actuary">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="qa engineer" label="qa engineer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="laboratory technician" label="laboratory technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="communications specialist" label="communications specialist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="customer success manager" label="customer success manager">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="carpenter" label="carpenter">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="construction worker" label="construction worker">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="buyer" label="buyer">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="supply chain manager" label="supply chain manager">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="hotel manager" label="hotel manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="real estate agent" label="real estate agent">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="financial advisor" label="financial advisor">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="supply chain analyst" label="supply chain analyst">
         <attvalues>
-          <attvalue for="0" value="business analyst · data analyst" />
+          <attvalue for="0" value="Data &amp; business analysis" />
         </attvalues>
       </node>
       <node id="data entry clerk" label="data entry clerk">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="psychologist" label="psychologist">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="social worker" label="social worker">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="restaurant manager" label="restaurant manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="laboratory manager" label="laboratory manager">
         <attvalues>
-          <attvalue for="0" value="construction superintendent · construction project manager" />
+          <attvalue for="0" value="Construction &amp; engineering projects" />
         </attvalues>
       </node>
       <node id="security engineer" label="security engineer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="security architect" label="security architect">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="assistant operations manager" label="assistant operations manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="ux designer" label="ux designer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="nurse manager" label="nurse manager">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="receptionist" label="receptionist">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="maintenance supervisor" label="maintenance supervisor">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="security supervisor" label="security supervisor">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="warehouse manager" label="warehouse manager">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="delivery driver" label="delivery driver">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="truck driver" label="truck driver">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="allied health professional" label="allied health professional">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="chef" label="chef">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="bartender" label="bartender">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="maintenance technician" label="maintenance technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="behavior analyst" label="behavior analyst">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="school counselor" label="school counselor">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="game developer" label="game developer">
         <attvalues>
-          <attvalue for="0" value="software engineer · cybersecurity analyst" />
+          <attvalue for="0" value="Software &amp; security engineering" />
         </attvalues>
       </node>
       <node id="logistics coordinator" label="logistics coordinator">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="instructor" label="instructor">
         <attvalues>
-          <attvalue for="0" value="professor · special education teacher" />
+          <attvalue for="0" value="Teaching" />
         </attvalues>
       </node>
       <node id="fitness instructor" label="fitness instructor">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="personal trainer" label="personal trainer">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="warehouse supervisor" label="warehouse supervisor">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="legal counsel" label="legal counsel">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="customer service representative" label="customer service representative">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="merchandising specialist" label="merchandising specialist">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="dental hygienist" label="dental hygienist">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="package handler" label="package handler">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="attorney" label="attorney">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="medical director" label="medical director">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="sports coach" label="sports coach">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="veterinarian" label="veterinarian">
         <attvalues>
-          <attvalue for="0" value="registered nurse · physician" />
+          <attvalue for="0" value="Nursing &amp; physicians" />
         </attvalues>
       </node>
       <node id="pharmacy technician" label="pharmacy technician">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="phlebotomist" label="phlebotomist">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="front desk agent" label="front desk agent">
         <attvalues>
-          <attvalue for="0" value="executive assistant · office manager" />
+          <attvalue for="0" value="Administration &amp; office support" />
         </attvalues>
       </node>
       <node id="security officer" label="security officer">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="retail sales associate" label="retail sales associate">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="professor" label="professor">
         <attvalues>
-          <attvalue for="0" value="professor · special education teacher" />
+          <attvalue for="0" value="Teaching" />
         </attvalues>
       </node>
       <node id="utility technician" label="utility technician">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="beautician" label="beautician">
         <attvalues>
-          <attvalue for="0" value="restaurant manager · general manager" />
+          <attvalue for="0" value="Retail &amp; restaurant management" />
         </attvalues>
       </node>
       <node id="banker" label="banker">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="cashier" label="cashier">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="journalist" label="journalist">
         <attvalues>
-          <attvalue for="0" value="learning and development specialist · academic advisor" />
+          <attvalue for="0" value="Marketing, training &amp; programs" />
         </attvalues>
       </node>
       <node id="medical technologist" label="medical technologist">
         <attvalues>
-          <attvalue for="0" value="medical technologist · quality inspector" />
+          <attvalue for="0" value="Technicians &amp; maintenance" />
         </attvalues>
       </node>
       <node id="pharmacist" label="pharmacist">
         <attvalues>
-          <attvalue for="0" value="licensed therapist · case manager" />
+          <attvalue for="0" value="Therapy, counseling &amp; social work" />
         </attvalues>
       </node>
       <node id="barista" label="barista">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="caregiver" label="caregiver">
         <attvalues>
-          <attvalue for="0" value="production supervisor · maintenance supervisor" />
+          <attvalue for="0" value="Production &amp; operations supervision" />
         </attvalues>
       </node>
       <node id="housekeeper" label="housekeeper">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
       <node id="tax accountant" label="tax accountant">
         <attvalues>
-          <attvalue for="0" value="account executive · attorney" />
+          <attvalue for="0" value="Sales, legal &amp; accounts" />
         </attvalues>
       </node>
       <node id="mlops engineer" label="mlops engineer">
         <attvalues>
-          <attvalue for="0" value="project manager · program manager" />
+          <attvalue for="0" value="Project &amp; IT management" />
         </attvalues>
       </node>
       <node id="hair stylist" label="hair stylist">
         <attvalues>
-          <attvalue for="0" value="chef · host" />
+          <attvalue for="0" value="Food service &amp; personal care" />
         </attvalues>
       </node>
     </nodes>

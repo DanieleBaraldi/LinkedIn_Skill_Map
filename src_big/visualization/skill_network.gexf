@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-11-18">
+  <meta lastmodifieddate="2026-12-03">
     <creator>NetworkX 3.6.1</creator>
   </meta>
   <graph defaultedgetype="undirected" mode="static" name="">
@@ -13,1177 +13,1177 @@
     <nodes>
       <node id="internal communication" label="internal communication">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="quality food production" label="quality food production">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="pulling" label="pulling">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="pushing" label="pushing">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="barber license" label="barber license">
         <attvalues>
-          <attvalue for="0" value="barber license · cosmetology license" />
+          <attvalue for="0" value="Beauty licences" />
         </attvalues>
       </node>
       <node id="cosmetology license" label="cosmetology license">
         <attvalues>
-          <attvalue for="0" value="barber license · cosmetology license" />
+          <attvalue for="0" value="Beauty licences" />
         </attvalues>
       </node>
       <node id="css" label="css">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="html" label="html">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="cashier" label="cashier">
         <attvalues>
-          <attvalue for="0" value="cashier · stocker" />
+          <attvalue for="0" value="Cashier &amp; stocking" />
         </attvalues>
       </node>
       <node id="stocker" label="stocker">
         <attvalues>
-          <attvalue for="0" value="cashier · stocker" />
+          <attvalue for="0" value="Cashier &amp; stocking" />
         </attvalues>
       </node>
       <node id="docker" label="docker">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="kubernetes" label="kubernetes">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="standing" label="standing">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="walking" label="walking">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="javascript" label="javascript">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="electrical" label="electrical">
         <attvalues>
-          <attvalue for="0" value="hvac · plumbing" />
+          <attvalue for="0" value="Trades (HVAC &amp; plumbing)" />
         </attvalues>
       </node>
       <node id="plumbing" label="plumbing">
         <attvalues>
-          <attvalue for="0" value="hvac · plumbing" />
+          <attvalue for="0" value="Trades (HVAC &amp; plumbing)" />
         </attvalues>
       </node>
       <node id="diversity" label="diversity">
         <attvalues>
-          <attvalue for="0" value="diversity · inclusion" />
+          <attvalue for="0" value="Diversity &amp; inclusion" />
         </attvalues>
       </node>
       <node id="inclusion" label="inclusion">
         <attvalues>
-          <attvalue for="0" value="diversity · inclusion" />
+          <attvalue for="0" value="Diversity &amp; inclusion" />
         </attvalues>
       </node>
       <node id="mathematical calculations" label="mathematical calculations">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="planogram implementation" label="planogram implementation">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="equity" label="equity">
         <attvalues>
-          <attvalue for="0" value="diversity · inclusion" />
+          <attvalue for="0" value="Diversity &amp; inclusion" />
         </attvalues>
       </node>
       <node id="kneeling" label="kneeling">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="stooping" label="stooping">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="cash register operation" label="cash register operation">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="climbing" label="climbing">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="bending" label="bending">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="hvac" label="hvac">
         <attvalues>
-          <attvalue for="0" value="hvac · plumbing" />
+          <attvalue for="0" value="Trades (HVAC &amp; plumbing)" />
         </attvalues>
       </node>
       <node id="aws" label="aws">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="azure" label="azure">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="psychology" label="psychology">
         <attvalues>
-          <attvalue for="0" value="case management · counseling" />
+          <attvalue for="0" value="Social work &amp; counseling" />
         </attvalues>
       </node>
       <node id="social work" label="social work">
         <attvalues>
-          <attvalue for="0" value="case management · counseling" />
+          <attvalue for="0" value="Social work &amp; counseling" />
         </attvalues>
       </node>
       <node id="ability to meet deadlines" label="ability to meet deadlines">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="ability to work under pressure" label="ability to work under pressure">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="reaching" label="reaching">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="evaluation" label="evaluation">
         <attvalues>
-          <attvalue for="0" value="planning · assessment" />
+          <attvalue for="0" value="Planning &amp; evaluation" />
         </attvalues>
       </node>
       <node id="implementation" label="implementation">
         <attvalues>
-          <attvalue for="0" value="planning · assessment" />
+          <attvalue for="0" value="Planning &amp; evaluation" />
         </attvalues>
       </node>
       <node id="autocad" label="autocad">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="revit" label="revit">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="sitting" label="sitting">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="acls" label="acls">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="pals" label="pals">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="lifting" label="lifting">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="assessment" label="assessment">
         <attvalues>
-          <attvalue for="0" value="planning · assessment" />
+          <attvalue for="0" value="Planning &amp; evaluation" />
         </attvalues>
       </node>
       <node id="verbal communication" label="verbal communication">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="written communication" label="written communication">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="cooking" label="cooking">
         <attvalues>
-          <attvalue for="0" value="food preparation · sanitation" />
+          <attvalue for="0" value="Food preparation" />
         </attvalues>
       </node>
       <node id="food preparation" label="food preparation">
         <attvalues>
-          <attvalue for="0" value="food preparation · sanitation" />
+          <attvalue for="0" value="Food preparation" />
         </attvalues>
       </node>
       <node id="python" label="python">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="r" label="r">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="compassion" label="compassion">
         <attvalues>
-          <attvalue for="0" value="critical thinking · professionalism" />
+          <attvalue for="0" value="Professional values" />
         </attvalues>
       </node>
       <node id="empathy" label="empathy">
         <attvalues>
-          <attvalue for="0" value="critical thinking · professionalism" />
+          <attvalue for="0" value="Professional values" />
         </attvalues>
       </node>
       <node id="ability to work independently" label="ability to work independently">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="supervisory experience" label="supervisory experience">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="driving" label="driving">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="java" label="java">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="carrying" label="carrying">
         <attvalues>
-          <attvalue for="0" value="lifting · standing" />
+          <attvalue for="0" value="Physical requirements" />
         </attvalues>
       </node>
       <node id="food safety" label="food safety">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="outlook" label="outlook">
         <attvalues>
-          <attvalue for="0" value="excel · powerpoint" />
+          <attvalue for="0" value="MS Office tools" />
         </attvalues>
       </node>
       <node id="word" label="word">
         <attvalues>
-          <attvalue for="0" value="excel · powerpoint" />
+          <attvalue for="0" value="MS Office tools" />
         </attvalues>
       </node>
       <node id="powerpoint" label="powerpoint">
         <attvalues>
-          <attvalue for="0" value="excel · powerpoint" />
+          <attvalue for="0" value="MS Office tools" />
         </attvalues>
       </node>
       <node id="tncc" label="tncc">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="bls" label="bls">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="sql" label="sql">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="tableau" label="tableau">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="c++" label="c++">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="sanitation" label="sanitation">
         <attvalues>
-          <attvalue for="0" value="food preparation · sanitation" />
+          <attvalue for="0" value="Food preparation" />
         </attvalues>
       </node>
       <node id="cash handling" label="cash handling">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="counseling" label="counseling">
         <attvalues>
-          <attvalue for="0" value="case management · counseling" />
+          <attvalue for="0" value="Social work &amp; counseling" />
         </attvalues>
       </node>
       <node id="machine learning" label="machine learning">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="ability to work in a fastpaced environment" label="ability to work in a fastpaced environment">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="ability to work independently and as part of a team" label="ability to work independently and as part of a team">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="electrical engineering" label="electrical engineering">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="mechanical engineering" label="mechanical engineering">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="excel" label="excel">
         <attvalues>
-          <attvalue for="0" value="excel · powerpoint" />
+          <attvalue for="0" value="MS Office tools" />
         </attvalues>
       </node>
       <node id="accounting" label="accounting">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="finance" label="finance">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="oral communication" label="oral communication">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="planning" label="planning">
         <attvalues>
-          <attvalue for="0" value="planning · assessment" />
+          <attvalue for="0" value="Planning &amp; evaluation" />
         </attvalues>
       </node>
       <node id="microsoft word" label="microsoft word">
         <attvalues>
-          <attvalue for="0" value="excel · powerpoint" />
+          <attvalue for="0" value="MS Office tools" />
         </attvalues>
       </node>
       <node id="data visualization" label="data visualization">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="cpa" label="cpa">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="food handling" label="food handling">
         <attvalues>
-          <attvalue for="0" value="food preparation · sanitation" />
+          <attvalue for="0" value="Food preparation" />
         </attvalues>
       </node>
       <node id="financial reporting" label="financial reporting">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="linux" label="linux">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="verbal communication skills" label="verbal communication skills">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="cpr" label="cpr">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="first aid" label="first aid">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="marketing" label="marketing">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="tax preparation" label="tax preparation">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="budgeting" label="budgeting">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="forecasting" label="forecasting">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="financial analysis" label="financial analysis">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="fastpaced environment" label="fastpaced environment">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="medication administration" label="medication administration">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="patient assessment" label="patient assessment">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="civil engineering" label="civil engineering">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="scheduling" label="scheduling">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="patient education" label="patient education">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="agile" label="agile">
         <attvalues>
-          <attvalue for="0" value="python · sql" />
+          <attvalue for="0" value="Software &amp; data" />
         </attvalues>
       </node>
       <node id="inventory management" label="inventory management">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="cleanliness" label="cleanliness">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="safety and security" label="safety and security">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="auditing" label="auditing">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="account management" label="account management">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="business development" label="business development">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="ethics" label="ethics">
         <attvalues>
-          <attvalue for="0" value="critical thinking · professionalism" />
+          <attvalue for="0" value="Professional values" />
         </attvalues>
       </node>
       <node id="professionalism" label="professionalism">
         <attvalues>
-          <attvalue for="0" value="critical thinking · professionalism" />
+          <attvalue for="0" value="Professional values" />
         </attvalues>
       </node>
       <node id="case management" label="case management">
         <attvalues>
-          <attvalue for="0" value="case management · counseling" />
+          <attvalue for="0" value="Social work &amp; counseling" />
         </attvalues>
       </node>
       <node id="loss prevention" label="loss prevention">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="merchandising" label="merchandising">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="training" label="training">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="store management" label="store management">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="401(k)" label="401(k)">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="medical" label="medical">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="retail operations" label="retail operations">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="hiring" label="hiring">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="research" label="research">
         <attvalues>
-          <attvalue for="0" value="collaboration · research" />
+          <attvalue for="0" value="Research &amp; teaching" />
         </attvalues>
       </node>
       <node id="teaching" label="teaching">
         <attvalues>
-          <attvalue for="0" value="collaboration · research" />
+          <attvalue for="0" value="Research &amp; teaching" />
         </attvalues>
       </node>
       <node id="cleaning" label="cleaning">
         <attvalues>
-          <attvalue for="0" value="cash handling · supervisory experience" />
+          <attvalue for="0" value="Cash handling &amp; store work" />
         </attvalues>
       </node>
       <node id="nursing" label="nursing">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="patient care" label="patient care">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="construction management" label="construction management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="engineering" label="engineering">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="infection control" label="infection control">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="retail" label="retail">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="retail experience" label="retail experience">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="healthcare" label="healthcare">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="development" label="development">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="inventory control" label="inventory control">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="prospecting" label="prospecting">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="sales" label="sales">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="quality improvement" label="quality improvement">
         <attvalues>
-          <attvalue for="0" value="collaboration · research" />
+          <attvalue for="0" value="Research &amp; teaching" />
         </attvalues>
       </node>
       <node id="product knowledge" label="product knowledge">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="coaching" label="coaching">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="mentoring" label="mentoring">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="retail management" label="retail management">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="bsn" label="bsn">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="negotiation" label="negotiation">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="adaptability" label="adaptability">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="flexibility" label="flexibility">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="rn license" label="rn license">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="documentation" label="documentation">
         <attvalues>
-          <attvalue for="0" value="documentation · cpr" />
+          <attvalue for="0" value="Clinical care" />
         </attvalues>
       </node>
       <node id="bachelor's degree in nursing" label="bachelor's degree in nursing">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="data analysis" label="data analysis">
         <attvalues>
-          <attvalue for="0" value="data analysis · reporting" />
+          <attvalue for="0" value="Analysis &amp; reporting" />
         </attvalues>
       </node>
       <node id="care planning" label="care planning">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="evidencebased practice" label="evidencebased practice">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="registered nurse license" label="registered nurse license">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="maintenance" label="maintenance">
         <attvalues>
-          <attvalue for="0" value="safety · troubleshooting" />
+          <attvalue for="0" value="Safety &amp; quality" />
         </attvalues>
       </node>
       <node id="troubleshooting" label="troubleshooting">
         <attvalues>
-          <attvalue for="0" value="safety · troubleshooting" />
+          <attvalue for="0" value="Safety &amp; quality" />
         </attvalues>
       </node>
       <node id="multitasking" label="multitasking">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="prioritization" label="prioritization">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="lead generation" label="lead generation">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="medical terminology" label="medical terminology">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="conflict resolution" label="conflict resolution">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="team building" label="team building">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="accuracy" label="accuracy">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="attention to detail" label="attention to detail">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="critical care" label="critical care">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="project management" label="project management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="medical imaging" label="medical imaging">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="performance management" label="performance management">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="nursing process" label="nursing process">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="flexible schedule" label="flexible schedule">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="education" label="education">
         <attvalues>
-          <attvalue for="0" value="collaboration · research" />
+          <attvalue for="0" value="Research &amp; teaching" />
         </attvalues>
       </node>
       <node id="critical thinking" label="critical thinking">
         <attvalues>
-          <attvalue for="0" value="critical thinking · professionalism" />
+          <attvalue for="0" value="Professional values" />
         </attvalues>
       </node>
       <node id="crm" label="crm">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="customer relationship management" label="customer relationship management">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="discharge planning" label="discharge planning">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="initiative" label="initiative">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="management" label="management">
         <attvalues>
-          <attvalue for="0" value="decision making · supervision" />
+          <attvalue for="0" value="Management &amp; compliance" />
         </attvalues>
       </node>
       <node id="motivation" label="motivation">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="reporting" label="reporting">
         <attvalues>
-          <attvalue for="0" value="data analysis · reporting" />
+          <attvalue for="0" value="Analysis &amp; reporting" />
         </attvalues>
       </node>
       <node id="relationship building" label="relationship building">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="patient safety" label="patient safety">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="safety" label="safety">
         <attvalues>
-          <attvalue for="0" value="safety · troubleshooting" />
+          <attvalue for="0" value="Safety &amp; quality" />
         </attvalues>
       </node>
       <node id="construction" label="construction">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="registered nurse (rn)" label="registered nurse (rn)">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="stakeholder management" label="stakeholder management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="physical stamina" label="physical stamina">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="presentation skills" label="presentation skills">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="medical records" label="medical records">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="organization" label="organization">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="compliance" label="compliance">
         <attvalues>
-          <attvalue for="0" value="decision making · supervision" />
+          <attvalue for="0" value="Management &amp; compliance" />
         </attvalues>
       </node>
       <node id="risk management" label="risk management">
         <attvalues>
-          <attvalue for="0" value="decision making · supervision" />
+          <attvalue for="0" value="Management &amp; compliance" />
         </attvalues>
       </node>
       <node id="delegation" label="delegation">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="project planning" label="project planning">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="decision making" label="decision making">
         <attvalues>
-          <attvalue for="0" value="decision making · supervision" />
+          <attvalue for="0" value="Management &amp; compliance" />
         </attvalues>
       </node>
       <node id="contract management" label="contract management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="stress management" label="stress management">
         <attvalues>
-          <attvalue for="0" value="time management · stress management" />
+          <attvalue for="0" value="Stress &amp; time management" />
         </attvalues>
       </node>
       <node id="time management" label="time management">
         <attvalues>
-          <attvalue for="0" value="time management · stress management" />
+          <attvalue for="0" value="Stress &amp; time management" />
         </attvalues>
       </node>
       <node id="technical writing" label="technical writing">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="change management" label="change management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="collaboration" label="collaboration">
         <attvalues>
-          <attvalue for="0" value="collaboration · research" />
+          <attvalue for="0" value="Research &amp; teaching" />
         </attvalues>
       </node>
       <node id="innovation" label="innovation">
         <attvalues>
-          <attvalue for="0" value="collaboration · research" />
+          <attvalue for="0" value="Research &amp; teaching" />
         </attvalues>
       </node>
       <node id="supervision" label="supervision">
         <attvalues>
-          <attvalue for="0" value="decision making · supervision" />
+          <attvalue for="0" value="Management &amp; compliance" />
         </attvalues>
       </node>
       <node id="strategic planning" label="strategic planning">
         <attvalues>
-          <attvalue for="0" value="data analysis · reporting" />
+          <attvalue for="0" value="Analysis &amp; reporting" />
         </attvalues>
       </node>
       <node id="budget management" label="budget management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="recruitment" label="recruitment">
         <attvalues>
-          <attvalue for="0" value="training · scheduling" />
+          <attvalue for="0" value="Hiring &amp; scheduling" />
         </attvalues>
       </node>
       <node id="report writing" label="report writing">
         <attvalues>
-          <attvalue for="0" value="data analysis · reporting" />
+          <attvalue for="0" value="Analysis &amp; reporting" />
         </attvalues>
       </node>
       <node id="strong work ethic" label="strong work ethic">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="design" label="design">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="radiology" label="radiology">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="integrity" label="integrity">
         <attvalues>
-          <attvalue for="0" value="multitasking · adaptability" />
+          <attvalue for="0" value="Adaptability" />
         </attvalues>
       </node>
       <node id="sap" label="sap">
         <attvalues>
-          <attvalue for="0" value="excel · powerpoint" />
+          <attvalue for="0" value="MS Office tools" />
         </attvalues>
       </node>
       <node id="organizational skills" label="organizational skills">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="quality control" label="quality control">
         <attvalues>
-          <attvalue for="0" value="safety · troubleshooting" />
+          <attvalue for="0" value="Safety &amp; quality" />
         </attvalues>
       </node>
       <node id="team management" label="team management">
         <attvalues>
-          <attvalue for="0" value="conflict resolution · coaching" />
+          <attvalue for="0" value="Team leadership" />
         </attvalues>
       </node>
       <node id="analytical skills" label="analytical skills">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="quality assurance" label="quality assurance">
         <attvalues>
-          <attvalue for="0" value="safety · troubleshooting" />
+          <attvalue for="0" value="Safety &amp; quality" />
         </attvalues>
       </node>
       <node id="microsoft office" label="microsoft office">
         <attvalues>
-          <attvalue for="0" value="microsoft office · data entry" />
+          <attvalue for="0" value="Office administration" />
         </attvalues>
       </node>
       <node id="vendor management" label="vendor management">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="interpersonal skills" label="interpersonal skills">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="process improvement" label="process improvement">
         <attvalues>
-          <attvalue for="0" value="data analysis · reporting" />
+          <attvalue for="0" value="Analysis &amp; reporting" />
         </attvalues>
       </node>
       <node id="client relations" label="client relations">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="procurement" label="procurement">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="treatment planning" label="treatment planning">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="networking" label="networking">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="active listening" label="active listening">
         <attvalues>
-          <attvalue for="0" value="time management · stress management" />
+          <attvalue for="0" value="Stress &amp; time management" />
         </attvalues>
       </node>
       <node id="data entry" label="data entry">
         <attvalues>
-          <attvalue for="0" value="microsoft office · data entry" />
+          <attvalue for="0" value="Office administration" />
         </attvalues>
       </node>
       <node id="physical strength" label="physical strength">
         <attvalues>
-          <attvalue for="0" value="inventory management · merchandising" />
+          <attvalue for="0" value="Retail &amp; merchandising" />
         </attvalues>
       </node>
       <node id="continuing education" label="continuing education">
         <attvalues>
-          <attvalue for="0" value="patient care · nursing" />
+          <attvalue for="0" value="Patient care" />
         </attvalues>
       </node>
       <node id="regulatory compliance" label="regulatory compliance">
         <attvalues>
-          <attvalue for="0" value="data analysis · reporting" />
+          <attvalue for="0" value="Analysis &amp; reporting" />
         </attvalues>
       </node>
       <node id="team leadership" label="team leadership">
         <attvalues>
-          <attvalue for="0" value="budgeting · accounting" />
+          <attvalue for="0" value="Finance &amp; accounting" />
         </attvalues>
       </node>
       <node id="salesforce" label="salesforce">
         <attvalues>
-          <attvalue for="0" value="microsoft office · data entry" />
+          <attvalue for="0" value="Office administration" />
         </attvalues>
       </node>
       <node id="self motivation" label="self motivation">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="public speaking" label="public speaking">
         <attvalues>
-          <attvalue for="0" value="microsoft office · data entry" />
+          <attvalue for="0" value="Office administration" />
         </attvalues>
       </node>
       <node id="continuous improvement" label="continuous improvement">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="positive attitude" label="positive attitude">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="computer skills" label="computer skills">
         <attvalues>
-          <attvalue for="0" value="interpersonal skills · organizational skills" />
+          <attvalue for="0" value="Communication &amp; office skills" />
         </attvalues>
       </node>
       <node id="team player" label="team player">
         <attvalues>
-          <attvalue for="0" value="attention to detail · team player" />
+          <attvalue for="0" value="Work attitude" />
         </attvalues>
       </node>
       <node id="manufacturing" label="manufacturing">
         <attvalues>
-          <attvalue for="0" value="project management · engineering" />
+          <attvalue for="0" value="Engineering &amp; projects" />
         </attvalues>
       </node>
       <node id="travel" label="travel">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="driver's license" label="driver's license">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
       <node id="valid driver's license" label="valid driver's license">
         <attvalues>
-          <attvalue for="0" value="sales · negotiation" />
+          <attvalue for="0" value="Sales &amp; business development" />
         </attvalues>
       </node>
     </nodes>
