@@ -44,6 +44,7 @@ def read_csv(path, **kw):
 
 
 def pick(df, options, what, path):
+    """Return the first column of df named in options, or stop with an error."""
     for o in options:
         if o in df.columns:
             return o
@@ -59,6 +60,7 @@ def pct(v, digits=0):
 
 
 def weighted_quantile(values, weights, q):
+    """Quantile q of values, where each value counts in proportion to its weight."""
     order = np.argsort(values)
     v, w = np.asarray(values)[order], np.asarray(weights, dtype=float)[order]
     cw = np.cumsum(w) - 0.5 * w

@@ -6,7 +6,8 @@ and about 29% have a salary. The main dataset has no salaries. The project
 uses the small dataset only to attach salaries to the standardized roles of the
 main analysis.
 
-Place the file at `data/raw/small_dataset.csv`. It is excluded from git like the
+Download `postings.csv` from <https://www.kaggle.com/datasets/arshkon/linkedin-job-postings/data>,
+and rename it to `data/raw/small_dataset.csv`. It is excluded from git like the
 other raw data.
 
 ## Salaries

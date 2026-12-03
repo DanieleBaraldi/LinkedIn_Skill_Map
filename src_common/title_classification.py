@@ -30,6 +30,7 @@ BRACKETED = r"\([^)]*\)|\[[^\]]*\]|\{[^}]*\}"
 
 
 def _strip_noise(title, brackets):
+    """Remove TITLE_NOISE and either bracketed text (brackets=True) or just the bracket characters."""
     title = re.sub(BRACKETED, " ", title) if brackets else re.sub(r"[()\[\]{}]", " ", title)
     for pattern in TITLE_NOISE:
         title = re.sub(pattern, " ", title)
@@ -38,6 +39,7 @@ def _strip_noise(title, brackets):
 
 
 def clean_job_title(title):
+    """Lower-case a raw title and strip pay, IDs and similar noise; return "" for missing titles."""
     if pd.isna(title):
         return ""
     title = html.unescape(str(title)).lower()

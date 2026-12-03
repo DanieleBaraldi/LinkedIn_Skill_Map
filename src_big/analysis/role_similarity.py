@@ -5,15 +5,14 @@ import pandas as pd
 
 
 def analyze_job_communities(postings, communities, *, min_postings=20, top_n=5):
-    """Analizza la presenza delle community Louvain nei diversi ruoli.
+    """Return one row per observed role and skill community pair.
 
-    Restituisce una tabella per coppia ruolo/community osservata. Ogni annuncio
-    conta una sola volta per community; puo appartenere a piu community.
-    `prevalence` usa tutti gli annunci del ruolo come denominatore, mentre
-    `lift` confronta questa quota con quella dell'intero campione valido,
-    inclusi i ruoli sotto `min_postings`. `top_skills` riporta le skill della
-    community piu frequenti negli annunci del ruolo, con i rispettivi conteggi.
-    Gli ID delle community restano quelli della partizione ricevuta.
+    A posting counts once per community and can belong to several.
+    `prevalence` is the share of the role's postings that use the community.
+    `lift` compares that share with all eligible postings, including roles
+    below `min_postings`. `top_skills` lists the community's most frequent
+    skills in the role, with counts. Used by the earlier exploration notebook;
+    the role map uses build_role_map.
     """
     for name, value in (("min_postings", min_postings), ("top_n", top_n)):
         if isinstance(value, bool) or not isinstance(value, (int, np.integer)) or value < 1:

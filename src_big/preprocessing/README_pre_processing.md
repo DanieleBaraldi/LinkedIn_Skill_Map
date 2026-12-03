@@ -17,11 +17,11 @@ The final output is a classified job-level dataset that preserves the cleaned sk
 
 The pipeline uses two source files:
 
-- `datasets/job_skills.csv`
+- `data/raw/job_skills.csv`
   - `job_link`
   - `job_skills`
 
-- `datasets/linkedin_job_postings.csv`
+- `data/raw/linkedin_job_postings.csv`
   - `job_link`
   - raw job-title column (`job_title` or `title`)
 

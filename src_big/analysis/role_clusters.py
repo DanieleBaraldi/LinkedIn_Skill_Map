@@ -34,6 +34,7 @@ def cluster_roles(role_summary, role_edges, *, resolution=1.5, seed=42):
             attrs["cosine_similarity"]
             for _, _, attrs in nx.edge_boundary(graph, members, data=True)
         )
+        # internal_weight_share: how much of the cluster's link weight stays inside it.
         total_weight = internal_weight + external_weight
         role_strength = sorted(
             internal.degree(weight="cosine_similarity"), key=lambda item: (-item[1], item[0]),

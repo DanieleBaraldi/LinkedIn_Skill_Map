@@ -100,6 +100,11 @@ def pcy_pass2(baskets, singleton_counts, bucket_counts, min_count):
 
 
 def _pair_table(frequent_pairs, singleton_counts, skills, n_postings):
+    """Compute support, confidence, lift, Jaccard and edge score for each frequent pair.
+
+    edge_score = log(1 + pair count) * log(lift) weights Louvain: pairs that
+    are both common and strongly associated count most.
+    """
     rows = []
     for (first, second), count in frequent_pairs.items():
         first_count, second_count = int(singleton_counts[first]), int(singleton_counts[second])
