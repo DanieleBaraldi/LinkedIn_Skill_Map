@@ -36,7 +36,7 @@ pip install -r requirements.txt
 ```
 
 Title classification runs the JobBERT model (`TechWolf/JobBERT-v2`), which is downloaded the first
-time it is used. On a CPU it takes 1–2 hours. A GPU is used automatically when available.
+time it is used. On a CPU it takes 2–4 hours. A GPU is used automatically when available.
 
 ## 3. Run the project
 
@@ -131,14 +131,3 @@ In `results/analysis/full/`:
 
 `results/salary/` holds `role_salary.csv`, `role_cluster_salary.csv` and
 `skill_community_salary.csv`.
-
-## 6. Limitations
-
-- **A one-week snapshot.** The postings cover one week, so the project describes the market at one
-  point in time, not trends.
-- **Role neighbours are indicative.** About half of a role's three nearest roles change between
-  samples, and role clusters are less stable (`docs/adr/0004`).
-- **Salaries are less representative.** They come from a different dataset: almost only US postings,
-  and only the 29% that publish pay.
-- **Titles are classified automatically.** Postings whose title matches its role with similarity
-  below 0.45 (about 8%) are left out of role profiles (`docs/adr/0003`).
