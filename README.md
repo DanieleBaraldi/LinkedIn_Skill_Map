@@ -11,7 +11,7 @@ million LinkedIn job postings from January 2024 (US, UK, Canada and Australia).
 4. Roles are compared by the cosine similarity of their profiles, and grouped into **role clusters**.
 5. Salaries from a second, smaller LinkedIn dataset are attached to the roles.
 
-Results are published as an interactive website (`src_small/visualization/skill_map.html`) and in
+Results are published as an interactive website at <https://linkedin-skill-map.github.io/> and in
 the project report. Terms are defined in `docs/GLOSSARY.md`, and the main decisions are recorded in
 `docs/adr/`.
 
