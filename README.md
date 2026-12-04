@@ -1,6 +1,6 @@
 # LinkedIn Skill Map
 
-This project maps what the job market asks for and how close different jobs are, using about 1.25
+This project was realised by Freideriki Giourou, Enikő Horninger, Daniele Baraldi, Eirini Fatsea and Jakob Kargo Mortensen for course of Computational Tools for Data Science at the Technical University of Denmark (DTU). The project maps what the job market asks for and how close different jobs are, using about 1.25
 million LinkedIn job postings from January 2024 (US, UK, Canada and Australia).
 
 1. Each posting's skill list is treated as a basket. **PCY** finds the skills that are frequently
